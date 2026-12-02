@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>document.documentElement.classList.add("js");</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request an Estimate — LocalCraft Renovation</title>
+  <meta name="description" content="Request a complimentary renovation estimate. Tell us about your home and remodeling ideas and we'll respond within 24 hours.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="topbar">
+      <div class="container">
+        <p>Licensed, bonded &amp; insured general contractor — serving Greater Metro &amp; surrounding counties.</p>
+        <a href="tel:+15553827491">Call for consultations: (555) 382-7491</a>
+      </div>
+    </div>
+    <div class="nav-bar">
+      <div class="container nav-inner">
+        <a class="brand" href="index.html" aria-label="LocalCraft Renovation home">
+          <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x=".75" y=".75" width="30.5" height="30.5" rx="3.5" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M8 23V9h3.6L16 15.6 20.4 9H24v14" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M8 23h16" stroke="#705b38" stroke-width="1.7"/>
+          </svg>
+          <span class="brand-text"><strong>LocalCraft</strong><span>Renovation</span></span>
+        </a>
+        <nav class="nav-links" id="primary-nav" aria-label="Primary">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="services.html">Services</a>
+          <a class="nav-link" href="projects.html">Projects</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="service-areas.html">Service Areas</a>
+          <a class="nav-link is-active" aria-current="page" href="contact.html">Contact</a>
+          <a class="btn btn-primary nav-cta-mobile" href="contact.html">Request a Free Estimate</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="nav-phone" href="tel:+15553827491">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+            (555) 382-7491
+          </a>
+          <a class="btn btn-primary btn-sm nav-cta" href="contact.html">Request a Free Estimate</a>
+          <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu"><span></span></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero__grid">
+          <div>
+            <h1 class="display-lg">Request Your Complimentary Renovation Estimate</h1>
+            <p class="lede">Tell us about your home and remodeling ideas. We'll connect within 24 hours to schedule an in-home design consultation and deliver a detailed, fixed-price project scope.</p>
+          </div>
+          <div class="hero-aside">
+            <div class="hero-aside__card">
+              <span class="hero-aside__icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </span>
+              <div>
+                <strong>24-Hour response</strong>
+                <span>Direct review by our lead estimator</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-layout">
+          <div>
+            <h2 class="headline-lg" style="margin-bottom:.6rem">Share Your Vision</h2>
+            <p class="body-sm" style="margin-bottom:1.4rem">Complete this brief questionnaire to help our architects and builders prepare for our introductory call.</p>
+
+            <form class="form-card" data-demo-form novalidate>
+              <!-- 1 Contact -->
+              <div class="form-section">
+                <div class="form-section__head">
+                  <span class="form-section__num">1</span>
+                  <h2>Homeowner contact info</h2>
+                </div>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="ct-name">Full name <span class="req">*</span></label>
+                    <input class="input" id="ct-name" name="name" type="text" autocomplete="name" placeholder="First and last name" required>
+                  </div>
+                  <div class="field">
+                    <label for="ct-email">Email address <span class="req">*</span></label>
+                    <input class="input" id="ct-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="ct-phone">Direct phone number <span class="req">*</span></label>
+                  <input class="input" id="ct-phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 000-0000" required>
+                </div>
+                <div class="field">
+                  <span class="field-label">Preferred communication</span>
+                  <div class="choice-grid" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+                    <label class="choice choice--radio">
+                      <input type="radio" name="contact-pref" value="phone" checked>
+                      <span class="choice__box"></span>
+                      <span class="choice__text">Phone</span>
+                    </label>
+                    <label class="choice choice--radio">
+                      <input type="radio" name="contact-pref" value="email">
+                      <span class="choice__box"></span>
+                      <span class="choice__text">Email</span>
+                    </label>
+                    <label class="choice choice--radio">
+                      <input type="radio" name="contact-pref" value="text">
+                      <span class="choice__box"></span>
+                      <span class="choice__text">Text</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2 Property -->
+              <div class="form-section">
+                <div class="form-section__head">
+                  <span class="form-section__num">2</span>
+                  <h2>Property information</h2>
+                </div>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="ct-address">Street address / neighborhood <span class="req">*</span></label>
+                    <input class="input" id="ct-address" name="address" type="text" autocomplete="street-address" placeholder="e.g. 742 Evergreen Terrace, West Highland" required>
+                  </div>
+                  <div class="field">
+                    <label for="ct-year">Year built (approx.)</label>
+                    <input class="input" id="ct-year" name="year" type="text" inputmode="numeric" placeholder="e.g. 1985">
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3 Project type -->
+              <div class="form-section">
+                <div class="form-section__head">
+                  <span class="form-section__num">3</span>
+                  <h2>Project type &amp; scope</h2>
+                </div>
+                <div class="choice-grid">
+                  <label class="choice">
+                    <input type="radio" name="project-type" value="kitchen" checked>
+                    <span class="choice__box"></span>
+                    <span class="choice__text">Kitchen renovation<span>Custom cabinetry, islands, layout reconfiguration</span></span>
+                  </label>
+                  <label class="choice">
+                    <input type="radio" name="project-type" value="bath">
+                    <span class="choice__box"></span>
+                    <span class="choice__text">Luxury bathroom remodel<span>Master ensuites, wet rooms, spa fixtures</span></span>
+                  </label>
+                  <label class="choice">
+                    <input type="radio" name="project-type" value="addition">
+                    <span class="choice__box"></span>
+                    <span class="choice__text">Home addition / extension<span>Second-story bump-outs, sunrooms, ADUs</span></span>
+                  </label>
+                  <label class="choice">
+                    <input type="radio" name="project-type" value="full">
+                    <span class="choice__box"></span>
+                    <span class="choice__text">Full-home remodeling<span>Complete gut renovations &amp; architectural overhauls</span></span>
+                  </label>
+                  <label class="choice" style="grid-column:1/-1">
+                    <input type="radio" name="project-type" value="other">
+                    <span class="choice__box"></span>
+                    <span class="choice__text">Other custom architectural work<span>Structural wall removals, custom millwork, basement build-outs</span></span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- 4 Timeline -->
+              <div class="form-section">
+                <div class="form-section__head">
+                  <span class="form-section__num">4</span>
+                  <h2>Timeline &amp; investment</h2>
+                </div>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="ct-timeline">Estimated target timeline <span class="req">*</span></label>
+                    <select class="select" id="ct-timeline" name="timeline" required>
+                      <option value="">Select timeframe…</option>
+                      <option>Immediate (next 1–2 months)</option>
+                      <option>3–6 months from now</option>
+                      <option>Planning for next year</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="ct-budget">Approximate budget range <span class="req">*</span></label>
+                    <select class="select" id="ct-budget" name="budget" required>
+                      <option value="">Select realistic budget…</option>
+                      <option>$40,000 – $75,000</option>
+                      <option>$75,000 – $150,000</option>
+                      <option>$150,000 – $250,000</option>
+                      <option>$250,000+</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 5 Description -->
+              <div class="form-section">
+                <div class="form-section__head">
+                  <span class="form-section__num">5</span>
+                  <h2>Project description &amp; files</h2>
+                </div>
+                <div class="field">
+                  <label for="ct-description">Project description &amp; specific goals</label>
+                  <textarea class="textarea" id="ct-description" name="description" placeholder="Tell us about the dimensions, desired changes, structural questions, preferred materials or specific layout concerns."></textarea>
+                </div>
+                <div class="field">
+                  <span class="field-label">Upload floor plans, photos or sketches (optional)</span>
+                  <label class="file-drop">
+                    <input type="file" name="files" data-file multiple accept=".png,.jpg,.jpeg,.heic,.pdf">
+                    <strong>Drop blueprints, sketches or room photos here</strong>
+                    <span>PNG, JPG, HEIC or PDF up to 25MB total</span>
+                    <span class="file-drop__name" data-file-name></span>
+                  </label>
+                </div>
+              </div>
+
+              <button class="btn btn-primary btn-block" type="submit">Submit Estimate Request &amp; Book Consultation <span class="arw" aria-hidden="true">→</span></button>
+
+              <div class="form-note">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                We respect your privacy. No spam, no high-pressure sales tactics. Fully licensed &amp; insured (#GC-982410-B).
+              </div>
+
+              <div class="form-success" data-form-success role="status">
+                <strong>Thank you for inquiring.</strong> We have received your renovation specifications. Our lead estimator will review your notes and reach out within 24 business hours to set up your consultation. Need immediate answers? Call <a href="tel:+15553827491" style="text-decoration:underline">(555) 382-7491</a>.
+              </div>
+            </form>
+          </div>
+
+          <aside class="side-stack">
+            <div class="side-card">
+              <h3>Direct access</h3>
+              <p>Prefer immediate communication? Reach our project desk directly for questions about zoning, scheduling or active job sites.</p>
+              <div class="contact-line">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+                <div><strong><a href="tel:+15553827491">(555) 382-7491</a></strong><span>Call or text our project coordinator</span></div>
+              </div>
+              <div class="contact-line">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                <div><strong><a href="mailto:quotes@localcraftreno.com">quotes@localcraftreno.com</a></strong><span>Send plans, inspiration or RFP documents</span></div>
+              </div>
+              <div class="contact-line">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div><strong>1420 Artisan Way, Suite 300</strong><span>Metro City, ST 90210 · visits by appointment</span></div>
+              </div>
+              <div class="contact-line">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                <div><strong>Mon–Fri 7:30 AM – 5:30 PM</strong><span>Saturday 9:00 AM – 2:00 PM (consultations only) · Sunday closed</span></div>
+              </div>
+            </div>
+
+            <div class="side-card">
+              <h3>What happens next?</h3>
+              <ol class="steps-list">
+                <li><strong>Prompt 24-hour response</strong>Our lead estimator reviews your scope, validates zoning parameters and confirms feasibility.</li>
+                <li><strong>Complimentary on-site consultation</strong>We inspect existing mechanicals and framing, take laser measurements and hear your goals.</li>
+                <li><strong>Itemized fixed-price proposal</strong>A line-by-line bid with materials, labor, milestones and no hidden allowance surprises.</li>
+              </ol>
+            </div>
+
+            <div class="side-card">
+              <h3>Verified industry standing</h3>
+              <div class="accred-row">
+                <span class="accred">NARI<br>Member</span>
+                <span class="accred">NKBA<br>Kitchen &amp; Bath</span>
+                <span class="accred">BBB<br>A+ Accredited</span>
+                <span class="accred">Houzz<br>Best of 2024</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recent projects strip -->
+    <section class="section section--low">
+      <div class="container">
+        <div class="thumb-strip">
+          <div class="thumb">
+            <div class="media ratio-1610">
+              <img src="assets/images/kitchen-forest-hill.jpg" alt="Heritage green kitchen with soapstone counters and a hidden scullery." loading="lazy">
+            </div>
+            <h3>Oak Ridge Kitchen Transformation</h3>
+            <p>Fixed-price, completed on schedule. Full structural gut renovation, subfloor leveling and custom architectural millwork.</p>
+          </div>
+          <div class="thumb">
+            <div class="media ratio-1610">
+              <img src="assets/images/bathroom-spa.jpg" alt="Spa ensuite with a freestanding tub and heated stone floors." loading="lazy">
+            </div>
+            <h3>Hillside Ensuite Sanctuary</h3>
+            <p>Zero allowance overruns. Converted a compartmentalized 1990s floor plan into an open spa sanctuary with heated floors.</p>
+          </div>
+          <div class="thumb">
+            <div class="media ratio-1610">
+              <img src="assets/images/whole-home-timber.jpg" alt="Great room with exposed timber ceiling and custom built-in shelving." loading="lazy">
+            </div>
+            <h3>Highland Addition &amp; Great Room</h3>
+            <p>Turnkey permitted build. Seamless architectural match to existing 1930s brickwork with high-performance insulation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container container--narrow">
+        <div class="section-head">
+          <div class="section-head__text">
+            <h2 class="headline-lg">Everything You Need to Know</h2>
+            <p class="lede">Clear, honest answers to help you navigate your custom residential remodeling journey.</p>
+          </div>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>Do you charge for the initial consultation and estimate?</summary>
+            <p>No. Our initial discovery call and subsequent in-home design and structural consultation are completely complimentary. We invest the time to inspect your existing space, review your layout requirements and assess structural feasibility before preparing any proposal.</p>
+          </details>
+          <details>
+            <summary>Are your estimates fixed-price?</summary>
+            <p>Yes. Once architectural drawings and selections are finalized, we provide guaranteed fixed-price proposals. We do not use artificially low placeholder allowances that inflate later. Unless you deliberately request a scope change during construction, your contract amount is fixed and guaranteed.</p>
+          </details>
+          <details>
+            <summary>How long does a typical kitchen or bathroom renovation take?</summary>
+            <p>Timelines vary with square footage and structural modifications. A luxury primary bathroom typically takes four to six weeks of active site work, while a comprehensive architectural kitchen renovation spans seven to ten weeks. Prior to breaking ground, all custom cabinets and long-lead finishes are ordered to minimize physical downtime in your home.</p>
+          </details>
+          <details>
+            <summary>Do you manage all permits and city inspections?</summary>
+            <p>Yes — 100% turnkey. As a licensed general contractor, we draft structural architectural submittals, pull all municipal permits (building, plumbing, electrical, mechanical), coordinate directly with municipal inspectors, and secure final sign-offs and certificates of occupancy.</p>
+          </details>
+        </div>
+
+        <div class="support-band" style="margin-top:2.25rem">
+          <div>
+            <h2>Have a unique scenario? Speak with our Master Builder.</h2>
+            <p>We frequently handle historic district reviews, complex load-bearing engineering and multi-phase estate projects.</p>
+          </div>
+          <a class="btn btn-light" href="tel:+15553827491">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+            (555) 382-7491
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="LocalCraft Renovation home">
+            <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect x=".75" y=".75" width="30.5" height="30.5" rx="3.5" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M8 23V9h3.6L16 15.6 20.4 9H24v14" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M8 23h16" stroke="#705b38" stroke-width="1.7"/>
+            </svg>
+            <span class="brand-text"><strong>LocalCraft</strong><span>Renovation</span></span>
+          </a>
+          <p>Craftsmanship you can see. Reliability you can build on.</p>
+          <div class="footer-license">License #GC-982410-B</div>
+          <div class="footer-verified">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            Fully licensed, bonded &amp; insured
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="services.html#kitchens">Kitchen Renovation</a></li>
+            <li><a href="services.html#bathrooms">Luxury Bathrooms</a></li>
+            <li><a href="services.html#additions">Home Additions</a></li>
+            <li><a href="services.html#whole-home">Whole-Home Remodeling</a></li>
+            <li><a href="services.html">Architectural Millwork</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Our Projects</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html#method">Our Proven Process</a></li>
+            <li><a href="service-areas.html">Service Areas</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-col--contact">
+          <h3>Contact &amp; Studio</h3>
+          <ul class="footer-contact">
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span>1420 Artisan Way, Suite 300<br>Metro City</span></li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Mon–Fri 7:30 AM – 5:30 PM<br>Sat by appointment</span></li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:quotes@localcraftreno.com">quotes@localcraftreno.com</a></li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+15553827491">(555) 382-7491</a></li>
+          </ul>
+          <div class="footer-accred"><span>NARI Member</span><span>NKBA</span><span>BBB A+</span><span>Best of Houzz 2024</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> LocalCraft Renovation. All rights reserved. Precision residential construction.</p>
+        <ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li><li><a href="#">Accessibility</a></li></ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
