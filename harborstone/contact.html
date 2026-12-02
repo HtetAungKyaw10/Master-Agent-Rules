@@ -1,0 +1,2519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Harborstone Financial</title>
+<meta name="description" content="Start a conversation with Harborstone Financial. A short introductory call — no cost, no obligation, and no sales pitch. Email, phone, or send a message.">
+<meta name="theme-color" content="#FBF9F5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   DESIGN TOKENS
+   ============================================================ */
+:root{
+  --ink:#0D1B2A;
+  --ink-2:#132539;
+  --text:#25313F;
+  --muted:#5E6A79;
+  --muted-light:#8B96A3;
+  --line:#E6E0D6;
+  --line-strong:#D8D1C4;
+  --paper:#FBF9F5;
+  --paper-2:#F3EFE7;
+  --white:#FFFFFF;
+  --accent:#2E44C0;
+  --accent-2:#5B6BE8;
+  --accent-soft:#EEF0FC;
+  --gold:#A9884E;
+  --green:#1E7A54;
+  --green-soft:#E6F4EC;
+  --error:#B4472F;
+  --error-soft:#FBEDE8;
+
+  --shadow-xs:0 1px 2px rgba(13,27,42,.06);
+  --shadow-sm:0 2px 6px rgba(13,27,42,.05), 0 12px 24px -14px rgba(13,27,42,.16);
+  --shadow-md:0 18px 40px -20px rgba(13,27,42,.28), 0 4px 12px rgba(13,27,42,.05);
+  --shadow-lg:0 40px 80px -34px rgba(13,27,42,.38), 0 8px 24px -14px rgba(13,27,42,.14);
+
+  --serif:"Fraunces", Georgia, "Times New Roman", serif;
+  --sans:"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --container:1180px;
+  --radius-sm:10px;
+  --radius:16px;
+  --radius-lg:22px;
+  --radius-xl:28px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+/* ============================================================
+   BASE
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body,h1,h2,h3,h4,p,ul,figure,blockquote,dl,dd,ol,fieldset,legend{margin:0}
+ul,ol{padding:0;list-style:none}
+img,svg{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+input,textarea,select{font:inherit;color:inherit}
+fieldset{border:0;padding:0;min-width:0}
+
+body{
+  font-family:var(--sans);
+  font-size:1.0625rem;
+  line-height:1.65;
+  color:var(--text);
+  background:var(--paper);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
+}
+
+::selection{background:var(--accent);color:#fff}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;
+}
+
+.skip-link{
+  position:absolute;left:1rem;top:-100px;z-index:200;
+  background:var(--ink);color:#fff;padding:.75rem 1.25rem;border-radius:999px;
+  font-size:.875rem;font-weight:600;transition:top .2s var(--ease);
+}
+.skip-link:focus{top:1rem}
+
+/* ============================================================
+   TYPOGRAPHY
+   ============================================================ */
+h1,h2,h3,h4{
+  font-family:var(--serif);
+  color:var(--ink);
+  font-weight:500;
+  letter-spacing:-.02em;
+  line-height:1.08;
+  font-optical-sizing:auto;
+}
+h1{font-size:clamp(2.35rem,4.6vw,3.6rem);line-height:1.04;letter-spacing:-.032em}
+h2{font-size:clamp(1.9rem,3.5vw,2.9rem);line-height:1.06;letter-spacing:-.03em}
+h3{font-size:1.2rem;line-height:1.32;letter-spacing:-.015em;font-weight:600}
+
+p{color:var(--text)}
+
+.lede{
+  font-size:clamp(1.05rem,1.5vw,1.18rem);
+  line-height:1.7;
+  color:var(--muted);
+}
+
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.65rem;
+  font-family:var(--sans);
+  font-size:.715rem;font-weight:600;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--accent);
+  margin:0 0 1.15rem;
+}
+.eyebrow::before{content:"";width:24px;height:1px;background:currentColor;opacity:.55}
+.eyebrow--light{color:#9FB0E8}
+
+/* ============================================================
+   LAYOUT
+   ============================================================ */
+.container{width:min(100% - 2.5rem, var(--container));margin-inline:auto}
+section[id]{scroll-margin-top:96px}
+
+.section{padding:clamp(4.25rem,8vw,7.5rem) 0}
+.section--tight{padding:clamp(3.25rem,6vw,5rem) 0}
+.section--paper2{background:var(--paper-2)}
+.section--white{background:var(--white)}
+
+.section-head{max-width:660px;margin-bottom:clamp(2.25rem,4vw,3.5rem)}
+.section-head p{margin-top:1.1rem}
+.section-head--center{margin-inline:auto;text-align:center}
+.section-head--center .eyebrow{justify-content:center}
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  font-family:var(--sans);font-size:.9375rem;font-weight:600;
+  letter-spacing:-.005em;line-height:1;text-decoration:none;
+  border-radius:999px;padding:1rem 1.65rem;border:1px solid transparent;
+  cursor:pointer;white-space:nowrap;
+  transition:transform .3s var(--ease), box-shadow .3s var(--ease),
+             background-color .25s, color .25s, border-color .25s;
+}
+.btn svg{width:15px;height:15px;transition:transform .3s var(--ease)}
+
+.btn--primary{background:var(--ink);color:#fff;box-shadow:var(--shadow-sm)}
+.btn--primary:hover{background:var(--ink-2);transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.btn--primary:hover svg{transform:translateX(3px)}
+
+.btn--ghost{background:transparent;color:var(--ink);border-color:var(--line-strong)}
+.btn--ghost:hover{background:var(--white);border-color:var(--ink);transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+.btn--ghost:hover svg{transform:translateX(3px)}
+
+.btn--sm{padding:.75rem 1.25rem;font-size:.875rem}
+.btn--block{width:100%}
+
+/* ============================================================
+   NOTICE BAR
+   ============================================================ */
+.notice{background:var(--ink);color:#C8D1DC;font-size:.78rem;letter-spacing:.01em;position:relative;z-index:60}
+.notice__inner{display:flex;align-items:center;justify-content:center;gap:1rem;padding:.6rem 1rem;text-align:center}
+.notice strong{color:#fff;font-weight:600}
+.notice__close{
+  position:absolute;right:.75rem;top:50%;transform:translateY(-50%);
+  width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+  color:#C8D1DC;transition:background .2s,color .2s;
+}
+.notice__close:hover{background:rgba(255,255,255,.12);color:#fff}
+.notice.is-hidden{display:none}
+
+/* ============================================================
+   HEADER — 8 pages
+   ============================================================ */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,249,245,.78);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid transparent;
+  transition:background-color .3s var(--ease), border-color .3s var(--ease), box-shadow .3s var(--ease);
+}
+.site-header.is-scrolled{
+  background:rgba(251,249,245,.95);
+  border-bottom-color:var(--line);
+  box-shadow:0 1px 0 rgba(13,27,42,.02);
+}
+
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;min-height:76px}
+
+.brand{display:inline-flex;align-items:center;gap:.7rem;flex-shrink:0}
+.brand__mark{
+  width:32px;height:32px;border-radius:9px;
+  background:linear-gradient(145deg,var(--ink),#24405F);
+  display:grid;place-items:center;
+  box-shadow:0 4px 12px -4px rgba(13,27,42,.5);flex-shrink:0;
+}
+.brand__mark svg{width:16px;height:16px}
+.brand__text{display:flex;flex-direction:column;line-height:1.05}
+.brand__name{font-family:var(--serif);font-size:1.15rem;font-weight:600;letter-spacing:-.025em;color:var(--ink)}
+.brand__tag{font-size:.585rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--muted-light);margin-top:.18rem}
+
+.nav__menu{display:flex;align-items:center;gap:.1rem}
+.nav__link{
+  position:relative;display:inline-block;
+  padding:.5rem .65rem;
+  font-size:.87rem;font-weight:500;color:var(--muted);
+  border-radius:999px;white-space:nowrap;
+  transition:color .2s, background-color .2s;
+}
+.nav__link:hover{color:var(--ink);background:rgba(13,27,42,.045)}
+.nav__link.is-active{color:var(--ink);font-weight:600}
+
+.nav__actions{display:flex;align-items:center;gap:.75rem;flex-shrink:0}
+
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:rgba(255,255,255,.6);place-items:center;
+}
+.nav-toggle__bars{position:relative;width:18px;height:12px;display:block}
+.nav-toggle__bars i{
+  position:absolute;left:0;width:100%;height:1.5px;background:var(--ink);border-radius:2px;
+  transition:transform .3s var(--ease), opacity .2s var(--ease), top .3s var(--ease);
+}
+.nav-toggle__bars i:nth-child(1){top:0}
+.nav-toggle__bars i:nth-child(2){top:10px}
+.nav-toggle[aria-expanded="true"] .nav-toggle__bars i:nth-child(1){top:5px;transform:rotate(45deg)}
+.nav-toggle[aria-expanded="true"] .nav-toggle__bars i:nth-child(2){top:5px;transform:rotate(-45deg)}
+
+/* ============================================================
+   PAGE HERO
+   ============================================================ */
+.page-hero{
+  position:relative;overflow:hidden;
+  padding-top:clamp(2rem,4vw,3.25rem);
+  padding-bottom:clamp(3.5rem,6vw,6rem);
+}
+.page-hero::before{
+  content:"";position:absolute;inset:-40% -10% auto 40%;height:760px;
+  background:radial-gradient(closest-side, rgba(46,68,192,.10), transparent 72%);
+  pointer-events:none;
+}
+.page-hero::after{
+  content:"";position:absolute;left:-15%;top:40%;width:520px;height:520px;
+  background:radial-gradient(closest-side, rgba(169,136,78,.10), transparent 70%);
+  pointer-events:none;
+}
+.page-hero__grid{
+  position:relative;
+  display:grid;grid-template-columns:1.05fr .95fr;
+  gap:clamp(2.5rem,6vw,5rem);align-items:center;
+}
+.page-hero__copy{max-width:600px}
+.page-hero h1{margin-bottom:1.4rem}
+.page-hero h1 em{font-style:italic;color:var(--accent);font-weight:400}
+.page-hero__lede{font-size:clamp(1.02rem,1.4vw,1.14rem);line-height:1.72;color:var(--muted);max-width:33em}
+.page-hero__actions{display:flex;flex-wrap:wrap;align-items:center;gap:.85rem;margin-top:2.25rem}
+
+.page-hero__meta{
+  display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.5rem;
+  margin-top:2.5rem;padding-top:1.75rem;border-top:1px solid var(--line);max-width:33em;
+}
+.page-hero__meta li{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:.815rem;font-weight:500;letter-spacing:.01em;color:var(--muted);
+}
+.page-hero__meta li::before{
+  content:"";width:5px;height:5px;border-radius:50%;
+  background:var(--accent);opacity:.75;flex-shrink:0;
+}
+
+.breadcrumb{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:.78rem;color:var(--muted-light);margin-bottom:1.5rem;
+}
+.breadcrumb a{color:var(--muted);transition:color .2s}
+.breadcrumb a:hover{color:var(--ink)}
+.breadcrumb .sep{opacity:.5}
+
+/* ============================================================
+   HERO VISUAL — invitation / appointment card
+   ============================================================ */
+.invite-wrap{
+  position:relative;
+  display:grid;place-items:center;
+  min-height:520px;
+  padding:1rem 0;
+}
+.invite-wrap::before{
+  content:"";position:absolute;inset:-2%;
+  background-image:radial-gradient(rgba(13,27,42,.09) 1px, transparent 1px);
+  background-size:22px 22px;
+  -webkit-mask-image:radial-gradient(closest-side, #000 30%, transparent 76%);
+  mask-image:radial-gradient(closest-side, #000 30%, transparent 76%);
+  border-radius:40px;
+  pointer-events:none;
+}
+
+.invite{
+  position:relative;z-index:2;
+  width:min(100%, 380px);
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius-xl);
+  padding:1.55rem 1.6rem 1.35rem;
+  box-shadow:var(--shadow-lg);
+}
+
+.invite__head{
+  display:grid;
+  grid-template-columns:auto 1fr;
+  gap:1.15rem;
+  align-items:center;
+  margin-bottom:1.45rem;
+}
+
+.invite__date{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  width:68px;height:68px;
+  border-radius:15px;
+  background:linear-gradient(155deg,#24405F,#0D1B2A);
+  color:#fff;
+  line-height:1;
+  flex-shrink:0;
+  box-shadow:0 10px 22px -12px rgba(13,27,42,.55);
+}
+.invite__date small{
+  font-size:.535rem;
+  font-weight:600;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  opacity:.62;
+  margin-bottom:.28rem;
+}
+.invite__date b{
+  font-family:var(--serif);
+  font-size:1.52rem;
+  font-weight:500;
+  letter-spacing:-.035em;
+  line-height:1;
+}
+.invite__date span{
+  font-size:.535rem;
+  font-weight:600;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  opacity:.62;
+  margin-top:.28rem;
+}
+
+.invite__eyebrow{
+  display:block;
+  font-size:.605rem;
+  font-weight:600;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--muted-light);
+  margin-bottom:.35rem;
+}
+.invite__name{
+  font-family:var(--serif);
+  font-size:1.22rem;
+  letter-spacing:-.024em;
+  color:var(--ink);
+  line-height:1.18;
+  font-weight:500;
+}
+
+.invite__rows{
+  display:grid;
+  gap:.7rem;
+  margin-bottom:1.4rem;
+}
+.invite__row{
+  display:grid;
+  grid-template-columns:80px 1fr;
+  gap:.75rem;
+  align-items:baseline;
+}
+.invite__row dt{
+  font-size:.605rem;
+  font-weight:600;
+  letter-spacing:.15em;
+  text-transform:uppercase;
+  color:var(--muted-light);
+  line-height:1.5;
+}
+.invite__row dd{
+  font-size:.815rem;
+  font-weight:500;
+  color:var(--ink);
+  line-height:1.45;
+  margin:0;
+}
+
+.invite__perf{
+  height:1px;
+  margin:0 -1.6rem 1.3rem;
+  background:repeating-linear-gradient(90deg, var(--line-strong) 0 5px, transparent 5px 10px);
+}
+
+.invite__slots-label{
+  font-size:.605rem;
+  font-weight:600;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted-light);
+  margin-bottom:.65rem;
+}
+.invite__slots{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.4rem;
+  margin-bottom:1.25rem;
+}
+.invite__slot{
+  font-size:.72rem;
+  font-weight:600;
+  color:var(--ink);
+  background:var(--paper-2);
+  border:1px solid var(--line);
+  border-radius:8px;
+  padding:.42rem .62rem;
+  letter-spacing:.005em;
+  font-variant-numeric:tabular-nums;
+  line-height:1;
+}
+.invite__slot--accent{
+  background:var(--accent-soft);
+  border-color:#DCE2F5;
+  color:var(--accent);
+}
+
+.invite__foot{
+  display:flex;
+  align-items:center;
+  gap:.5rem;
+  padding-top:1.05rem;
+  border-top:1px solid var(--line);
+  font-size:.735rem;
+  color:var(--muted-light);
+  letter-spacing:.005em;
+  line-height:1.4;
+}
+.invite__foot svg{width:13px;height:13px;color:var(--green);flex-shrink:0}
+
+/* Floating chips */
+.float{
+  position:absolute;z-index:4;
+  display:flex;align-items:center;gap:.7rem;
+  background:rgba(255,255,255,.97);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  border:1px solid var(--line);border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow-md);
+  animation:bob 7s ease-in-out infinite;
+}
+.float b{display:block;font-size:.775rem;font-weight:600;color:var(--ink);letter-spacing:-.005em}
+.float span{display:block;font-size:.7rem;color:var(--muted-light);margin-top:.1rem}
+.float--a{top:4%;left:-9%;animation-delay:-1.5s}
+.float--b{bottom:5%;right:-9%;animation-delay:-3.5s}
+
+.float__icon{
+  width:28px;height:28px;border-radius:9px;
+  background:var(--green-soft);color:var(--green);
+  display:grid;place-items:center;font-size:.8rem;font-weight:700;flex-shrink:0;
+}
+.float__badge{
+  width:34px;height:34px;border-radius:10px;
+  background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;
+  font-family:var(--serif);font-size:.7rem;font-weight:700;letter-spacing:.02em;
+  flex-shrink:0;
+}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+
+/* ============================================================
+   TRUST STRIP
+   ============================================================ */
+.trust-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+.trust-strip__inner{display:flex;align-items:center;gap:2rem;padding:1.6rem 0;flex-wrap:wrap}
+.trust-strip__label{
+  font-size:.685rem;font-weight:600;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--muted-light);flex-shrink:0;
+}
+.trust-strip__list{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 2.25rem;flex:1}
+.trust-strip__list li{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:.815rem;font-weight:500;color:var(--muted);letter-spacing:.005em;
+}
+.trust-strip__list svg{width:15px;height:15px;color:var(--gold);flex-shrink:0}
+
+/* ============================================================
+   WHAT TO EXPECT
+   ============================================================ */
+.expect__grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:1.25rem;
+}
+.expect-card{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius-lg);
+  padding:1.85rem 1.7rem 1.7rem;
+  transition:transform .35s var(--ease), box-shadow .35s var(--ease), border-color .3s var(--ease);
+}
+.expect-card:hover{
+  transform:translateY(-4px);
+  border-color:var(--line-strong);
+  box-shadow:var(--shadow-sm);
+}
+.expect-card__num{
+  font-family:var(--serif);
+  font-size:.72rem;
+  font-weight:600;
+  letter-spacing:.14em;
+  color:var(--accent);
+  font-variant-numeric:tabular-nums;
+}
+.expect-card__icon{
+  width:38px;height:38px;
+  border-radius:11px;
+  display:grid;place-items:center;
+  background:var(--accent-soft);
+  color:var(--accent);
+  margin:.9rem 0 1.05rem;
+}
+.expect-card__icon svg{width:18px;height:18px}
+.expect-card h3{font-size:1.09rem;margin-bottom:.5rem;letter-spacing:-.018em}
+.expect-card p{font-size:.905rem;line-height:1.68;color:var(--muted)}
+
+.expect-note{
+  display:flex;
+  align-items:center;
+  gap:1.15rem;
+  margin-top:1.5rem;
+  padding:1.35rem 1.6rem;
+  background:var(--white);
+  border:1px solid var(--line);
+  border-left:3px solid var(--gold);
+  border-radius:var(--radius);
+}
+.expect-note svg{width:20px;height:20px;color:var(--gold);flex-shrink:0}
+.expect-note p{font-size:.885rem;line-height:1.62;color:var(--muted);max-width:62em}
+.expect-note strong{color:var(--ink);font-weight:600}
+
+/* ============================================================
+   CONTACT — form + aside
+   ============================================================ */
+.contact-grid{
+  display:grid;
+  grid-template-columns:1.35fr .65fr;
+  gap:clamp(2rem,4vw,3.5rem);
+  align-items:start;
+}
+
+/* ---- Form ---- */
+.contact-form{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius-lg);
+  padding:clamp(1.5rem,3vw,2.25rem);
+  box-shadow:var(--shadow-sm);
+}
+
+.form-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:1.25rem 1.15rem;
+}
+.field{display:grid;gap:.45rem;align-content:start}
+.field--full{grid-column:1 / -1}
+
+.field__label{
+  font-size:.805rem;
+  font-weight:600;
+  color:var(--ink);
+  letter-spacing:.005em;
+  line-height:1.4;
+}
+.field__label .req{color:var(--accent);margin-left:.15rem}
+.field__hint{
+  font-size:.735rem;
+  color:var(--muted-light);
+  line-height:1.5;
+}
+
+.field input,
+.field select,
+.field textarea{
+  width:100%;
+  padding:.85rem 1rem;
+  border-radius:12px;
+  border:1px solid var(--line-strong);
+  background:var(--paper);
+  font-size:.9375rem;
+  color:var(--ink);
+  line-height:1.4;
+  transition:border-color .25s, background-color .25s, box-shadow .25s;
+}
+.field textarea{
+  resize:vertical;
+  min-height:132px;
+}
+.field input::placeholder,
+.field textarea::placeholder{color:var(--muted-light)}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus{
+  outline:none;
+  border-color:var(--accent);
+  background:var(--white);
+  box-shadow:0 0 0 3px rgba(46,68,192,.12);
+}
+
+.field select{
+  appearance:none;
+  -webkit-appearance:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M3 6l5 5 5-5' stroke='%235E6A79' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;
+  background-position:right 1rem center;
+  padding-right:2.5rem;
+  cursor:pointer;
+}
+
+.field__error{
+  font-size:.775rem;
+  line-height:1.5;
+  color:var(--error);
+  min-height:0;
+}
+.field__error:empty{display:none}
+
+.field.is-invalid input,
+.field.is-invalid select,
+.field.is-invalid textarea{
+  border-color:var(--error);
+  background:var(--error-soft);
+}
+.field.is-invalid input:focus,
+.field.is-invalid textarea:focus,
+.field.is-invalid select:focus{
+  box-shadow:0 0 0 3px rgba(180,71,47,.14);
+}
+
+/* Radio group */
+.radio-group{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.5rem;
+}
+.radio{
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  gap:.5rem;
+  padding:.58rem .9rem;
+  border-radius:999px;
+  border:1px solid var(--line-strong);
+  background:var(--paper);
+  font-size:.83rem;
+  color:var(--text);
+  cursor:pointer;
+  transition:border-color .2s, background-color .2s, color .2s;
+  line-height:1;
+}
+.radio:hover{border-color:var(--muted-light)}
+.radio input{
+  position:absolute;
+  opacity:0;
+  width:1px;height:1px;
+  pointer-events:none;
+}
+.radio__dot{
+  width:14px;height:14px;
+  border-radius:50%;
+  border:1.5px solid var(--line-strong);
+  display:grid;place-items:center;
+  flex-shrink:0;
+  transition:border-color .2s;
+}
+.radio__dot::after{
+  content:"";
+  width:7px;height:7px;
+  border-radius:50%;
+  background:var(--accent);
+  transform:scale(0);
+  transition:transform .25s var(--ease);
+}
+.radio input:checked + .radio__dot{border-color:var(--accent)}
+.radio input:checked + .radio__dot::after{transform:scale(1)}
+.radio input:focus-visible + .radio__dot{
+  outline:2px solid var(--accent);
+  outline-offset:2px;
+}
+.radio:has(input:checked){
+  border-color:var(--accent);
+  background:var(--accent-soft);
+  color:var(--accent);
+  font-weight:600;
+}
+
+/* Checkbox */
+.check{
+  position:relative;
+  display:flex;
+  align-items:flex-start;
+  gap:.7rem;
+  cursor:pointer;
+  font-size:.845rem;
+  line-height:1.55;
+  color:var(--muted);
+}
+.check input{
+  position:absolute;
+  opacity:0;
+  width:1px;height:1px;
+  pointer-events:none;
+}
+.check__box{
+  width:19px;height:19px;
+  border-radius:6px;
+  border:1.5px solid var(--line-strong);
+  background:var(--paper);
+  display:grid;place-items:center;
+  flex-shrink:0;
+  margin-top:.12rem;
+  transition:background-color .2s, border-color .2s;
+}
+.check__box svg{
+  width:11px;height:11px;
+  color:#fff;
+  opacity:0;
+  transform:scale(.6);
+  transition:opacity .2s, transform .25s var(--ease);
+}
+.check input:checked + .check__box{
+  background:var(--accent);
+  border-color:var(--accent);
+}
+.check input:checked + .check__box svg{opacity:1;transform:scale(1)}
+.check input:focus-visible + .check__box{
+  outline:2px solid var(--accent);
+  outline-offset:2px;
+}
+.check a{
+  color:var(--accent);
+  text-decoration:underline;
+  text-decoration-thickness:1px;
+  text-underline-offset:2px;
+}
+.check a:hover{color:var(--ink)}
+
+.field.is-invalid .check__box{border-color:var(--error)}
+
+/* Honeypot */
+.hp{
+  position:absolute !important;
+  left:-9999px !important;
+  top:auto !important;
+  width:1px;height:1px;
+  overflow:hidden;
+}
+
+/* Form footer */
+.form-footer{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  margin-top:1.5rem;
+  padding-top:1.35rem;
+  border-top:1px solid var(--line);
+}
+.form-footer__note{
+  font-size:.775rem;
+  line-height:1.55;
+  color:var(--muted-light);
+  max-width:26em;
+}
+.form-footer .btn{flex-shrink:0}
+
+/* Success panel */
+.form-success{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-top:3px solid var(--green);
+  border-radius:var(--radius-lg);
+  padding:clamp(1.75rem,3.5vw,2.5rem);
+  box-shadow:var(--shadow-sm);
+  text-align:left;
+}
+.form-success[hidden]{display:none}
+.form-success__icon{
+  width:48px;height:48px;
+  border-radius:50%;
+  background:var(--green-soft);
+  color:var(--green);
+  display:grid;place-items:center;
+  margin-bottom:1.25rem;
+}
+.form-success__icon svg{width:22px;height:22px}
+.form-success h3{
+  font-size:clamp(1.25rem,2.2vw,1.55rem);
+  letter-spacing:-.024em;
+  margin-bottom:.75rem;
+}
+.form-success p{
+  font-size:.945rem;
+  line-height:1.72;
+  color:var(--muted);
+  max-width:44em;
+  margin-bottom:.85rem;
+}
+.form-success strong{color:var(--ink);font-weight:600}
+.form-success__actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.75rem;
+  margin-top:1.5rem;
+  padding-top:1.35rem;
+  border-top:1px solid var(--line);
+}
+
+/* ---- Aside ---- */
+.contact-aside{
+  display:grid;
+  gap:1.15rem;
+  position:sticky;
+  top:110px;
+}
+
+.contact-card{
+  background:var(--ink);
+  color:#C6D0DC;
+  border-radius:var(--radius-lg);
+  padding:1.85rem 1.7rem;
+  position:relative;
+  overflow:hidden;
+}
+.contact-card::before{
+  content:"";position:absolute;inset:-40% -30% auto 40%;height:420px;
+  background:radial-gradient(closest-side, rgba(91,107,232,.24), transparent 70%);
+  pointer-events:none;
+}
+.contact-card__inner{position:relative;z-index:1}
+.contact-card h3{
+  color:#fff;
+  font-size:1.14rem;
+  letter-spacing:-.02em;
+  margin-bottom:.4rem;
+}
+.contact-card__sub{
+  font-size:.83rem;
+  color:#9FAEBF;
+  line-height:1.55;
+  margin-bottom:1.5rem;
+}
+
+.contact-list{display:grid;gap:1.1rem}
+.contact-list li{
+  display:grid;
+  grid-template-columns:30px 1fr;
+  gap:.85rem;
+  align-items:start;
+}
+.contact-list__icon{
+  width:30px;height:30px;
+  border-radius:9px;
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.10);
+  display:grid;place-items:center;
+  color:#9FB0E8;
+  flex-shrink:0;
+}
+.contact-list__icon svg{width:14px;height:14px}
+.contact-list__label{
+  display:block;
+  font-size:.605rem;
+  font-weight:600;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:#6E7B8B;
+  margin-bottom:.2rem;
+}
+.contact-list a,
+.contact-list span{
+  font-size:.895rem;
+  line-height:1.55;
+  color:#E8EDF3;
+  transition:color .2s;
+}
+.contact-list a:hover{color:#fff;text-decoration:underline;text-underline-offset:2px}
+
+.contact-card__divider{
+  height:1px;
+  background:rgba(255,255,255,.10);
+  margin:1.5rem 0 1.35rem;
+}
+.contact-card__note{
+  font-size:.775rem;
+  line-height:1.6;
+  color:#8D9DB0;
+  margin-bottom:1.25rem;
+}
+
+.contact-card .btn--primary{
+  background:#fff;
+  color:var(--ink);
+  box-shadow:0 10px 24px -14px rgba(0,0,0,.55);
+}
+.contact-card .btn--primary:hover{
+  background:#F2F4F8;
+  transform:translateY(-2px);
+  box-shadow:0 16px 32px -16px rgba(0,0,0,.65);
+}
+
+.contact-card__social{
+  display:flex;
+  gap:.5rem;
+  margin-top:1.35rem;
+  padding-top:1.2rem;
+  border-top:1px solid rgba(255,255,255,.10);
+}
+.contact-card__social a{
+  width:34px;height:34px;
+  border-radius:9px;
+  border:1px solid rgba(255,255,255,.14);
+  background:rgba(255,255,255,.04);
+  display:grid;place-items:center;
+  color:#A7B4C4;
+  transition:background-color .2s, color .2s, border-color .2s;
+}
+.contact-card__social a:hover{
+  background:rgba(255,255,255,.12);
+  color:#fff;
+  border-color:rgba(255,255,255,.24);
+}
+.contact-card__social svg{width:15px;height:15px}
+
+/* Response card */
+.response-card{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius-lg);
+  padding:1.5rem 1.6rem;
+}
+.response-card__head{
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+  margin-bottom:.9rem;
+}
+.response-card__dot{
+  width:8px;height:8px;
+  border-radius:50%;
+  background:var(--green);
+  box-shadow:0 0 0 4px rgba(30,122,84,.14);
+  flex-shrink:0;
+}
+.response-card h4{
+  font-family:var(--sans);
+  font-size:.72rem;
+  font-weight:600;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted-light);
+}
+.response-card p{
+  font-size:.86rem;
+  line-height:1.65;
+  color:var(--muted);
+}
+.response-card strong{color:var(--ink);font-weight:600}
+
+/* ============================================================
+   AFTER SUBMIT
+   ============================================================ */
+.after__grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:1.25rem;
+  position:relative;
+}
+.after__grid::before{
+  content:"";
+  position:absolute;
+  top:33px;
+  left:9%;
+  right:9%;
+  height:1px;
+  background:linear-gradient(90deg,transparent,var(--line-strong) 10%,var(--line-strong) 90%,transparent);
+}
+.after-step{
+  position:relative;
+  z-index:1;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  gap:1rem;
+}
+.after-step__marker{
+  width:66px;height:66px;
+  border-radius:50%;
+  background:var(--paper);
+  border:1px solid var(--line-strong);
+  display:grid;
+  place-items:center;
+  font-family:var(--serif);
+  font-size:1.02rem;
+  font-weight:600;
+  color:var(--accent);
+  font-variant-numeric:tabular-nums;
+  flex-shrink:0;
+  transition:background-color .3s, color .3s, border-color .3s, transform .3s var(--ease), box-shadow .3s var(--ease);
+}
+.after-step:hover .after-step__marker{
+  background:var(--white);
+  border-color:var(--accent);
+  color:var(--accent);
+  transform:translateY(-3px);
+  box-shadow:0 12px 28px -14px rgba(46,68,192,.45);
+}
+.after-step h3{font-size:1.03rem;letter-spacing:-.016em;margin-bottom:.4rem}
+.after-step p{font-size:.875rem;line-height:1.62;color:var(--muted);max-width:24em;margin-inline:auto}
+
+/* ============================================================
+   MAP / VISIT
+   ============================================================ */
+.visit-grid{
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  gap:clamp(2rem,4vw,3.5rem);
+  align-items:center;
+}
+
+.map{
+  position:relative;
+  aspect-ratio:16/10;
+  border-radius:var(--radius-lg);
+  border:1px solid var(--line);
+  overflow:hidden;
+  background:linear-gradient(160deg,#F2EDE3 0%,#E7E0D1 100%);
+  box-shadow:var(--shadow-sm);
+}
+.map__grid{
+  position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(13,27,42,.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(13,27,42,.07) 1px, transparent 1px);
+  background-size:36px 36px;
+  -webkit-mask-image:radial-gradient(closest-side at 55% 45%, #000 40%, transparent 100%);
+  mask-image:radial-gradient(closest-side at 55% 45%, #000 40%, transparent 100%);
+}
+.map__roads{
+  position:absolute;inset:0;
+  background:
+    linear-gradient(118deg, transparent 42%, rgba(169,136,78,.30) 42.4%, rgba(169,136,78,.30) 44.2%, transparent 44.6%),
+    linear-gradient(26deg, transparent 58%, rgba(46,68,192,.16) 58.4%, rgba(46,68,192,.16) 60%, transparent 60.4%),
+    linear-gradient(0deg, transparent 74%, rgba(13,27,42,.10) 74.2%, rgba(13,27,42,.10) 74.8%, transparent 75%);
+  pointer-events:none;
+}
+.map__block{
+  position:absolute;
+  left:47%;top:33%;
+  width:22%;height:26%;
+  border-radius:5px;
+  background:rgba(13,27,42,.10);
+  border:1px solid rgba(13,27,42,.14);
+  pointer-events:none;
+}
+.map__pin{
+  position:absolute;
+  left:54%;top:44%;
+  transform:translate(-50%,-100%);
+  z-index:3;
+  display:flex;flex-direction:column;align-items:center;
+}
+.map__pin-mark{
+  width:34px;height:34px;
+  border-radius:50% 50% 50% 0;
+  background:var(--ink);
+  border:2px solid #fff;
+  box-shadow:0 10px 22px -8px rgba(13,27,42,.5);
+  display:grid;place-items:center;
+  transform:rotate(-45deg);
+}
+.map__pin-mark svg{
+  width:14px;height:14px;
+  color:#fff;
+  transform:rotate(45deg);
+}
+.map__pulse{
+  position:absolute;
+  left:54%;top:44%;
+  width:34px;height:34px;
+  border-radius:50%;
+  background:rgba(46,68,192,.20);
+  transform:translate(-50%,-50%);
+  animation:mapPulse 3s ease-out infinite;
+  z-index:1;
+}
+@keyframes mapPulse{
+  0%{transform:translate(-50%,-50%) scale(.6);opacity:.8}
+  80%,100%{transform:translate(-50%,-50%) scale(2.6);opacity:0}
+}
+.map__label{
+  position:absolute;
+  z-index:3;
+  font-size:.665rem;
+  font-weight:600;
+  letter-spacing:.10em;
+  text-transform:uppercase;
+  color:var(--ink);
+  background:rgba(255,255,255,.94);
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:.32rem .65rem;
+  white-space:nowrap;
+  box-shadow:var(--shadow-xs);
+}
+.map__label--1{left:6%;top:12%}
+.map__label--2{right:6%;bottom:12%}
+.map__compass{
+  position:absolute;
+  right:14px;top:14px;
+  width:30px;height:30px;
+  border-radius:50%;
+  background:rgba(255,255,255,.9);
+  border:1px solid var(--line);
+  display:grid;place-items:center;
+  color:var(--muted);
+  z-index:3;
+}
+.map__compass svg{width:13px;height:13px}
+
+.visit-info h2{margin-bottom:1.1rem}
+.visit-info > p{
+  font-size:.965rem;
+  line-height:1.72;
+  color:var(--muted);
+  margin-bottom:1.75rem;
+  max-width:34em;
+}
+.visit-details{display:grid;gap:1.1rem;margin-bottom:1.75rem}
+.visit-details li{
+  display:grid;
+  grid-template-columns:auto 1fr;
+  gap:.85rem;
+  align-items:start;
+}
+.visit-details__icon{
+  width:32px;height:32px;
+  border-radius:9px;
+  background:var(--accent-soft);
+  color:var(--accent);
+  display:grid;place-items:center;
+  flex-shrink:0;
+}
+.visit-details__icon svg{width:14px;height:14px}
+.visit-details__label{
+  display:block;
+  font-size:.615rem;
+  font-weight:600;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted-light);
+  margin-bottom:.22rem;
+}
+.visit-details p{
+  font-size:.905rem;
+  line-height:1.6;
+  color:var(--text);
+}
+.visit-details a{color:var(--accent);transition:color .2s}
+.visit-details a:hover{color:var(--ink)}
+
+/* ============================================================
+   SOFT LINKS
+   ============================================================ */
+.soft-links__grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:1.25rem;
+}
+.soft-link{
+  display:flex;
+  align-items:flex-start;
+  gap:1rem;
+  padding:1.5rem 1.5rem;
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius-lg);
+  transition:transform .35s var(--ease), box-shadow .35s var(--ease), border-color .3s var(--ease);
+}
+.soft-link:hover{
+  transform:translateY(-3px);
+  border-color:var(--line-strong);
+  box-shadow:var(--shadow-sm);
+}
+.soft-link__icon{
+  width:36px;height:36px;
+  border-radius:10px;
+  background:var(--accent-soft);
+  color:var(--accent);
+  display:grid;place-items:center;
+  flex-shrink:0;
+}
+.soft-link__icon svg{width:17px;height:17px}
+.soft-link h3{
+  font-size:.99rem;
+  letter-spacing:-.014em;
+  margin-bottom:.35rem;
+}
+.soft-link p{
+  font-size:.83rem;
+  line-height:1.6;
+  color:var(--muted);
+}
+.soft-link__arrow{
+  margin-left:auto;
+  align-self:center;
+  width:26px;height:26px;
+  border-radius:50%;
+  border:1px solid var(--line);
+  display:grid;place-items:center;
+  color:var(--muted);
+  flex-shrink:0;
+  transition:background-color .25s, color .25s, border-color .25s, transform .3s var(--ease);
+}
+.soft-link__arrow svg{width:12px;height:12px}
+.soft-link:hover .soft-link__arrow{
+  background:var(--ink);
+  border-color:var(--ink);
+  color:#fff;
+  transform:translateX(2px);
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer{background:var(--ink);color:#8D9DB0;border-top:1px solid rgba(255,255,255,.09)}
+.footer__grid{
+  display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;
+  gap:clamp(2rem,4vw,3.5rem);
+  padding:clamp(3rem,5vw,4.5rem) 0 clamp(2.5rem,4vw,3.5rem);
+}
+.footer__brand .brand{margin-bottom:1.15rem}
+.footer__brand .brand__name{color:#fff}
+.footer__brand .brand__tag{color:#6E7B8B}
+.footer__brand p{color:#8D9DB0;font-size:.875rem;line-height:1.7;max-width:26em}
+
+.footer__heading{
+  font-family:var(--sans);font-size:.68rem;font-weight:600;
+  letter-spacing:.18em;text-transform:uppercase;color:#6E7B8B;margin-bottom:1.15rem;
+}
+.footer__links{display:grid;gap:.65rem}
+.footer__links a{font-size:.875rem;color:#A7B4C4;transition:color .2s}
+.footer__links a:hover{color:#fff}
+
+.footer__contact{display:grid;gap:.75rem}
+.footer__contact li{font-size:.875rem;line-height:1.55}
+.footer__contact a{color:#A7B4C4;transition:color .2s}
+.footer__contact a:hover{color:#fff}
+.footer__contact strong{display:block;color:#E8EDF3;font-weight:600;font-size:.83rem;margin-bottom:.15rem}
+
+.footer__bottom{
+  display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;
+  gap:1.25rem;padding:1.75rem 0 2.25rem;
+  border-top:1px solid rgba(255,255,255,.09);
+}
+.footer__legal{display:flex;flex-wrap:wrap;gap:.4rem 1.35rem}
+.footer__legal a{font-size:.79rem;color:#8D9DB0;transition:color .2s}
+.footer__legal a:hover{color:#fff}
+.footer__copy{font-size:.79rem;color:#6E7B8B}
+.footer__disclaimer{padding-bottom:2.5rem;font-size:.735rem;line-height:1.75;color:#5F6B7A;max-width:78em}
+.footer__disclaimer strong{color:#8D9DB0;font-weight:600}
+
+/* ============================================================
+   REVEAL
+   ============================================================ */
+.reveal{
+  opacity:0;transform:translateY(20px);
+  transition:opacity .8s var(--ease), transform .8s var(--ease);
+  transition-delay:var(--d,0ms);
+  will-change:opacity,transform;
+}
+.reveal.is-visible{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .float,.map__pulse{animation:none}
+  *{animation-duration:.001ms !important;animation-iteration-count:1 !important}
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width:1100px){
+  .nav-toggle{display:grid}
+  .nav__menu{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.25rem;
+    padding:1rem 1.25rem 1.5rem;
+    background:rgba(251,249,245,.98);
+    backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+    border-bottom:1px solid var(--line);
+    box-shadow:0 24px 40px -24px rgba(13,27,42,.28);
+    opacity:0;visibility:hidden;transform:translateY(-10px);
+    transition:opacity .28s var(--ease), transform .28s var(--ease), visibility .28s;
+  }
+  .nav__menu.is-open{opacity:1;visibility:visible;transform:none}
+  .nav__link{padding:.85rem 1rem;font-size:.95rem;border-radius:12px}
+  .nav__actions .btn{display:none}
+}
+
+@media (max-width:1024px){
+  .page-hero__grid{grid-template-columns:1fr;gap:3.25rem}
+  .page-hero__copy{max-width:none}
+  .invite-wrap{min-height:auto;padding:0}
+  .float--a{left:0}
+  .float--b{right:0}
+
+  .expect__grid{grid-template-columns:1fr}
+
+  .contact-grid{grid-template-columns:1fr;gap:2rem}
+  .contact-aside{position:static}
+
+  .after__grid{grid-template-columns:1fr;gap:1.75rem}
+  .after__grid::before{
+    left:32px;
+    right:auto;
+    top:20px;
+    bottom:20px;
+    width:1px;
+    height:auto;
+    background:linear-gradient(180deg,transparent,var(--line-strong) 8%,var(--line-strong) 92%,transparent);
+  }
+  .after-step{
+    display:grid;
+    grid-template-columns:66px 1fr;
+    gap:1.25rem;
+    align-items:start;
+    text-align:left;
+  }
+  .after-step p{margin-inline:0}
+  .after-step__marker{width:56px;height:56px;font-size:.92rem}
+  .after__grid::before{left:28px;top:14px;bottom:14px}
+
+  .visit-grid{grid-template-columns:1fr;gap:2rem}
+
+  .soft-links__grid{grid-template-columns:1fr}
+
+  .footer__grid{grid-template-columns:1fr 1fr}
+  .footer__brand{grid-column:1 / -1}
+}
+
+@media (max-width:680px){
+  .float{display:none}
+  .invite-wrap::before{inset:0}
+  .form-grid{grid-template-columns:1fr}
+  .field--full{grid-column:1}
+  .form-footer{flex-direction:column;align-items:flex-start}
+  .form-footer .btn{width:100%}
+  .trust-strip__inner{flex-direction:column;align-items:flex-start;gap:1rem}
+  .footer__grid{grid-template-columns:1fr}
+  .footer__bottom{flex-direction:column}
+  .notice__inner{padding-right:2.25rem}
+}
+
+@media (max-width:440px){
+  .invite{padding:1.3rem 1.3rem 1.15rem}
+  .invite__perf{margin:0 -1.3rem 1.2rem}
+  .invite__date{width:60px;height:60px}
+  .invite__date b{font-size:1.32rem}
+  .invite__name{font-size:1.1rem}
+  .invite__row{grid-template-columns:1fr;gap:.2rem}
+  .contact-card{padding:1.55rem 1.4rem}
+  .radio-group{gap:.4rem}
+  .radio{padding:.52rem .8rem;font-size:.8rem}
+  .after-step{grid-template-columns:48px 1fr;gap:1rem}
+  .after-step__marker{width:48px;height:48px;font-size:.85rem}
+  .after__grid::before{left:24px}
+}
+
+@media (max-width:420px){
+  .page-hero__actions .btn{width:100%}
+}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============================================================
+     FICTIONAL-BUSINESS NOTICE
+     ============================================================ -->
+<div class="notice" id="notice">
+  <div class="notice__inner">
+    <span><strong>Harborstone Financial is a fictional business.</strong> This site is a design demonstration — no real services, advice, or regulated activity is represented.</span>
+    <button class="notice__close" id="noticeClose" aria-label="Dismiss notice">
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+        <path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+</div>
+
+<!-- ============================================================
+     HEADER — 8 pages
+     ============================================================ -->
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <nav class="nav" aria-label="Primary">
+
+      <a class="brand" href="index.html" aria-label="Harborstone Financial — home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 20 20" fill="none">
+            <path d="M3 13.2c1.6 0 2.4-1.5 4-1.5s2.4 1.5 4 1.5 2.4-1.5 4-1.5" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M10 3.2l4.2 5.1H5.8L10 3.2z" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Harborstone</span>
+          <span class="brand__tag">Financial</span>
+        </span>
+      </a>
+
+      <ul class="nav__menu" id="primary-nav">
+        <li><a class="nav__link" href="index.html">Home</a></li>
+        <li><a class="nav__link" href="about.html">About</a></li>
+        <li><a class="nav__link" href="services.html">Services</a></li>
+        <li><a class="nav__link" href="who-we-help.html">Who We Help</a></li>
+        <li><a class="nav__link" href="process.html">Our Process</a></li>
+        <li><a class="nav__link" href="insights.html">Insights</a></li>
+        <li><a class="nav__link" href="faq.html">FAQ</a></li>
+        <li><a class="nav__link is-active" href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <a class="btn btn--primary btn--sm" href="#contact">
+          Start a conversation
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primary-nav">
+          <span class="nav-toggle__bars" aria-hidden="true"><i></i><i></i></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+      </div>
+
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================================================
+       PAGE HERO
+       ============================================================ -->
+  <section class="page-hero">
+    <div class="container page-hero__grid">
+
+      <div class="page-hero__copy reveal">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span>Contact</span>
+        </nav>
+
+
+        <h1>A short conversation. <em>No pitch</em>, no obligation.</h1>
+
+        <p class="page-hero__lede">
+          If something here has resonated, the next step is simple: a twenty-minute call to
+          describe your situation, ask your questions, and see whether we're a good fit. If we're
+          not, we'll tell you — and point you somewhere better.
+        </p>
+
+        <div class="page-hero__actions">
+          <a class="btn btn--primary" href="#contact">
+            Send us a message
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="btn btn--ghost" href="tel:+15550123456">Call +1 (555) 012-3456</a>
+        </div>
+
+        <ul class="page-hero__meta">
+          <li>About 20 minutes</li>
+          <li>No cost or obligation</li>
+          <li>Speak directly with an advisor</li>
+        </ul>
+      </div>
+
+      <!-- CSS-only invitation card -->
+      <div class="invite-wrap" aria-hidden="true">
+        <div class="invite">
+
+          <div class="invite__head">
+            <div class="invite__date">
+              <small>Intro</small>
+              <b>20</b>
+              <span>min</span>
+            </div>
+            <div>
+              <span class="invite__eyebrow">A conversation, not a pitch</span>
+              <p class="invite__name">Introductory call</p>
+            </div>
+          </div>
+
+          <dl class="invite__rows">
+            <div class="invite__row">
+              <dt>Format</dt>
+              <dd>Video or phone — your choice</dd>
+            </div>
+            <div class="invite__row">
+              <dt>Cost</dt>
+              <dd>No cost, no obligation</dd>
+            </div>
+            <div class="invite__row">
+              <dt>Who</dt>
+              <dd>Directly with an advisor</dd>
+            </div>
+          </dl>
+
+          <div class="invite__perf"></div>
+
+          <p class="invite__slots-label">Sample times this week</p>
+          <div class="invite__slots">
+            <span class="invite__slot invite__slot--accent">Tue · 10:00</span>
+            <span class="invite__slot">Wed · 14:30</span>
+            <span class="invite__slot">Thu · 09:00</span>
+          </div>
+
+          <div class="invite__foot">
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>You can stop at any point — no follow-up pressure.</span>
+          </div>
+        </div>
+
+        <div class="float float--a">
+          <span class="float__icon">✓</span>
+          <div>
+            <b>No obligation</b>
+            <span>Nothing to sign</span>
+          </div>
+        </div>
+
+        <div class="float float--b">
+          <span class="float__badge">1:1</span>
+          <div>
+            <b>Direct with advisor</b>
+            <span>Not a sales team</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TRUST STRIP
+       ============================================================ -->
+  <div class="trust-strip">
+    <div class="container trust-strip__inner">
+      <p class="trust-strip__label">Credentials &amp; memberships</p>
+      <ul class="trust-strip__list">
+        <li>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.5l2 1.4 2.4-.2.8 2.3 2 1.4-1 2.2.3 2.4-2.3.8-1.4 2-2.2-1-2.2 1-1.4-2-2.3-.8.3-2.4-1-2.2 2-1.4.8-2.3 2.4.2L8 1.5z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg>
+          CERTIFIED FINANCIAL PLANNER™
+        </li>
+        <li>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 12.5V6.8l6-3.8 6 3.8v5.7" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 12.5V9h5v3.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          NAPFA member firm
+        </li>
+        <li>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.8l5.2 2v4.1c0 3.1-2.2 5.4-5.2 6.3-3-.9-5.2-3.2-5.2-6.3V3.8L8 1.8z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/><path d="M5.8 8l1.6 1.6 3-3.2" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Fee-only fiduciary
+        </li>
+        <li>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.1"/><path d="M8 4.6v3.6l2.4 1.4" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Est. 2004
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       WHAT TO EXPECT
+       ============================================================ -->
+  <section class="section section--white" id="what-to-expect">
+    <div class="container">
+
+      <div class="section-head reveal">
+        <h2>What the first conversation actually is.</h2>
+        <p class="lede">
+          No preparation is required, and nothing is expected of you beyond showing up. Here's
+          what the twenty minutes are for.
+        </p>
+      </div>
+
+      <div class="expect__grid">
+
+        <article class="expect-card reveal" style="--d:0ms">
+          <span class="expect-card__num">01</span>
+          <span class="expect-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none">
+              <path d="M4 5.2h12v8.6l-4-3H4V5.2z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+              <path d="M7 9h6M7 11.2h3.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <h3>Understand your situation</h3>
+          <p>You describe what's on your mind, in your own words. No documents needed, no financial figures required. We listen first.</p>
+        </article>
+
+        <article class="expect-card reveal" style="--d:60ms">
+          <span class="expect-card__num">02</span>
+          <span class="expect-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none">
+              <circle cx="10" cy="10" r="7.2" stroke="currentColor" stroke-width="1.3"/>
+              <path d="M7.4 7.6a2.6 2.6 0 014.6 1.6c0 1-.7 1.4-1.4 1.9-.5.4-.6.7-.6 1.3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+              <circle cx="10.1" cy="14.2" r=".85" fill="currentColor"/>
+            </svg>
+          </span>
+          <h3>Answer your questions</h3>
+          <p>Including how we're paid, what we do, what we don't do, and what a relationship would actually look like.</p>
+        </article>
+
+        <article class="expect-card reveal" style="--d:120ms">
+          <span class="expect-card__num">03</span>
+          <span class="expect-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none">
+              <path d="M3 10.4l4.2 4.2L17 4.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <h3>Decide together if it's a fit</h3>
+          <p>We'll tell you honestly — including if the answer is no. A wrong fit costs both of us more than a straight answer.</p>
+        </article>
+
+      </div>
+
+      <div class="expect-note reveal">
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M10 2.8l6.4 3.3-6.4 3.3-6.4-3.3L10 2.8z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+          <path d="M3.6 10l6.4 3.3 6.4-3.3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M3.6 13.4l6.4 3.3 6.4-3.3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <p>
+          <strong>One thing to be clear about:</strong> the first call is not a discovery meeting
+          and not a planning session. It is a chance to decide whether a second conversation is
+          worth having. That's all.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT
+       ============================================================ -->
+  <section class="section" id="contact">
+    <div class="container">
+
+      <div class="section-head reveal">
+        <h2>Send us a message, or reach out directly.</h2>
+        <p class="lede">
+          Whichever is easier. The form takes a couple of minutes and goes straight to an advisor.
+          Every message gets a real reply, usually within one business day.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Form column -->
+        <div class="reveal">
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-grid">
+
+              <div class="field">
+                <label class="field__label" for="fullName">Full name<span class="req" aria-hidden="true">*</span></label>
+                <input
+                  id="fullName"
+                  name="fullName"
+                  type="text"
+                  autocomplete="name"
+                  required
+                  aria-required="true"
+                  aria-describedby="err-fullName">
+                <p class="field__error" id="err-fullName" role="alert"></p>
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="email">Email<span class="req" aria-hidden="true">*</span></label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  inputmode="email"
+                  autocomplete="email"
+                  required
+                  aria-required="true"
+                  aria-describedby="err-email">
+                <p class="field__error" id="err-email" role="alert"></p>
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="phone">Phone <span class="field__hint" style="font-weight:400">(optional)</span></label>
+                <input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  inputmode="tel"
+                  autocomplete="tel">
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="topic">What's on your mind?</label>
+                <select id="topic" name="topic">
+                  <option value="">Select a topic (optional)</option>
+                  <option value="planning">Financial planning</option>
+                  <option value="retirement">Retirement planning</option>
+                  <option value="investing">Investment planning</option>
+                  <option value="wealth">Wealth management</option>
+                  <option value="tax">Tax-efficient planning</option>
+                  <option value="estate">Estate &amp; legacy planning</option>
+                  <option value="review">Review an existing plan</option>
+                  <option value="other">Something else</option>
+                </select>
+              </div>
+
+              <div class="field field--full">
+                <label class="field__label" for="message">Your message<span class="req" aria-hidden="true">*</span></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  aria-required="true"
+                  aria-describedby="msg-hint err-message"
+                  placeholder="A sentence or two is plenty — what's prompting you to get in touch?"></textarea>
+                <p class="field__hint" id="msg-hint">No need to share account numbers or sensitive details here.</p>
+                <p class="field__error" id="err-message" role="alert"></p>
+              </div>
+
+              <fieldset class="field field--full">
+                <legend class="field__label" style="margin-bottom:.55rem">Preferred contact method</legend>
+                <div class="radio-group">
+                  <label class="radio">
+                    <input type="radio" name="contactMethod" value="email" checked>
+                    <span class="radio__dot" aria-hidden="true"></span>
+                    <span>Email</span>
+                  </label>
+                  <label class="radio">
+                    <input type="radio" name="contactMethod" value="phone">
+                    <span class="radio__dot" aria-hidden="true"></span>
+                    <span>Phone</span>
+                  </label>
+                  <label class="radio">
+                    <input type="radio" name="contactMethod" value="either">
+                    <span class="radio__dot" aria-hidden="true"></span>
+                    <span>Either</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="field field--full">
+                <label class="check" for="consent">
+                  <input
+                    type="checkbox"
+                    id="consent"
+                    name="consent"
+                    required
+                    aria-required="true"
+                    aria-describedby="err-consent">
+                  <span class="check__box" aria-hidden="true">
+                    <svg viewBox="0 0 16 16" fill="none">
+                      <path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <span class="check__text">
+                    I agree to be contacted about my enquiry, and I understand this is a
+                    demonstration site. See the <a href="#">privacy policy</a>.
+                  </span>
+                </label>
+                <p class="field__error" id="err-consent" role="alert"></p>
+              </div>
+
+            </div>
+
+            <!-- Honeypot -->
+            <div class="hp" aria-hidden="true">
+              <label for="website">Leave this field empty</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form-footer">
+              <p class="form-footer__note">
+                We reply to every message — usually within one business day, Monday to Friday.
+              </p>
+              <button class="btn btn--primary" type="submit">
+                Send message
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+          </form>
+
+          <!-- Success panel -->
+          <div class="form-success" id="formSuccess" hidden>
+            <span class="form-success__icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none">
+                <path d="M3 10.4l4.2 4.2L17 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <h3>Thanks — your message is ready.</h3>
+            <p>
+              <strong>This is a demonstration site, so nothing was actually sent or stored.</strong>
+              In a live practice, you would receive a reply from an advisor within one business
+              day, usually with a couple of times offered for a short call.
+            </p>
+            <p>
+              If you'd like to try the form again, or explore the rest of the site first, both are
+              entirely fine.
+            </p>
+            <div class="form-success__actions">
+              <button class="btn btn--ghost" type="button" id="formReset">
+                Write another message
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <a class="btn btn--ghost" href="faq.html">Read the FAQ</a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Aside -->
+        <aside class="contact-aside reveal" style="--d:80ms">
+
+          <div class="contact-card">
+            <div class="contact-card__inner">
+              <h3>Prefer a direct line?</h3>
+              <p class="contact-card__sub">Any of these reaches a real person, not a queue.</p>
+
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-list__icon" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="none">
+                      <rect x="3" y="5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.3"/>
+                      <path d="M3.4 6.2l6.6 5 6.6-5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact-list__label">Email</span>
+                    <a href="mailto:hello@harborstone.example">hello@harborstone.example</a>
+                  </div>
+                </li>
+
+                <li>
+                  <span class="contact-list__icon" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="none">
+                      <path d="M5.4 3.6h2.4l1.2 3.2-1.7 1.1a9 9 0 004.8 4.8l1.1-1.7 3.2 1.2v2.4a1.6 1.6 0 01-1.8 1.6A12.8 12.8 0 013.8 5.4a1.6 1.6 0 011.6-1.8z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact-list__label">Phone</span>
+                    <a href="tel:+15550123456">+1 (555) 012-3456</a>
+                  </div>
+                </li>
+
+                <li>
+                  <span class="contact-list__icon" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="none">
+                      <path d="M10 17.6s5.4-4.5 5.4-8.4a5.4 5.4 0 10-10.8 0c0 3.9 5.4 8.4 5.4 8.4z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+                      <circle cx="10" cy="9.2" r="1.9" stroke="currentColor" stroke-width="1.3"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact-list__label">Office</span>
+                    <span>120 Harbor Lane, Suite 400<br>Portland, ME 04101</span>
+                  </div>
+                </li>
+
+                <li>
+                  <span class="contact-list__icon" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="none">
+                      <circle cx="10" cy="10" r="7.2" stroke="currentColor" stroke-width="1.3"/>
+                      <path d="M10 5.6V10l3 1.8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact-list__label">Hours</span>
+                    <span>Mon–Fri, 9:00–17:00</span>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="contact-card__divider"></div>
+
+              <p class="contact-card__note">
+                Prefer to skip the back-and-forth? Use the scheduling link below to book a short
+                call directly. (Placeholder — no live calendar is connected on this demonstration.)
+              </p>
+
+              <a class="btn btn--primary btn--block" href="#contact">
+                Book a time directly
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+
+              <div class="contact-card__social">
+                <a href="#" aria-label="LinkedIn (placeholder)">
+                  <svg viewBox="0 0 20 20" fill="none">
+                    <rect x="3" y="3" width="14" height="14" rx="2.4" stroke="currentColor" stroke-width="1.3"/>
+                    <path d="M6.4 8.6v5M6.4 6.4v.1M9.2 13.6v-3a1.8 1.8 0 013.6 0v3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+                  </svg>
+                </a>
+                <a href="#" aria-label="X / Twitter (placeholder)">
+                  <svg viewBox="0 0 20 20" fill="none">
+                    <path d="M4.5 4.5l11 11M15.5 4.5l-11 11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                  </svg>
+                </a>
+                <a href="#" aria-label="Email (placeholder)">
+                  <svg viewBox="0 0 20 20" fill="none">
+                    <rect x="3" y="5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.3"/>
+                    <path d="M3.4 6.2l6.6 5 6.6-5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="response-card">
+            <div class="response-card__head">
+              <span class="response-card__dot" aria-hidden="true"></span>
+              <h4>Response time</h4>
+            </div>
+            <p>
+              Every message is read by an advisor, not a bot. We aim to reply within
+              <strong>one business day</strong>, and always within two.
+            </p>
+          </div>
+
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       AFTER SUBMIT
+       ============================================================ -->
+  <section class="section section--white" id="after">
+    <div class="container">
+
+      <div class="section-head section-head--center reveal">
+        <h2>What happens next.</h2>
+        <p class="lede">
+          Three steps, no surprises. If at any point you decide not to continue, that's a
+          completely acceptable outcome.
+        </p>
+      </div>
+
+      <div class="after__grid">
+
+        <article class="after-step reveal" style="--d:0ms">
+          <span class="after-step__marker">1</span>
+          <div>
+            <h3>We read your message</h3>
+            <p>Usually the same day, and always within one business day. An advisor reads it — not a support queue.</p>
+          </div>
+        </article>
+
+        <article class="after-step reveal" style="--d:80ms">
+          <span class="after-step__marker">2</span>
+          <div>
+            <h3>We reply with times</h3>
+            <p>A short personal note, plus two or three options for a twenty-minute call. Pick whichever suits.</p>
+          </div>
+        </article>
+
+        <article class="after-step reveal" style="--d:160ms">
+          <span class="after-step__marker">3</span>
+          <div>
+            <h3>You decide from there</h3>
+            <p>Book a call, ask another question, or say no thanks. All three are fine, and all three get a polite reply.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       VISIT
+       ============================================================ -->
+  <section class="section" id="visit">
+    <div class="container visit-grid">
+
+      <div class="reveal">
+        <div class="map" role="img" aria-label="Stylised illustration of the office location on Harbor Lane, Portland, Maine">
+          <div class="map__grid"></div>
+          <div class="map__roads"></div>
+          <div class="map__block"></div>
+
+          <span class="map__pulse"></span>
+          <div class="map__pin">
+            <span class="map__pin-mark">
+              <svg viewBox="0 0 20 20" fill="none">
+                <path d="M10 17.6s5.4-4.5 5.4-8.4a5.4 5.4 0 10-10.8 0c0 3.9 5.4 8.4 5.4 8.4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                <circle cx="10" cy="9.2" r="1.9" stroke="currentColor" stroke-width="1.6"/>
+              </svg>
+            </span>
+          </div>
+
+          <span class="map__label map__label--1">Harbor Lane</span>
+          <span class="map__label map__label--2">Suite 400</span>
+
+          <span class="map__compass" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M8 2.5l2 5.5-2 5.5-2-5.5 2-5.5z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+      </div>
+
+      <div class="visit-info reveal" style="--d:80ms">
+        <h2>In person, if you'd prefer.</h2>
+        <p>
+          The office is a short walk from the Old Port, on the fourth floor of a converted
+          warehouse. There is no reception desk on the ground floor — take the lift up and we'll
+          meet you. Street parking is usually available on Harbor Lane after 9am.
+        </p>
+
+        <ul class="visit-details">
+          <li>
+            <span class="visit-details__icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none">
+                <path d="M10 17.6s5.4-4.5 5.4-8.4a5.4 5.4 0 10-10.8 0c0 3.9 5.4 8.4 5.4 8.4z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+                <circle cx="10" cy="9.2" r="1.9" stroke="currentColor" stroke-width="1.3"/>
+              </svg>
+            </span>
+            <div>
+              <span class="visit-details__label">Address</span>
+              <p>120 Harbor Lane, Suite 400<br>Portland, ME 04101</p>
+            </div>
+          </li>
+
+          <li>
+            <span class="visit-details__icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none">
+                <circle cx="10" cy="10" r="7.2" stroke="currentColor" stroke-width="1.3"/>
+                <path d="M10 5.6V10l3 1.8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <div>
+              <span class="visit-details__label">Hours</span>
+              <p>Monday to Friday, 9:00–17:00<br>Evening calls by arrangement</p>
+            </div>
+          </li>
+
+          <li>
+            <span class="visit-details__icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none">
+                <path d="M5.4 3.6h2.4l1.2 3.2-1.7 1.1a9 9 0 004.8 4.8l1.1-1.7 3.2 1.2v2.4a1.6 1.6 0 01-1.8 1.6A12.8 12.8 0 013.8 5.4a1.6 1.6 0 011.6-1.8z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <div>
+              <span class="visit-details__label">Before you visit</span>
+              <p>Please call or email ahead — <a href="tel:+15550123456">+1 (555) 012-3456</a> — so we can make sure someone is free when you arrive.</p>
+            </div>
+          </li>
+        </ul>
+
+        <a class="btn btn--ghost" href="mailto:hello@harborstone.example">
+          Email us instead
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SOFT LINKS
+       ============================================================ -->
+  <section class="section section--paper2" id="not-ready">
+    <div class="container">
+
+      <div class="section-head reveal">
+        <h2>That's a perfectly good answer too.</h2>
+        <p class="lede">
+          Plenty of people read for a while before reaching out — sometimes months. If that's
+          where you are, here are three places to keep going.
+        </p>
+      </div>
+
+      <div class="soft-links__grid">
+
+        <a class="soft-link reveal" href="faq.html" style="--d:0ms">
+          <span class="soft-link__icon" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none">
+              <circle cx="10" cy="10" r="7.2" stroke="currentColor" stroke-width="1.3"/>
+              <path d="M7.4 7.6a2.6 2.6 0 014.6 1.6c0 1-.7 1.4-1.4 1.9-.5.4-.6.7-.6 1.3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+              <circle cx="10.1" cy="14.2" r=".85" fill="currentColor"/>
+            </svg>
+          </span>
+          <div>
+            <h3>Read the FAQ</h3>
+            <p>Twenty honest answers to the questions people actually ask — fees, scope, process, and fit.</p>
+          </div>
+          <span class="soft-link__arrow" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none"><path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+
+        <a class="soft-link reveal" href="insights.html" style="--d:60ms">
+          <span class="soft-link__icon" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none">
+              <path d="M3.6 4.4h8.2l3.6 3.6v7.6H3.6V4.4z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+              <path d="M6 8.6h6M6 11.2h4.4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <div>
+            <h3>Browse insights</h3>
+            <p>Plain-language articles, checklists, and a glossary — useful before you're a client, still useful if you never are.</p>
+          </div>
+          <span class="soft-link__arrow" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none"><path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+
+        <a class="soft-link reveal" href="process.html" style="--d:120ms">
+          <span class="soft-link__icon" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none">
+              <circle cx="5" cy="10" r="2" stroke="currentColor" stroke-width="1.3"/>
+              <circle cx="10" cy="10" r="2" stroke="currentColor" stroke-width="1.3"/>
+              <circle cx="15" cy="10" r="2" stroke="currentColor" stroke-width="1.3"/>
+            </svg>
+          </span>
+          <div>
+            <h3>See the process</h3>
+            <p>A clear five-step walkthrough of what actually happens, from the first call to ongoing reviews.</p>
+          </div>
+          <span class="soft-link__arrow" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none"><path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="site-footer">
+  <div class="container">
+
+    <div class="footer__grid">
+
+      <div class="footer__brand">
+        <a class="brand" href="index.html" aria-label="Harborstone Financial — home">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none">
+              <path d="M3 13.2c1.6 0 2.4-1.5 4-1.5s2.4 1.5 4 1.5 2.4-1.5 4-1.5" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M10 3.2l4.2 5.1H5.8L10 3.2z" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">Harborstone</span>
+            <span class="brand__tag">Financial</span>
+          </span>
+        </a>
+        <p>
+          An independent financial planning and wealth advisory firm helping people turn
+          complexity into a plan they understand and can keep.
+        </p>
+      </div>
+
+      <div>
+        <p class="footer__heading">Navigate</p>
+        <ul class="footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="who-we-help.html">Who We Help</a></li>
+          <li><a href="process.html">Our Process</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__heading">Resources</p>
+        <ul class="footer__links">
+          <li><a href="insights.html">Insights &amp; Resources</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="process.html">Planning checklist</a></li>
+          <li><a href="insights.html#resources">Glossary</a></li>
+          <li><a href="contact.html">Start a conversation</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__heading">Contact</p>
+        <ul class="footer__contact">
+          <li>
+            <strong>Email</strong>
+            <a href="mailto:hello@harborstone.example">hello@harborstone.example</a>
+          </li>
+          <li>
+            <strong>Phone</strong>
+            <a href="tel:+15550123456">+1 (555) 012-3456</a>
+          </li>
+          <li>
+            <strong>Office</strong>
+            120 Harbor Lane, Suite 400<br>
+            Portland, ME 04101
+          </li>
+          <li>
+            <strong>Hours</strong>
+            Monday–Friday, 9:00–17:00
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <ul class="footer__legal">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Use</a></li>
+        <li><a href="#">Financial Disclaimer</a></li>
+        <li><a href="#">Regulatory Disclosures</a></li>
+        <li><a href="#">Risk Disclosures</a></li>
+      </ul>
+      <p class="footer__copy">&copy; <span id="year">2025</span> Harborstone Financial (fictional). All rights reserved.</p>
+    </div>
+
+    <p class="footer__disclaimer">
+      <strong>Demonstration site notice.</strong> Harborstone Financial is a fictional business created for
+      design and development practice. Nothing on this website constitutes financial, investment, tax, or
+      legal advice, and no advisory services are offered or provided. All names, credentials, statistics,
+      and testimonials shown are illustrative only. Any resemblance to an actual firm is coincidental.
+      Placeholder areas for privacy, terms, disclaimers, and regulatory disclosures would require review
+      by qualified counsel before use in any real-world context.
+    </p>
+
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ----------------------------------------------------------
+     Notice bar — dismiss
+     ---------------------------------------------------------- */
+  var notice = document.getElementById('notice');
+  var noticeClose = document.getElementById('noticeClose');
+  if (notice && noticeClose) {
+    noticeClose.addEventListener('click', function () {
+      notice.classList.add('is-hidden');
+    });
+  }
+
+  /* ----------------------------------------------------------
+     Header — scrolled state
+     ---------------------------------------------------------- */
+  var header = document.getElementById('siteHeader');
+  var lastScroll = -1;
+
+  function onScroll() {
+    var y = window.scrollY || window.pageYOffset;
+    if (y === lastScroll) return;
+    lastScroll = y;
+    header.classList.toggle('is-scrolled', y > 12);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ----------------------------------------------------------
+     Mobile navigation
+     ---------------------------------------------------------- */
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('primary-nav');
+
+  function closeMenu() {
+    toggle.setAttribute('aria-expanded', 'false');
+    menu.classList.remove('is-open');
+  }
+
+  toggle.addEventListener('click', function () {
+    var open = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!open));
+    menu.classList.toggle('is-open', !open);
+  });
+
+  menu.addEventListener('click', function (e) {
+    if (e.target.closest('a')) closeMenu();
+  });
+
+  document.addEventListener('click', function (e) {
+    if (!menu.classList.contains('is-open')) return;
+    if (menu.contains(e.target) || toggle.contains(e.target)) return;
+    closeMenu();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeMenu();
+  });
+
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 1100) closeMenu();
+  });
+
+  /* ----------------------------------------------------------
+     Scroll reveal
+     ---------------------------------------------------------- */
+  var revealEls = document.querySelectorAll('.reveal');
+
+  if (prefersReduced || !('IntersectionObserver' in window)) {
+    revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+  } else {
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -60px 0px' });
+
+    revealEls.forEach(function (el) { revealObserver.observe(el); });
+  }
+
+  /* ----------------------------------------------------------
+     Contact form — validation & demonstration submit
+     ---------------------------------------------------------- */
+  var form = document.getElementById('contactForm');
+  var success = document.getElementById('formSuccess');
+  var resetBtn = document.getElementById('formReset');
+  var honeypot = document.getElementById('website');
+
+  if (form && success) {
+
+    var fields = {
+      name: {
+        input: document.getElementById('fullName'),
+        error: document.getElementById('err-fullName'),
+        validate: function (v) {
+          if (!v.trim()) return 'Please enter your name.';
+          if (v.trim().length < 2) return 'That name looks a little short.';
+          return '';
+        }
+      },
+      email: {
+        input: document.getElementById('email'),
+        error: document.getElementById('err-email'),
+        validate: function (v) {
+          if (!v.trim()) return 'Please enter your email address.';
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())) {
+            return 'That email address doesn\u2019t look quite right.';
+          }
+          return '';
+        }
+      },
+      message: {
+        input: document.getElementById('message'),
+        error: document.getElementById('err-message'),
+        validate: function (v) {
+          if (!v.trim()) return 'Please add a short message.';
+          if (v.trim().length < 10) return 'A sentence or two is plenty \u2014 just a little more.';
+          return '';
+        }
+      },
+      consent: {
+        input: document.getElementById('consent'),
+        error: document.getElementById('err-consent'),
+        validate: function () {
+          return document.getElementById('consent').checked
+            ? ''
+            : 'Please confirm you\u2019re happy to be contacted.';
+        }
+      }
+    };
+
+    function getWrapper(input) {
+      return input.closest('.field');
+    }
+
+    function showError(key, message) {
+      var f = fields[key];
+      var wrapper = getWrapper(f.input);
+      wrapper.classList.add('is-invalid');
+      f.input.setAttribute('aria-invalid', 'true');
+      f.error.textContent = message;
+    }
+
+    function clearError(key) {
+      var f = fields[key];
+      var wrapper = getWrapper(f.input);
+      wrapper.classList.remove('is-invalid');
+      f.input.removeAttribute('aria-invalid');
+      f.error.textContent = '';
+    }
+
+    function validateField(key) {
+      var f = fields[key];
+      var message = f.validate(f.input.value);
+      if (message) {
+        showError(key, message);
+        return false;
+      }
+      clearError(key);
+      return true;
+    }
+
+    // Clear errors as the user corrects them
+    Object.keys(fields).forEach(function (key) {
+      var f = fields[key];
+      var evt = f.input.type === 'checkbox' ? 'change' : 'input';
+      f.input.addEventListener(evt, function () {
+        if (getWrapper(f.input).classList.contains('is-invalid')) {
+          validateField(key);
+        }
+      });
+      f.input.addEventListener('blur', function () {
+        // Only validate on blur if the field has content (avoid nagging on tab-through)
+        if (f.input.type !== 'checkbox' && f.input.value.trim()) {
+          validateField(key);
+        }
+      });
+    });
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      // Honeypot — silently "succeed" for bots
+      if (honeypot && honeypot.value) {
+        form.hidden = true;
+        success.hidden = false;
+        return;
+      }
+
+      var order = ['name', 'email', 'message', 'consent'];
+      var firstInvalid = null;
+
+      order.forEach(function (key) {
+        var ok = validateField(key);
+        if (!ok && !firstInvalid) firstInvalid = fields[key].input;
+      });
+
+      if (firstInvalid) {
+        firstInvalid.focus({ preventScroll: false });
+        firstInvalid.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'center' });
+        return;
+      }
+
+      // Demonstrate success — nothing is actually sent
+      form.hidden = true;
+      success.hidden = false;
+      success.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'center' });
+
+      var heading = success.querySelector('h3');
+      if (heading) {
+        heading.setAttribute('tabindex', '-1');
+        heading.focus({ preventScroll: true });
+      }
+    });
+
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        form.reset();
+        Object.keys(fields).forEach(clearError);
+        form.hidden = false;
+        success.hidden = true;
+        var first = document.getElementById('fullName');
+        if (first) first.focus();
+      });
+    }
+  }
+
+  /* ----------------------------------------------------------
+     Footer year
+     ---------------------------------------------------------- */
+  var yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+})();
+</script>
+</body>
+</html>

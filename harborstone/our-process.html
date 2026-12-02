@@ -1,0 +1,1822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Process — Harborstone Financial</title>
+<meta name="description" content="A clear five-step process: introductory conversation, discovery, planning, implementation, and ongoing guidance. No obligation at any point, no sales pitch.">
+<meta name="theme-color" content="#FBF9F5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   DESIGN TOKENS
+   ============================================================ */
+:root{
+  --ink:#0D1B2A;
+  --ink-2:#132539;
+  --text:#25313F;
+  --muted:#5E6A79;
+  --muted-light:#8B96A3;
+  --line:#E6E0D6;
+  --line-strong:#D8D1C4;
+  --paper:#FBF9F5;
+  --paper-2:#F3EFE7;
+  --white:#FFFFFF;
+  --accent:#2E44C0;
+  --accent-2:#5B6BE8;
+  --accent-soft:#EEF0FC;
+  --gold:#A9884E;
+
+  --shadow-xs:0 1px 2px rgba(13,27,42,.06);
+  --shadow-sm:0 2px 6px rgba(13,27,42,.05), 0 12px 24px -14px rgba(13,27,42,.16);
+  --shadow-md:0 18px 40px -20px rgba(13,27,42,.28), 0 4px 12px rgba(13,27,42,.05);
+  --shadow-lg:0 40px 80px -34px rgba(13,27,42,.38), 0 8px 24px -14px rgba(13,27,42,.14);
+
+  --serif:"Fraunces", Georgia, "Times New Roman", serif;
+  --sans:"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --container:1180px;
+  --radius-sm:10px;
+  --radius:16px;
+  --radius-lg:22px;
+  --radius-xl:28px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+/* ============================================================
+   BASE
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body,h1,h2,h3,h4,p,ul,figure,blockquote,dl,dd,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+img,svg{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+
+body{
+  font-family:var(--sans);
+  font-size:1.0625rem;
+  line-height:1.65;
+  color:var(--text);
+  background:var(--paper);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
+}
+
+::selection{background:var(--accent);color:#fff}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;
+}
+
+.skip-link{
+  position:absolute;left:1rem;top:-100px;z-index:200;
+  background:var(--ink);color:#fff;padding:.75rem 1.25rem;border-radius:999px;
+  font-size:.875rem;font-weight:600;transition:top .2s var(--ease);
+}
+.skip-link:focus{top:1rem}
+
+/* ============================================================
+   TYPOGRAPHY
+   ============================================================ */
+h1,h2,h3,h4{
+  font-family:var(--serif);
+  color:var(--ink);
+  font-weight:500;
+  letter-spacing:-.02em;
+  line-height:1.08;
+  font-optical-sizing:auto;
+}
+h1{font-size:clamp(2.35rem,4.6vw,3.6rem);line-height:1.04;letter-spacing:-.032em}
+h2{font-size:clamp(1.9rem,3.5vw,2.9rem);line-height:1.06;letter-spacing:-.03em}
+h3{font-size:1.2rem;line-height:1.32;letter-spacing:-.015em;font-weight:600}
+
+p{color:var(--text)}
+
+.lede{
+  font-size:clamp(1.05rem,1.5vw,1.18rem);
+  line-height:1.7;
+  color:var(--muted);
+}
+
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.65rem;
+  font-family:var(--sans);
+  font-size:.715rem;font-weight:600;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--accent);
+  margin:0 0 1.15rem;
+}
+.eyebrow::before{content:"";width:24px;height:1px;background:currentColor;opacity:.55}
+.eyebrow--light{color:#9FB0E8}
+
+/* ============================================================
+   LAYOUT
+   ============================================================ */
+.container{width:min(100% - 2.5rem, var(--container));margin-inline:auto}
+section[id]{scroll-margin-top:96px}
+
+.section{padding:clamp(4.25rem,8vw,7.5rem) 0}
+.section--tight{padding:clamp(3.25rem,6vw,5rem) 0}
+.section--paper2{background:var(--paper-2)}
+.section--white{background:var(--white)}
+
+.section-head{max-width:660px;margin-bottom:clamp(2.25rem,4vw,3.5rem)}
+.section-head p{margin-top:1.1rem}
+.section-head--center{margin-inline:auto;text-align:center}
+.section-head--center .eyebrow{justify-content:center}
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  font-family:var(--sans);font-size:.9375rem;font-weight:600;
+  letter-spacing:-.005em;line-height:1;text-decoration:none;
+  border-radius:999px;padding:1rem 1.65rem;border:1px solid transparent;
+  cursor:pointer;white-space:nowrap;
+  transition:transform .3s var(--ease), box-shadow .3s var(--ease),
+             background-color .25s, color .25s, border-color .25s;
+}
+.btn svg{width:15px;height:15px;transition:transform .3s var(--ease)}
+
+.btn--primary{background:var(--ink);color:#fff;box-shadow:var(--shadow-sm)}
+.btn--primary:hover{background:var(--ink-2);transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.btn--primary:hover svg{transform:translateX(3px)}
+
+.btn--ghost{background:transparent;color:var(--ink);border-color:var(--line-strong)}
+.btn--ghost:hover{background:var(--white);border-color:var(--ink);transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+.btn--ghost:hover svg{transform:translateX(3px)}
+
+.btn--light{background:#fff;color:var(--ink);box-shadow:0 10px 30px -14px rgba(0,0,0,.6)}
+.btn--light:hover{transform:translateY(-2px);box-shadow:0 18px 40px -18px rgba(0,0,0,.7)}
+.btn--light:hover svg{transform:translateX(3px)}
+
+.btn--sm{padding:.75rem 1.25rem;font-size:.875rem}
+
+/* ============================================================
+   NOTICE BAR
+   ============================================================ */
+.notice{background:var(--ink);color:#C8D1DC;font-size:.78rem;letter-spacing:.01em;position:relative;z-index:60}
+.notice__inner{display:flex;align-items:center;justify-content:center;gap:1rem;padding:.6rem 1rem;text-align:center}
+.notice strong{color:#fff;font-weight:600}
+.notice__close{
+  position:absolute;right:.75rem;top:50%;transform:translateY(-50%);
+  width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+  color:#C8D1DC;transition:background .2s,color .2s;
+}
+.notice__close:hover{background:rgba(255,255,255,.12);color:#fff}
+.notice.is-hidden{display:none}
+
+/* ============================================================
+   HEADER — 8 pages
+   ============================================================ */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,249,245,.78);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid transparent;
+  transition:background-color .3s var(--ease), border-color .3s var(--ease), box-shadow .3s var(--ease);
+}
+.site-header.is-scrolled{
+  background:rgba(251,249,245,.95);
+  border-bottom-color:var(--line);
+  box-shadow:0 1px 0 rgba(13,27,42,.02);
+}
+
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;min-height:76px}
+
+.brand{display:inline-flex;align-items:center;gap:.7rem;flex-shrink:0}
+.brand__mark{
+  width:32px;height:32px;border-radius:9px;
+  background:linear-gradient(145deg,var(--ink),#24405F);
+  display:grid;place-items:center;
+  box-shadow:0 4px 12px -4px rgba(13,27,42,.5);flex-shrink:0;
+}
+.brand__mark svg{width:16px;height:16px}
+.brand__text{display:flex;flex-direction:column;line-height:1.05}
+.brand__name{font-family:var(--serif);font-size:1.15rem;font-weight:600;letter-spacing:-.025em;color:var(--ink)}
+.brand__tag{font-size:.585rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--muted-light);margin-top:.18rem}
+
+.nav__menu{display:flex;align-items:center;gap:.1rem}
+.nav__link{
+  position:relative;display:inline-block;
+  padding:.5rem .65rem;
+  font-size:.87rem;font-weight:500;color:var(--muted);
+  border-radius:999px;white-space:nowrap;
+  transition:color .2s, background-color .2s;
+}
+.nav__link:hover{color:var(--ink);background:rgba(13,27,42,.045)}
+.nav__link.is-active{color:var(--ink);font-weight:600}
+
+.nav__actions{display:flex;align-items:center;gap:.75rem;flex-shrink:0}
+
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:rgba(255,255,255,.6);place-items:center;
+}
+.nav-toggle__bars{position:relative;width:18px;height:12px;display:block}
+.nav-toggle__bars i{
+  position:absolute;left:0;width:100%;height:1.5px;background:var(--ink);border-radius:2px;
+  transition:transform .3s var(--ease), opacity .2s var(--ease), top .3s var(--ease);
+}
+.nav-toggle__bars i:nth-child(1){top:0}
+.nav-toggle__bars i:nth-child(2){top:10px}
+.nav-toggle[aria-expanded="true"] .nav-toggle__bars i:nth-child(1){top:5px;transform:rotate(45deg)}
+.nav-toggle[aria-expanded="true"] .nav-toggle__bars i:nth-child(2){top:5px;transform:rotate(-45deg)}
+
+/* ============================================================
+   PAGE HERO
+   ============================================================ */
+.page-hero{
+  position:relative;overflow:hidden;
+  padding-top:clamp(2rem,4vw,3.25rem);
+  padding-bottom:clamp(3.5rem,6vw,6rem);
+}
+.page-hero::before{
+  content:"";position:absolute;inset:-40% -10% auto 40%;height:760px;
+  background:radial-gradient(closest-side, rgba(46,68,192,.10), transparent 72%);
+  pointer-events:none;
+}
+.page-hero::after{
+  content:"";position:absolute;left:-15%;top:40%;width:520px;height:520px;
+  background:radial-gradient(closest-side, rgba(169,136,78,.10), transparent 70%);
+  pointer-events:none;
+}
+.page-hero__grid{
+  position:relative;
+  display:grid;grid-template-columns:1.05fr .95fr;
+  gap:clamp(2.5rem,6vw,5rem);align-items:center;
+}
+.page-hero__copy{max-width:600px}
+.page-hero h1{margin-bottom:1.4rem}
+.page-hero h1 em{font-style:italic;color:var(--accent);font-weight:400}
+.page-hero__lede{font-size:clamp(1.02rem,1.4vw,1.14rem);line-height:1.72;color:var(--muted);max-width:33em}
+.page-hero__actions{display:flex;flex-wrap:wrap;align-items:center;gap:.85rem;margin-top:2.25rem}
+
+.page-hero__meta{
+  display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.5rem;
+  margin-top:2.5rem;padding-top:1.75rem;border-top:1px solid var(--line);max-width:33em;
+}
+.page-hero__meta li{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:.815rem;font-weight:500;letter-spacing:.01em;color:var(--muted);
+}
+.page-hero__meta li::before{
+  content:"";width:5px;height:5px;border-radius:50%;
+  background:var(--accent);opacity:.75;flex-shrink:0;
+}
+
+.breadcrumb{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:.78rem;color:var(--muted-light);margin-bottom:1.5rem;
+}
+.breadcrumb a{color:var(--muted);transition:color .2s}
+.breadcrumb a:hover{color:var(--ink)}
+.breadcrumb .sep{opacity:.5}
+
+/* ============================================================
+   HERO VISUAL — journey card
+   ============================================================ */
+.journey-wrap{
+  position:relative;
+  display:grid;place-items:center;
+  min-height:480px;
+  padding:1rem 0;
+}
+.journey-wrap::before{
+  content:"";position:absolute;inset:-2%;
+  background-image:radial-gradient(rgba(13,27,42,.09) 1px, transparent 1px);
+  background-size:22px 22px;
+  -webkit-mask-image:radial-gradient(closest-side, #000 30%, transparent 76%);
+  mask-image:radial-gradient(closest-side, #000 30%, transparent 76%);
+  border-radius:40px;
+  pointer-events:none;
+}
+
+.journey{
+  position:relative;z-index:2;
+  width:min(100%, 390px);
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius-xl);
+  padding:1.65rem 1.6rem 1.35rem;
+  box-shadow:var(--shadow-lg);
+}
+
+.journey__head{
+  padding-bottom:1.15rem;
+  border-bottom:1px solid var(--line);
+  margin-bottom:1.25rem;
+}
+.journey__eyebrow{
+  display:block;
+  font-size:.615rem;font-weight:600;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--muted-light);
+  margin-bottom:.45rem;
+}
+.journey__title{
+  font-family:var(--serif);
+  font-size:1.32rem;
+  letter-spacing:-.025em;
+  color:var(--ink);
+  line-height:1.18;
+  font-weight:500;
+}
+.journey__title em{font-style:italic;color:var(--accent);font-weight:400}
+
+.journey__steps{display:grid;gap:0}
+
+.journey-step{
+  position:relative;
+  display:grid;
+  grid-template-columns:36px 1fr;
+  gap:.9rem;
+  align-items:start;
+  padding-bottom:1.15rem;
+}
+.journey-step:last-child{padding-bottom:0}
+.journey-step::before{
+  content:"";
+  position:absolute;
+  left:18px;
+  top:36px;
+  bottom:0;
+  width:1px;
+  transform:translateX(-50%);
+  background:linear-gradient(180deg,var(--line-strong) 0%,var(--line-strong) 65%,transparent 100%);
+}
+.journey-step:last-child::before{display:none}
+
+.journey-step__dot{
+  position:relative;
+  width:36px;height:36px;
+  border-radius:50%;
+  background:var(--paper);
+  border:1px solid var(--line-strong);
+  display:grid;place-items:center;
+  font-family:var(--serif);
+  font-size:.76rem;font-weight:600;
+  color:var(--muted);
+  font-variant-numeric:tabular-nums;
+  z-index:1;
+  flex-shrink:0;
+  transition:background-color .3s, color .3s, border-color .3s;
+}
+
+.journey-step.is-active .journey-step__dot{
+  background:var(--ink);
+  border-color:var(--ink);
+  color:#fff;
+  box-shadow:0 0 0 4px rgba(46,68,192,.13);
+}
+.journey-step.is-active .journey-step__dot::after{
+  content:"";
+  position:absolute;
+  inset:-3px;
+  border-radius:50%;
+  border:1px solid var(--accent);
+  opacity:0;
+  pointer-events:none;
+  animation:ringPulse 2.8s ease-out infinite;
+}
+@keyframes ringPulse{
+  0%{opacity:.45;transform:scale(1)}
+  80%,100%{opacity:0;transform:scale(1.4)}
+}
+
+.journey-step__text{padding-top:.3rem}
+.journey-step__text b{
+  display:block;
+  font-size:.855rem;
+  font-weight:600;
+  color:var(--ink);
+  letter-spacing:-.008em;
+  line-height:1.35;
+}
+.journey-step__text span{
+  display:block;
+  font-size:.735rem;
+  color:var(--muted-light);
+  margin-top:.15rem;
+}
+
+.journey__foot{
+  display:flex;align-items:center;gap:.5rem;
+  margin-top:1.25rem;
+  padding-top:1.1rem;
+  border-top:1px solid var(--line);
+  font-size:.735rem;
+  color:var(--muted-light);
+  letter-spacing:.005em;
+}
+.journey__foot svg{width:13px;height:13px;color:var(--accent);flex-shrink:0}
+
+/* Floating chips */
+.float{
+  position:absolute;z-index:4;
+  display:flex;align-items:center;gap:.7rem;
+  background:rgba(255,255,255,.97);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  border:1px solid var(--line);border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow-md);
+  animation:bob 7s ease-in-out infinite;
+}
+.float b{display:block;font-size:.775rem;font-weight:600;color:var(--ink);letter-spacing:-.005em}
+.float span{display:block;font-size:.7rem;color:var(--muted-light);margin-top:.1rem}
+.float--a{top:4%;left:-8%;animation-delay:-1.5s}
+.float--b{bottom:6%;right:-8%;animation-delay:-3.5s}
+
+.float__icon{
+  width:28px;height:28px;border-radius:9px;
+  background:#E6F4EC;color:#1E7A54;
+  display:grid;place-items:center;font-size:.8rem;font-weight:700;flex-shrink:0;
+}
+.float__badge{
+  width:34px;height:34px;border-radius:10px;
+  background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;
+  font-family:var(--serif);font-size:.66rem;font-weight:700;letter-spacing:.02em;
+  flex-shrink:0;
+}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+
+/* ============================================================
+   TRUST STRIP
+   ============================================================ */
+.trust-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+.trust-strip__inner{display:flex;align-items:center;gap:2rem;padding:1.6rem 0;flex-wrap:wrap}
+.trust-strip__label{
+  font-size:.685rem;font-weight:600;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--muted-light);flex-shrink:0;
+}
+.trust-strip__list{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 2.25rem;flex:1}
+.trust-strip__list li{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:.815rem;font-weight:500;color:var(--muted);letter-spacing:.005em;
+}
+.trust-strip__list svg{width:15px;height:15px;color:var(--gold);flex-shrink:0}
+
+/* ============================================================
+   TIMELINE
+   ============================================================ */
+.timeline{
+  display:grid;
+  gap:2.5rem;
+}
+
+.tl-step{
+  display:grid;
+  grid-template-columns:60px 1fr;
+  gap:clamp(1.25rem,3vw,2rem);
+}
+
+.tl-step__rail{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  align-self:stretch;
+}
+
+.tl-step__num{
+  width:56px;height:56px;
+  border-radius:50%;
+  background:var(--white);
+  border:1px solid var(--line-strong);
+  display:grid;place-items:center;
+  font-family:var(--serif);
+  font-size:1.02rem;font-weight:600;
+  color:var(--accent);
+  font-variant-numeric:tabular-nums;
+  position:relative;
+  z-index:1;
+  flex-shrink:0;
+  box-shadow:var(--shadow-xs);
+  transition:background-color .3s, color .3s, border-color .3s;
+}
+.tl-step:hover .tl-step__num{
+  background:var(--ink);
+  border-color:var(--ink);
+  color:#fff;
+}
+
+.tl-step__connector{
+  position:absolute;
+  left:50%;
+  top:56px;
+  bottom:-2.5rem;
+  width:1px;
+  transform:translateX(-50%);
+  background:linear-gradient(180deg, var(--line-strong) 0%, var(--line-strong) 60%, transparent 100%);
+}
+.tl-step:last-child .tl-step__connector{display:none}
+
+.tl-step__content{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius-lg);
+  padding:clamp(1.5rem,3vw,2.25rem);
+  transition:border-color .3s var(--ease), box-shadow .3s var(--ease);
+}
+.tl-step:hover .tl-step__content{
+  border-color:var(--line-strong);
+  box-shadow:var(--shadow-sm);
+}
+
+.tl-step__header{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:1rem;
+  flex-wrap:wrap;
+  margin-bottom:1rem;
+}
+.tl-step__eyebrow{
+  display:block;
+  font-size:.685rem;
+  font-weight:600;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted-light);
+  margin-bottom:.5rem;
+}
+.tl-step__header h2{
+  font-size:clamp(1.35rem,2.4vw,1.72rem);
+  letter-spacing:-.028em;
+  margin-bottom:0;
+}
+.tl-step__badge{
+  display:inline-flex;
+  align-items:center;
+  gap:.4rem;
+  font-size:.685rem;
+  font-weight:600;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  padding:.36rem .72rem;
+  border-radius:999px;
+  white-space:nowrap;
+  background:var(--accent-soft);
+  color:var(--accent);
+  border:1px solid #DCE2F5;
+}
+
+.tl-step__lede{
+  font-size:.975rem;
+  line-height:1.72;
+  color:var(--muted);
+  max-width:46em;
+  margin-bottom:1.5rem;
+}
+
+.tl-step__details{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:1.5rem 2.5rem;
+  padding-top:1.5rem;
+  border-top:1px solid var(--line);
+}
+
+.tl-block h4{
+  font-family:var(--sans);
+  font-size:.665rem;
+  font-weight:600;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted-light);
+  margin-bottom:.7rem;
+  line-height:1.4;
+}
+.tl-block ul{display:grid;gap:.55rem}
+.tl-block li{
+  display:flex;
+  align-items:flex-start;
+  gap:.6rem;
+  font-size:.88rem;
+  line-height:1.58;
+  color:var(--text);
+}
+.tl-block li svg{
+  width:13px;height:13px;
+  color:var(--accent);
+  flex-shrink:0;
+  margin-top:.3rem;
+}
+
+/* ============================================================
+   DARK BAND — RELATIONSHIP
+   ============================================================ */
+.dark-band{
+  position:relative;overflow:hidden;
+  background:var(--ink);color:#C6D0DC;
+  padding:clamp(4.25rem,8vw,7rem) 0;
+}
+.dark-band::before{
+  content:"";position:absolute;inset:-50% 10% auto -10%;height:820px;
+  background:radial-gradient(closest-side, rgba(91,107,232,.20), transparent 70%);
+  pointer-events:none;
+}
+.dark-band::after{
+  content:"";position:absolute;right:-12%;bottom:-48%;width:640px;height:640px;
+  background:radial-gradient(closest-side, rgba(169,136,78,.14), transparent 70%);
+  pointer-events:none;
+}
+.dark-band .container{position:relative;z-index:1}
+.dark-band__head{max-width:660px;margin-bottom:clamp(2.25rem,4vw,3.25rem)}
+.dark-band h2{color:#fff;margin-bottom:1.15rem}
+.dark-band__lead{color:#A7B4C4;font-size:1rem;line-height:1.75;max-width:34em}
+
+.dark-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.dark-card{
+  padding:1.9rem 1.75rem;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:var(--radius-lg);
+  background:rgba(255,255,255,.028);
+  transition:background-color .3s, border-color .3s, transform .35s var(--ease);
+}
+.dark-card:hover{
+  background:rgba(255,255,255,.06);
+  border-color:rgba(255,255,255,.2);
+  transform:translateY(-3px);
+}
+.dark-card__num{
+  font-family:var(--serif);font-size:.7rem;font-weight:600;
+  letter-spacing:.16em;color:#6E82D6;font-variant-numeric:tabular-nums;
+}
+.dark-card h3{color:#fff;font-size:1.04rem;margin:.9rem 0 .55rem}
+.dark-card p{color:#9FAEBF;font-size:.895rem;line-height:1.7}
+
+/* ============================================================
+   PREP
+   ============================================================ */
+.prep__grid{
+  display:grid;
+  grid-template-columns:.85fr 1.15fr;
+  gap:clamp(2.5rem,6vw,5rem);
+  align-items:start;
+}
+.prep__lead{position:sticky;top:110px}
+.prep__lead p{margin-top:1.35rem;max-width:26em}
+
+.prep-card{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius-lg);
+  padding:clamp(1.5rem,3vw,2.25rem);
+  box-shadow:var(--shadow-sm);
+}
+.prep-card__head{
+  padding-bottom:1.25rem;
+  border-bottom:1px solid var(--line);
+  margin-bottom:1.5rem;
+}
+.prep-card__eyebrow{
+  display:block;
+  font-size:.615rem;
+  font-weight:600;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--muted-light);
+  margin-bottom:.4rem;
+}
+.prep-card__title{
+  font-family:var(--serif);
+  font-size:1.24rem;
+  letter-spacing:-.022em;
+  color:var(--ink);
+  line-height:1.22;
+  font-weight:500;
+}
+
+.prep-card__cols{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:1.75rem 2rem;
+}
+.prep-col h4{
+  font-family:var(--sans);
+  font-size:.635rem;
+  font-weight:600;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted-light);
+  margin-bottom:.85rem;
+  line-height:1.4;
+}
+.prep-list{display:grid;gap:.7rem}
+.prep-list li{
+  display:flex;
+  align-items:flex-start;
+  gap:.6rem;
+  font-size:.855rem;
+  line-height:1.55;
+  color:var(--text);
+}
+.prep-list li svg{
+  width:14px;height:14px;
+  flex-shrink:0;
+  margin-top:.28rem;
+}
+.prep-list li svg.is-accent{color:var(--accent)}
+.prep-list li svg.is-muted{color:var(--muted-light)}
+
+.prep-card__note{
+  margin-top:1.5rem;
+  padding-top:1.25rem;
+  border-top:1px solid var(--line);
+  font-size:.795rem;
+  line-height:1.65;
+  color:var(--muted-light);
+}
+
+/* ============================================================
+   CTA
+   ============================================================ */
+.cta{
+  position:relative;overflow:hidden;
+  background:var(--ink);color:#C6D0DC;
+  padding:clamp(4.5rem,9vw,8rem) 0;
+}
+.cta::before{
+  content:"";position:absolute;inset:-60% 20% auto -10%;height:900px;
+  background:radial-gradient(closest-side, rgba(91,107,232,.22), transparent 70%);
+  pointer-events:none;
+}
+.cta::after{
+  content:"";position:absolute;right:-10%;bottom:-50%;width:700px;height:700px;
+  background:radial-gradient(closest-side, rgba(169,136,78,.16), transparent 70%);
+  pointer-events:none;
+}
+.cta__inner{position:relative;z-index:1;max-width:720px;margin-inline:auto;text-align:center}
+.cta h2{color:#fff;font-size:clamp(2.1rem,4.4vw,3.4rem);margin-bottom:1.25rem}
+.cta__lede{color:#A7B4C4;font-size:1.0625rem;line-height:1.7;max-width:34em;margin-inline:auto}
+.cta__actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.85rem;margin-top:2.5rem}
+.cta__actions .btn--ghost{color:#E8EDF3;border-color:rgba(255,255,255,.28)}
+.cta__actions .btn--ghost:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.5);color:#fff}
+.cta__points{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:.65rem 1.9rem;
+  margin-top:2.5rem;padding-top:2rem;
+  border-top:1px solid rgba(255,255,255,.10);
+}
+.cta__points li{display:flex;align-items:center;gap:.5rem;font-size:.815rem;color:#8D9DB0}
+.cta__points svg{width:14px;height:14px;color:#5FBF8E;flex-shrink:0}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer{background:var(--ink);color:#8D9DB0;border-top:1px solid rgba(255,255,255,.09)}
+.footer__grid{
+  display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;
+  gap:clamp(2rem,4vw,3.5rem);
+  padding:clamp(3rem,5vw,4.5rem) 0 clamp(2.5rem,4vw,3.5rem);
+}
+.footer__brand .brand{margin-bottom:1.15rem}
+.footer__brand .brand__name{color:#fff}
+.footer__brand .brand__tag{color:#6E7B8B}
+.footer__brand p{color:#8D9DB0;font-size:.875rem;line-height:1.7;max-width:26em}
+
+.footer__heading{
+  font-family:var(--sans);font-size:.68rem;font-weight:600;
+  letter-spacing:.18em;text-transform:uppercase;color:#6E7B8B;margin-bottom:1.15rem;
+}
+.footer__links{display:grid;gap:.65rem}
+.footer__links a{font-size:.875rem;color:#A7B4C4;transition:color .2s}
+.footer__links a:hover{color:#fff}
+
+.footer__contact{display:grid;gap:.75rem}
+.footer__contact li{font-size:.875rem;line-height:1.55}
+.footer__contact a{color:#A7B4C4;transition:color .2s}
+.footer__contact a:hover{color:#fff}
+.footer__contact strong{display:block;color:#E8EDF3;font-weight:600;font-size:.83rem;margin-bottom:.15rem}
+
+.footer__bottom{
+  display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;
+  gap:1.25rem;padding:1.75rem 0 2.25rem;
+  border-top:1px solid rgba(255,255,255,.09);
+}
+.footer__legal{display:flex;flex-wrap:wrap;gap:.4rem 1.35rem}
+.footer__legal a{font-size:.79rem;color:#8D9DB0;transition:color .2s}
+.footer__legal a:hover{color:#fff}
+.footer__copy{font-size:.79rem;color:#6E7B8B}
+.footer__disclaimer{padding-bottom:2.5rem;font-size:.735rem;line-height:1.75;color:#5F6B7A;max-width:78em}
+.footer__disclaimer strong{color:#8D9DB0;font-weight:600}
+
+/* ============================================================
+   REVEAL
+   ============================================================ */
+.reveal{
+  opacity:0;transform:translateY(20px);
+  transition:opacity .8s var(--ease), transform .8s var(--ease);
+  transition-delay:var(--d,0ms);
+  will-change:opacity,transform;
+}
+.reveal.is-visible{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .float{animation:none}
+  .journey-step.is-active .journey-step__dot::after{animation:none}
+  *{animation-duration:.001ms !important;animation-iteration-count:1 !important}
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width:1100px){
+  .nav-toggle{display:grid}
+  .nav__menu{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.25rem;
+    padding:1rem 1.25rem 1.5rem;
+    background:rgba(251,249,245,.98);
+    backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+    border-bottom:1px solid var(--line);
+    box-shadow:0 24px 40px -24px rgba(13,27,42,.28);
+    opacity:0;visibility:hidden;transform:translateY(-10px);
+    transition:opacity .28s var(--ease), transform .28s var(--ease), visibility .28s;
+  }
+  .nav__menu.is-open{opacity:1;visibility:visible;transform:none}
+  .nav__link{padding:.85rem 1rem;font-size:.95rem;border-radius:12px}
+  .nav__actions .btn{display:none}
+}
+
+@media (max-width:1024px){
+  .page-hero__grid{grid-template-columns:1fr;gap:3.25rem}
+  .page-hero__copy{max-width:none}
+  .journey-wrap{min-height:auto;padding:0}
+  .float--a{left:0}
+  .float--b{right:0}
+
+  .prep__grid{grid-template-columns:1fr;gap:2.5rem}
+  .prep__lead{position:static}
+
+  .dark-grid{grid-template-columns:1fr}
+
+  .footer__grid{grid-template-columns:1fr 1fr}
+  .footer__brand{grid-column:1 / -1}
+}
+
+@media (max-width:820px){
+  .timeline{gap:2rem}
+  .tl-step{
+    grid-template-columns:44px 1fr;
+    gap:1rem;
+  }
+  .tl-step__num{
+    width:44px;height:44px;
+    font-size:.9rem;
+  }
+  .tl-step__connector{top:44px}
+  .tl-step__details{grid-template-columns:1fr;gap:1.25rem}
+}
+
+@media (max-width:680px){
+  .float{display:none}
+  .journey-wrap::before{inset:0}
+  .prep-card__cols{grid-template-columns:1fr;gap:1.5rem}
+  .trust-strip__inner{flex-direction:column;align-items:flex-start;gap:1rem}
+  .footer__grid{grid-template-columns:1fr}
+  .footer__bottom{flex-direction:column}
+  .notice__inner{padding-right:2.25rem}
+}
+
+@media (max-width:440px){
+  .journey{padding:1.35rem 1.3rem 1.15rem}
+  .journey-step{grid-template-columns:32px 1fr;gap:.75rem}
+  .journey-step__dot{width:32px;height:32px;font-size:.7rem}
+  .journey-step::before{left:16px;top:32px}
+  .journey-step.is-active .journey-step__dot::after{inset:-2px}
+  .tl-step__header{gap:.65rem}
+  .tl-step__badge{font-size:.645rem;padding:.3rem .6rem}
+}
+
+@media (max-width:420px){
+  .page-hero__actions .btn{width:100%}
+  .cta__actions .btn{width:100%}
+}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============================================================
+     FICTIONAL-BUSINESS NOTICE
+     ============================================================ -->
+<div class="notice" id="notice">
+  <div class="notice__inner">
+    <span><strong>Harborstone Financial is a fictional business.</strong> This site is a design demonstration — no real services, advice, or regulated activity is represented.</span>
+    <button class="notice__close" id="noticeClose" aria-label="Dismiss notice">
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+        <path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+</div>
+
+<!-- ============================================================
+     HEADER — 8 pages
+     ============================================================ -->
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <nav class="nav" aria-label="Primary">
+
+      <a class="brand" href="index.html" aria-label="Harborstone Financial — home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 20 20" fill="none">
+            <path d="M3 13.2c1.6 0 2.4-1.5 4-1.5s2.4 1.5 4 1.5 2.4-1.5 4-1.5" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M10 3.2l4.2 5.1H5.8L10 3.2z" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Harborstone</span>
+          <span class="brand__tag">Financial</span>
+        </span>
+      </a>
+
+      <ul class="nav__menu" id="primary-nav">
+        <li><a class="nav__link" href="index.html">Home</a></li>
+        <li><a class="nav__link" href="about.html">About</a></li>
+        <li><a class="nav__link" href="services.html">Services</a></li>
+        <li><a class="nav__link" href="who-we-help.html">Who We Help</a></li>
+        <li><a class="nav__link is-active" href="process.html" aria-current="page">Our Process</a></li>
+        <li><a class="nav__link" href="insights.html">Insights</a></li>
+        <li><a class="nav__link" href="faq.html">FAQ</a></li>
+        <li><a class="nav__link" href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <a class="btn btn--primary btn--sm" href="contact.html">
+          Start a conversation
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primary-nav">
+          <span class="nav-toggle__bars" aria-hidden="true"><i></i><i></i></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+      </div>
+
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================================================
+       PAGE HERO
+       ============================================================ -->
+  <section class="page-hero">
+    <div class="container page-hero__grid">
+
+      <div class="page-hero__copy reveal">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span>Our Process</span>
+        </nav>
+
+
+        <h1>You should know exactly what happens <em>next</em>.</h1>
+
+        <p class="page-hero__lede">
+          Most people arrive with a version of the same question: what actually happens after I get
+          in touch? Here is the honest answer — a clear sequence of conversations, a written plan,
+          and a relationship that continues long after the plan is delivered.
+        </p>
+
+        <div class="page-hero__actions">
+          <a class="btn btn--primary" href="contact.html">
+            Start a conversation
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="btn btn--ghost" href="#timeline">See the five steps</a>
+        </div>
+
+        <ul class="page-hero__meta">
+          <li>Five clear steps</li>
+          <li>No obligation at any point</li>
+          <li>No sales pitch</li>
+        </ul>
+      </div>
+
+      <!-- CSS-only journey card -->
+      <div class="journey-wrap" aria-hidden="true">
+        <div class="journey">
+          <div class="journey__head">
+            <span class="journey__eyebrow">The journey</span>
+            <p class="journey__title">Five <em>steps</em>, start to finish</p>
+          </div>
+
+          <ol class="journey__steps">
+            <li class="journey-step is-active">
+              <span class="journey-step__dot">01</span>
+              <div class="journey-step__text">
+                <b>Introductory conversation</b>
+                <span>~20 minutes · no cost</span>
+              </div>
+            </li>
+
+            <li class="journey-step">
+              <span class="journey-step__dot">02</span>
+              <div class="journey-step__text">
+                <b>Discovery</b>
+                <span>1–2 meetings</span>
+              </div>
+            </li>
+
+            <li class="journey-step">
+              <span class="journey-step__dot">03</span>
+              <div class="journey-step__text">
+                <b>Planning</b>
+                <span>2–4 weeks</span>
+              </div>
+            </li>
+
+            <li class="journey-step">
+              <span class="journey-step__dot">04</span>
+              <div class="journey-step__text">
+                <b>Implementation</b>
+                <span>Sequenced over time</span>
+              </div>
+            </li>
+
+            <li class="journey-step">
+              <span class="journey-step__dot">05</span>
+              <div class="journey-step__text">
+                <b>Ongoing guidance</b>
+                <span>Annual + as needed</span>
+              </div>
+            </li>
+          </ol>
+
+          <div class="journey__foot">
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>No obligation at any point</span>
+          </div>
+        </div>
+
+        <div class="float float--a">
+          <span class="float__icon">✓</span>
+          <div>
+            <b>No obligation</b>
+            <span>Stop at any step</span>
+          </div>
+        </div>
+
+        <div class="float float--b">
+          <span class="float__badge">PDF</span>
+          <div>
+            <b>Written plan</b>
+            <span>Yours to keep</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TRUST STRIP
+       ============================================================ -->
+  <div class="trust-strip">
+    <div class="container trust-strip__inner">
+      <p class="trust-strip__label">Credentials &amp; memberships</p>
+      <ul class="trust-strip__list">
+        <li>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.5l2 1.4 2.4-.2.8 2.3 2 1.4-1 2.2.3 2.4-2.3.8-1.4 2-2.2-1-2.2 1-1.4-2-2.3-.8.3-2.4-1-2.2 2-1.4.8-2.3 2.4.2L8 1.5z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg>
+          CERTIFIED FINANCIAL PLANNER™
+        </li>
+        <li>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 12.5V6.8l6-3.8 6 3.8v5.7" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 12.5V9h5v3.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          NAPFA member firm
+        </li>
+        <li>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.8l5.2 2v4.1c0 3.1-2.2 5.4-5.2 6.3-3-.9-5.2-3.2-5.2-6.3V3.8L8 1.8z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/><path d="M5.8 8l1.6 1.6 3-3.2" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Fee-only fiduciary
+        </li>
+        <li>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.1"/><path d="M8 4.6v3.6l2.4 1.4" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Est. 2004
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       TIMELINE
+       ============================================================ -->
+  <section class="section section--white" id="timeline">
+    <div class="container">
+
+      <div class="section-head reveal">
+        <h2>A clear sequence, from first call to ongoing guidance.</h2>
+        <p class="lede">
+          Five steps, no surprises. Each one has a purpose and an end point, and you can stop at
+          any of them without pressure.
+        </p>
+      </div>
+
+      <ol class="timeline">
+
+        <!-- Step 01 -->
+        <li class="tl-step reveal" style="--d:0ms">
+          <div class="tl-step__rail">
+            <span class="tl-step__num">01</span>
+            <span class="tl-step__connector" aria-hidden="true"></span>
+          </div>
+          <div class="tl-step__content">
+            <header class="tl-step__header">
+              <div>
+                <span class="tl-step__eyebrow">Step 01 · ~20 minutes</span>
+                <h2>Introductory conversation</h2>
+              </div>
+              <span class="tl-step__badge">No cost</span>
+            </header>
+
+            <p class="tl-step__lede">
+              A short call to understand your situation, answer your questions, and see whether
+              we're a good fit. No documents required, no preparation necessary.
+            </p>
+
+            <div class="tl-step__details">
+              <div class="tl-block">
+                <h4>What happens</h4>
+                <ul>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    You describe your situation in your own words
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    We ask a few questions to understand your priorities
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    You ask us anything — including how we're paid
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    We tell you honestly whether we think we can help
+                  </li>
+                </ul>
+              </div>
+
+              <div class="tl-block">
+                <h4>What you'll leave with</h4>
+                <ul>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    A clear sense of whether we're the right fit
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Answers to any questions you brought
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    No pressure and no follow-up sales calls
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Step 02 -->
+        <li class="tl-step reveal" style="--d:80ms">
+          <div class="tl-step__rail">
+            <span class="tl-step__num">02</span>
+            <span class="tl-step__connector" aria-hidden="true"></span>
+          </div>
+          <div class="tl-step__content">
+            <header class="tl-step__header">
+              <div>
+                <span class="tl-step__eyebrow">Step 02 · 1–2 meetings</span>
+                <h2>Discovery</h2>
+              </div>
+              <span class="tl-step__badge">Prep helpful</span>
+            </header>
+
+            <p class="tl-step__lede">
+              A deeper look at your goals, concerns, priorities, and current financial position.
+              This is where the plan starts to take shape.
+            </p>
+
+            <div class="tl-step__details">
+              <div class="tl-block">
+                <h4>What happens</h4>
+                <ul>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    A structured conversation about goals and priorities
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    A review of accounts, income, and obligations
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Clarifying questions about risk, timeline, and family
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Identifying the two or three decisions that matter most
+                  </li>
+                </ul>
+              </div>
+
+              <div class="tl-block">
+                <h4>What you'll need</h4>
+                <ul>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Recent statements from accounts you hold
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    A rough sense of income, expenses, and debts
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Any existing plans or documents you'd like reviewed
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Step 03 -->
+        <li class="tl-step reveal" style="--d:160ms">
+          <div class="tl-step__rail">
+            <span class="tl-step__num">03</span>
+            <span class="tl-step__connector" aria-hidden="true"></span>
+          </div>
+          <div class="tl-step__content">
+            <header class="tl-step__header">
+              <div>
+                <span class="tl-step__eyebrow">Step 03 · 2–4 weeks</span>
+                <h2>Planning</h2>
+              </div>
+              <span class="tl-step__badge">Written plan</span>
+            </header>
+
+            <p class="tl-step__lede">
+              We build a written plan, identify the priorities that matter most, and walk you
+              through it. The plan is yours to keep.
+            </p>
+
+            <div class="tl-step__details">
+              <div class="tl-block">
+                <h4>What happens</h4>
+                <ul>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    We analyse your position and model the options
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    We draft a written plan with clear recommendations
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    We walk you through it in plain language
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    You ask questions, and we revise where needed
+                  </li>
+                </ul>
+              </div>
+
+              <div class="tl-block">
+                <h4>What you'll get</h4>
+                <ul>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    A written plan you can keep and refer back to
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    A prioritised list of next actions
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Clear reasoning behind every recommendation
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Step 04 -->
+        <li class="tl-step reveal" style="--d:240ms">
+          <div class="tl-step__rail">
+            <span class="tl-step__num">04</span>
+            <span class="tl-step__connector" aria-hidden="true"></span>
+          </div>
+          <div class="tl-step__content">
+            <header class="tl-step__header">
+              <div>
+                <span class="tl-step__eyebrow">Step 04 · Sequenced</span>
+                <h2>Implementation</h2>
+              </div>
+              <span class="tl-step__badge">Coordinated</span>
+            </header>
+
+            <p class="tl-step__lede">
+              We put the recommendations into action, in the right order, and coordinate with your
+              CPA or attorney where needed.
+            </p>
+
+            <div class="tl-step__details">
+              <div class="tl-block">
+                <h4>What happens</h4>
+                <ul>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    We agree the order in which to act
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    We coordinate with your other professionals
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    We handle the paperwork where appropriate
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    We confirm each step is complete before moving on
+                  </li>
+                </ul>
+              </div>
+
+              <div class="tl-block">
+                <h4>What you can expect</h4>
+                <ul>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    A clear sequence, not a flood of tasks
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Coordination with your CPA and attorney
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    No product sales, ever
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Plain-language updates as things progress
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Step 05 -->
+        <li class="tl-step reveal" style="--d:320ms">
+          <div class="tl-step__rail">
+            <span class="tl-step__num">05</span>
+            <span class="tl-step__connector" aria-hidden="true"></span>
+          </div>
+          <div class="tl-step__content">
+            <header class="tl-step__header">
+              <div>
+                <span class="tl-step__eyebrow">Step 05 · Annual + as needed</span>
+                <h2>Ongoing guidance</h2>
+              </div>
+              <span class="tl-step__badge">Long-term</span>
+            </header>
+
+            <p class="tl-step__lede">
+              Regular reviews, adjustments as circumstances change, and a relationship that
+              continues. This is where most of the value is built.
+            </p>
+
+            <div class="tl-step__details">
+              <div class="tl-block">
+                <h4>What happens</h4>
+                <ul>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    An annual review at minimum
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    More frequent reviews around transitions
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Proactive conversations when something changes
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Adjustments to the plan as life evolves
+                  </li>
+                </ul>
+              </div>
+
+              <div class="tl-block">
+                <h4>What you can expect</h4>
+                <ul>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    A review schedule you can plan around
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Prompt replies to questions
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    A single point of contact who knows your whole picture
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    No surprises on fees
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DARK BAND — THE RELATIONSHIP
+       ============================================================ -->
+  <section class="dark-band" id="relationship">
+    <div class="container">
+
+      <div class="dark-band__head reveal">
+        <h2>What happens after the plan is delivered.</h2>
+        <p class="dark-band__lead">
+          A plan is a beginning, not an end. Most of the value of an advisory relationship is built
+          in the years after the first document is written — in reviews, in adjustments, and in the
+          conversations that happen when life changes.
+        </p>
+      </div>
+
+      <div class="dark-grid">
+
+        <article class="dark-card reveal" style="--d:0ms">
+          <span class="dark-card__num">01</span>
+          <h3>How we communicate</h3>
+          <p>
+            Phone, email, video, or in person — whichever suits the conversation. You'll always
+            speak with the advisor who knows your plan, not a call centre or an account manager.
+          </p>
+        </article>
+
+        <article class="dark-card reveal" style="--d:80ms">
+          <span class="dark-card__num">02</span>
+          <h3>How often we meet</h3>
+          <p>
+            At least once a year, more often around transitions. The schedule is agreed in advance,
+            so you know what to expect and when.
+          </p>
+        </article>
+
+        <article class="dark-card reveal" style="--d:160ms">
+          <span class="dark-card__num">03</span>
+          <h3>What you can expect</h3>
+          <p>
+            Plain language, written plans, prompt replies, and no surprises on fees. If something
+            is unclear, the fault is ours, not yours.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PREP
+       ============================================================ -->
+  <section class="section" id="prep">
+    <div class="container prep__grid">
+
+      <div class="prep__lead reveal">
+        <h2>A little preparation goes a long way.</h2>
+        <p class="lede">
+          You don't need to have everything organised before the first conversation. But a few
+          documents to hand can make the second meeting more productive.
+        </p>
+      </div>
+
+      <aside class="prep-card reveal" style="--d:80ms">
+        <div class="prep-card__head">
+          <span class="prep-card__eyebrow">Prep checklist</span>
+          <p class="prep-card__title">Helpful to bring, if you can.</p>
+        </div>
+
+        <div class="prep-card__cols">
+          <div class="prep-col">
+            <h4>Helpful to have ready</h4>
+            <ul class="prep-list">
+              <li>
+                <svg class="is-accent" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Recent account statements
+              </li>
+              <li>
+                <svg class="is-accent" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                A rough sense of monthly income and expenses
+              </li>
+              <li>
+                <svg class="is-accent" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Any existing financial plan or documents
+              </li>
+              <li>
+                <svg class="is-accent" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                A list of questions you'd like answered
+              </li>
+            </ul>
+          </div>
+
+          <div class="prep-col">
+            <h4>Not required, but useful</h4>
+            <ul class="prep-list">
+              <li>
+                <svg class="is-muted" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Recent tax returns
+              </li>
+              <li>
+                <svg class="is-muted" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Insurance policy summaries
+              </li>
+              <li>
+                <svg class="is-muted" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Details of employer benefits
+              </li>
+              <li>
+                <svg class="is-muted" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Estate documents, if they exist
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="prep-card__note">
+          None of this is a prerequisite. If you don't have it to hand, we'll work it out together.
+        </p>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA
+       ============================================================ -->
+  <section class="cta" id="contact">
+    <div class="container">
+      <div class="cta__inner reveal">
+
+        <h2>Let's start with step one.</h2>
+        <p class="cta__lede">
+          A short introductory call — no cost, no obligation, and no sales pitch. We'll listen to
+          your situation, answer your questions, and tell you honestly whether we're the right fit.
+        </p>
+
+        <div class="cta__actions">
+          <a class="btn btn--light" href="contact.html">
+            Schedule an introductory call
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="contact.html">Send us a note</a>
+        </div>
+
+        <ul class="cta__points">
+          <li>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            About 20 minutes
+          </li>
+          <li>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            No cost or obligation
+          </li>
+          <li>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Speak directly with an advisor
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="site-footer">
+  <div class="container">
+
+    <div class="footer__grid">
+
+      <div class="footer__brand">
+        <a class="brand" href="index.html" aria-label="Harborstone Financial — home">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none">
+              <path d="M3 13.2c1.6 0 2.4-1.5 4-1.5s2.4 1.5 4 1.5 2.4-1.5 4-1.5" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M10 3.2l4.2 5.1H5.8L10 3.2z" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">Harborstone</span>
+            <span class="brand__tag">Financial</span>
+          </span>
+        </a>
+        <p>
+          An independent financial planning and wealth advisory firm helping people turn
+          complexity into a plan they understand and can keep.
+        </p>
+      </div>
+
+      <div>
+        <p class="footer__heading">Navigate</p>
+        <ul class="footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="who-we-help.html">Who We Help</a></li>
+          <li><a href="process.html">Our Process</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__heading">Resources</p>
+        <ul class="footer__links">
+          <li><a href="insights.html">Insights &amp; Resources</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="process.html">Planning checklist</a></li>
+          <li><a href="insights.html">Glossary</a></li>
+          <li><a href="contact.html">Start a conversation</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__heading">Contact</p>
+        <ul class="footer__contact">
+          <li>
+            <strong>Email</strong>
+            <a href="mailto:hello@harborstone.example">hello@harborstone.example</a>
+          </li>
+          <li>
+            <strong>Phone</strong>
+            <a href="tel:+15550123456">+1 (555) 012-3456</a>
+          </li>
+          <li>
+            <strong>Office</strong>
+            120 Harbor Lane, Suite 400<br>
+            Portland, ME 04101
+          </li>
+          <li>
+            <strong>Hours</strong>
+            Monday–Friday, 9:00–17:00
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <ul class="footer__legal">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Use</a></li>
+        <li><a href="#">Financial Disclaimer</a></li>
+        <li><a href="#">Regulatory Disclosures</a></li>
+        <li><a href="#">Risk Disclosures</a></li>
+      </ul>
+      <p class="footer__copy">&copy; <span id="year">2025</span> Harborstone Financial (fictional). All rights reserved.</p>
+    </div>
+
+    <p class="footer__disclaimer">
+      <strong>Demonstration site notice.</strong> Harborstone Financial is a fictional business created for
+      design and development practice. Nothing on this website constitutes financial, investment, tax, or
+      legal advice, and no advisory services are offered or provided. All names, credentials, statistics,
+      and testimonials shown are illustrative only. Any resemblance to an actual firm is coincidental.
+      Placeholder areas for privacy, terms, disclaimers, and regulatory disclosures would require review
+      by qualified counsel before use in any real-world context.
+    </p>
+
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ----------------------------------------------------------
+     Notice bar — dismiss
+     ---------------------------------------------------------- */
+  var notice = document.getElementById('notice');
+  var noticeClose = document.getElementById('noticeClose');
+  if (notice && noticeClose) {
+    noticeClose.addEventListener('click', function () {
+      notice.classList.add('is-hidden');
+    });
+  }
+
+  /* ----------------------------------------------------------
+     Header — scrolled state
+     ---------------------------------------------------------- */
+  var header = document.getElementById('siteHeader');
+  var lastScroll = -1;
+
+  function onScroll() {
+    var y = window.scrollY || window.pageYOffset;
+    if (y === lastScroll) return;
+    lastScroll = y;
+    header.classList.toggle('is-scrolled', y > 12);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ----------------------------------------------------------
+     Mobile navigation
+     ---------------------------------------------------------- */
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('primary-nav');
+
+  function closeMenu() {
+    toggle.setAttribute('aria-expanded', 'false');
+    menu.classList.remove('is-open');
+  }
+
+  toggle.addEventListener('click', function () {
+    var open = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!open));
+    menu.classList.toggle('is-open', !open);
+  });
+
+  menu.addEventListener('click', function (e) {
+    if (e.target.closest('a')) closeMenu();
+  });
+
+  document.addEventListener('click', function (e) {
+    if (!menu.classList.contains('is-open')) return;
+    if (menu.contains(e.target) || toggle.contains(e.target)) return;
+    closeMenu();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeMenu();
+  });
+
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 1100) closeMenu();
+  });
+
+  /* ----------------------------------------------------------
+     Scroll reveal
+     ---------------------------------------------------------- */
+  var revealEls = document.querySelectorAll('.reveal');
+
+  if (prefersReduced || !('IntersectionObserver' in window)) {
+    revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+  } else {
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+
+    revealEls.forEach(function (el) { revealObserver.observe(el); });
+  }
+
+  /* ----------------------------------------------------------
+     Footer year
+     ---------------------------------------------------------- */
+  var yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+})();
+</script>
+</body>
+</html>

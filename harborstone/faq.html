@@ -1,0 +1,1904 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ — Harborstone Financial</title>
+<meta name="description" content="Common questions about working with Harborstone Financial — who we work with, what happens at the first conversation, how fees work, what's in scope, and how the ongoing relationship functions.">
+<meta name="theme-color" content="#FBF9F5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   DESIGN TOKENS
+   ============================================================ */
+:root{
+  --ink:#0D1B2A;
+  --ink-2:#132539;
+  --text:#25313F;
+  --muted:#5E6A79;
+  --muted-light:#8B96A3;
+  --line:#E6E0D6;
+  --line-strong:#D8D1C4;
+  --paper:#FBF9F5;
+  --paper-2:#F3EFE7;
+  --white:#FFFFFF;
+  --accent:#2E44C0;
+  --accent-2:#5B6BE8;
+  --accent-soft:#EEF0FC;
+  --gold:#A9884E;
+  --green:#1E7A54;
+  --green-soft:#E6F4EC;
+
+  --shadow-xs:0 1px 2px rgba(13,27,42,.06);
+  --shadow-sm:0 2px 6px rgba(13,27,42,.05), 0 12px 24px -14px rgba(13,27,42,.16);
+  --shadow-md:0 18px 40px -20px rgba(13,27,42,.28), 0 4px 12px rgba(13,27,42,.05);
+  --shadow-lg:0 40px 80px -34px rgba(13,27,42,.38), 0 8px 24px -14px rgba(13,27,42,.14);
+
+  --serif:"Fraunces", Georgia, "Times New Roman", serif;
+  --sans:"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --container:1180px;
+  --radius-sm:10px;
+  --radius:16px;
+  --radius-lg:22px;
+  --radius-xl:28px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+/* ============================================================
+   BASE
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body,h1,h2,h3,h4,p,ul,figure,blockquote,dl,dd,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+img,svg{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+
+body{
+  font-family:var(--sans);
+  font-size:1.0625rem;
+  line-height:1.65;
+  color:var(--text);
+  background:var(--paper);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
+}
+
+::selection{background:var(--accent);color:#fff}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;
+}
+
+.skip-link{
+  position:absolute;left:1rem;top:-100px;z-index:200;
+  background:var(--ink);color:#fff;padding:.75rem 1.25rem;border-radius:999px;
+  font-size:.875rem;font-weight:600;transition:top .2s var(--ease);
+}
+.skip-link:focus{top:1rem}
+
+/* ============================================================
+   TYPOGRAPHY
+   ============================================================ */
+h1,h2,h3,h4{
+  font-family:var(--serif);
+  color:var(--ink);
+  font-weight:500;
+  letter-spacing:-.02em;
+  line-height:1.08;
+  font-optical-sizing:auto;
+}
+h1{font-size:clamp(2.35rem,4.6vw,3.6rem);line-height:1.04;letter-spacing:-.032em}
+h2{font-size:clamp(1.9rem,3.5vw,2.9rem);line-height:1.06;letter-spacing:-.03em}
+h3{font-size:1.2rem;line-height:1.32;letter-spacing:-.015em;font-weight:600}
+
+p{color:var(--text)}
+
+.lede{
+  font-size:clamp(1.05rem,1.5vw,1.18rem);
+  line-height:1.7;
+  color:var(--muted);
+}
+
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.65rem;
+  font-family:var(--sans);
+  font-size:.715rem;font-weight:600;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--accent);
+  margin:0 0 1.15rem;
+}
+.eyebrow::before{content:"";width:24px;height:1px;background:currentColor;opacity:.55}
+.eyebrow--light{color:#9FB0E8}
+
+/* ============================================================
+   LAYOUT
+   ============================================================ */
+.container{width:min(100% - 2.5rem, var(--container));margin-inline:auto}
+section[id]{scroll-margin-top:96px}
+
+.section{padding:clamp(4.25rem,8vw,7.5rem) 0}
+.section--tight{padding:clamp(3.25rem,6vw,5rem) 0}
+.section--paper2{background:var(--paper-2)}
+.section--white{background:var(--white)}
+
+.section-head{max-width:660px;margin-bottom:clamp(2.25rem,4vw,3.5rem)}
+.section-head p{margin-top:1.1rem}
+.section-head--center{margin-inline:auto;text-align:center}
+.section-head--center .eyebrow{justify-content:center}
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  font-family:var(--sans);font-size:.9375rem;font-weight:600;
+  letter-spacing:-.005em;line-height:1;text-decoration:none;
+  border-radius:999px;padding:1rem 1.65rem;border:1px solid transparent;
+  cursor:pointer;white-space:nowrap;
+  transition:transform .3s var(--ease), box-shadow .3s var(--ease),
+             background-color .25s, color .25s, border-color .25s;
+}
+.btn svg{width:15px;height:15px;transition:transform .3s var(--ease)}
+
+.btn--primary{background:var(--ink);color:#fff;box-shadow:var(--shadow-sm)}
+.btn--primary:hover{background:var(--ink-2);transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.btn--primary:hover svg{transform:translateX(3px)}
+
+.btn--ghost{background:transparent;color:var(--ink);border-color:var(--line-strong)}
+.btn--ghost:hover{background:var(--white);border-color:var(--ink);transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+.btn--ghost:hover svg{transform:translateX(3px)}
+
+.btn--light{background:#fff;color:var(--ink);box-shadow:0 10px 30px -14px rgba(0,0,0,.6)}
+.btn--light:hover{transform:translateY(-2px);box-shadow:0 18px 40px -18px rgba(0,0,0,.7)}
+.btn--light:hover svg{transform:translateX(3px)}
+
+.btn--sm{padding:.75rem 1.25rem;font-size:.875rem}
+
+/* ============================================================
+   NOTICE BAR
+   ============================================================ */
+.notice{background:var(--ink);color:#C8D1DC;font-size:.78rem;letter-spacing:.01em;position:relative;z-index:60}
+.notice__inner{display:flex;align-items:center;justify-content:center;gap:1rem;padding:.6rem 1rem;text-align:center}
+.notice strong{color:#fff;font-weight:600}
+.notice__close{
+  position:absolute;right:.75rem;top:50%;transform:translateY(-50%);
+  width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+  color:#C8D1DC;transition:background .2s,color .2s;
+}
+.notice__close:hover{background:rgba(255,255,255,.12);color:#fff}
+.notice.is-hidden{display:none}
+
+/* ============================================================
+   HEADER — 8 pages
+   ============================================================ */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,249,245,.78);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid transparent;
+  transition:background-color .3s var(--ease), border-color .3s var(--ease), box-shadow .3s var(--ease);
+}
+.site-header.is-scrolled{
+  background:rgba(251,249,245,.95);
+  border-bottom-color:var(--line);
+  box-shadow:0 1px 0 rgba(13,27,42,.02);
+}
+
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;min-height:76px}
+
+.brand{display:inline-flex;align-items:center;gap:.7rem;flex-shrink:0}
+.brand__mark{
+  width:32px;height:32px;border-radius:9px;
+  background:linear-gradient(145deg,var(--ink),#24405F);
+  display:grid;place-items:center;
+  box-shadow:0 4px 12px -4px rgba(13,27,42,.5);flex-shrink:0;
+}
+.brand__mark svg{width:16px;height:16px}
+.brand__text{display:flex;flex-direction:column;line-height:1.05}
+.brand__name{font-family:var(--serif);font-size:1.15rem;font-weight:600;letter-spacing:-.025em;color:var(--ink)}
+.brand__tag{font-size:.585rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--muted-light);margin-top:.18rem}
+
+.nav__menu{display:flex;align-items:center;gap:.1rem}
+.nav__link{
+  position:relative;display:inline-block;
+  padding:.5rem .65rem;
+  font-size:.87rem;font-weight:500;color:var(--muted);
+  border-radius:999px;white-space:nowrap;
+  transition:color .2s, background-color .2s;
+}
+.nav__link:hover{color:var(--ink);background:rgba(13,27,42,.045)}
+.nav__link.is-active{color:var(--ink);font-weight:600}
+
+.nav__actions{display:flex;align-items:center;gap:.75rem;flex-shrink:0}
+
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:rgba(255,255,255,.6);place-items:center;
+}
+.nav-toggle__bars{position:relative;width:18px;height:12px;display:block}
+.nav-toggle__bars i{
+  position:absolute;left:0;width:100%;height:1.5px;background:var(--ink);border-radius:2px;
+  transition:transform .3s var(--ease), opacity .2s var(--ease), top .3s var(--ease);
+}
+.nav-toggle__bars i:nth-child(1){top:0}
+.nav-toggle__bars i:nth-child(2){top:10px}
+.nav-toggle[aria-expanded="true"] .nav-toggle__bars i:nth-child(1){top:5px;transform:rotate(45deg)}
+.nav-toggle[aria-expanded="true"] .nav-toggle__bars i:nth-child(2){top:5px;transform:rotate(-45deg)}
+
+/* ============================================================
+   PAGE HERO
+   ============================================================ */
+.page-hero{
+  position:relative;overflow:hidden;
+  padding-top:clamp(2rem,4vw,3.25rem);
+  padding-bottom:clamp(3.5rem,6vw,6rem);
+}
+.page-hero::before{
+  content:"";position:absolute;inset:-40% -10% auto 40%;height:760px;
+  background:radial-gradient(closest-side, rgba(46,68,192,.10), transparent 72%);
+  pointer-events:none;
+}
+.page-hero::after{
+  content:"";position:absolute;left:-15%;top:40%;width:520px;height:520px;
+  background:radial-gradient(closest-side, rgba(169,136,78,.10), transparent 70%);
+  pointer-events:none;
+}
+.page-hero__grid{
+  position:relative;
+  display:grid;grid-template-columns:1.05fr .95fr;
+  gap:clamp(2.5rem,6vw,5rem);align-items:center;
+}
+.page-hero__copy{max-width:600px}
+.page-hero h1{margin-bottom:1.4rem}
+.page-hero h1 em{font-style:italic;color:var(--accent);font-weight:400}
+.page-hero__lede{font-size:clamp(1.02rem,1.4vw,1.14rem);line-height:1.72;color:var(--muted);max-width:33em}
+.page-hero__actions{display:flex;flex-wrap:wrap;align-items:center;gap:.85rem;margin-top:2.25rem}
+
+.page-hero__meta{
+  display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.5rem;
+  margin-top:2.5rem;padding-top:1.75rem;border-top:1px solid var(--line);max-width:33em;
+}
+.page-hero__meta li{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:.815rem;font-weight:500;letter-spacing:.01em;color:var(--muted);
+}
+.page-hero__meta li::before{
+  content:"";width:5px;height:5px;border-radius:50%;
+  background:var(--accent);opacity:.75;flex-shrink:0;
+}
+
+.breadcrumb{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:.78rem;color:var(--muted-light);margin-bottom:1.5rem;
+}
+.breadcrumb a{color:var(--muted);transition:color .2s}
+.breadcrumb a:hover{color:var(--ink)}
+.breadcrumb .sep{opacity:.5}
+
+/* ============================================================
+   HERO VISUAL — stacked Q&A cards
+   ============================================================ */
+.qa-wrap{
+  position:relative;
+  display:grid;place-items:center;
+  min-height:490px;
+  padding:1rem 0;
+}
+.qa-wrap::before{
+  content:"";position:absolute;inset:-2%;
+  background-image:radial-gradient(rgba(13,27,42,.09) 1px, transparent 1px);
+  background-size:22px 22px;
+  -webkit-mask-image:radial-gradient(closest-side, #000 30%, transparent 76%);
+  mask-image:radial-gradient(closest-side, #000 30%, transparent 76%);
+  border-radius:40px;
+  pointer-events:none;
+}
+
+.qa-stack{
+  position:relative;z-index:2;
+  width:min(100%, 400px);
+  display:flex;flex-direction:column;
+}
+
+.qa-card{
+  border-radius:var(--radius-lg);
+  padding:1.4rem 1.5rem 1.5rem;
+}
+
+/* Question card — dark */
+.qa-card--q{
+  position:relative;
+  background:linear-gradient(155deg,#132539 0%,#0D1B2A 100%);
+  border:1px solid #24405F;
+  color:#fff;
+  box-shadow:var(--shadow-lg);
+  z-index:2;
+}
+.qa-card--q::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  background:radial-gradient(120% 80% at 100% 0%, rgba(91,107,232,.20), transparent 60%);
+  pointer-events:none;
+}
+
+.qa-card__head{
+  position:relative;
+  display:flex;align-items:center;gap:.7rem;
+  margin-bottom:.95rem;
+}
+
+.qa-mark{
+  width:30px;height:30px;
+  border-radius:9px;
+  display:grid;place-items:center;
+  font-family:var(--serif);
+  font-size:.86rem;
+  font-weight:600;
+  letter-spacing:-.01em;
+  background:rgba(255,255,255,.10);
+  color:#fff;
+  border:1px solid rgba(255,255,255,.16);
+  flex-shrink:0;
+}
+.qa-mark--a{
+  background:var(--accent-soft);
+  color:var(--accent);
+  border-color:#DCE2F5;
+}
+
+.qa-eyebrow{
+  font-size:.635rem;
+  font-weight:600;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:#8FA0E4;
+}
+.qa-eyebrow--a{color:var(--muted-light)}
+
+.qa-q{
+  font-family:var(--serif);
+  font-size:1.32rem;
+  line-height:1.22;
+  letter-spacing:-.026em;
+  color:#fff;
+  font-weight:500;
+  position:relative;
+}
+
+.qa-chevron{
+  position:absolute;
+  right:1.4rem;
+  bottom:1.3rem;
+  width:26px;height:26px;
+  border-radius:50%;
+  display:grid;place-items:center;
+  background:rgba(255,255,255,.09);
+  border:1px solid rgba(255,255,255,.16);
+  color:#fff;
+}
+.qa-chevron svg{width:13px;height:13px}
+
+/* Connector */
+.qa-connector{
+  position:relative;
+  height:28px;
+  display:grid;place-items:center;
+  z-index:1;
+}
+.qa-connector::before{
+  content:"";
+  position:absolute;
+  left:50%;top:0;bottom:0;
+  width:1px;
+  background:linear-gradient(180deg, #24405F 0%, var(--line-strong) 100%);
+  transform:translateX(-50%);
+}
+.qa-connector__dot{
+  position:relative;
+  width:8px;height:8px;
+  border-radius:50%;
+  background:var(--white);
+  border:1px solid var(--line-strong);
+  z-index:1;
+}
+
+/* Answer card — light */
+.qa-card--a{
+  background:var(--white);
+  border:1px solid var(--line);
+  box-shadow:var(--shadow-md);
+}
+
+.qa-a{
+  font-size:.915rem;
+  line-height:1.68;
+  color:var(--text);
+  margin-bottom:1rem;
+}
+.qa-a strong{color:var(--ink);font-weight:600}
+
+.qa-tags{
+  display:flex;flex-wrap:wrap;gap:.4rem;
+  padding-top:.9rem;
+  border-top:1px solid var(--line);
+}
+.qa-tag{
+  font-size:.685rem;
+  font-weight:500;
+  color:var(--text);
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:.32rem .65rem;
+  line-height:1.2;
+  letter-spacing:.005em;
+}
+.qa-tag--accent{
+  background:var(--accent-soft);
+  border-color:#DCE2F5;
+  color:var(--accent);
+}
+
+/* Floating chips */
+.float{
+  position:absolute;z-index:4;
+  display:flex;align-items:center;gap:.7rem;
+  background:rgba(255,255,255,.97);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  border:1px solid var(--line);border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow-md);
+  animation:bob 7s ease-in-out infinite;
+}
+.float b{display:block;font-size:.775rem;font-weight:600;color:var(--ink);letter-spacing:-.005em}
+.float span{display:block;font-size:.7rem;color:var(--muted-light);margin-top:.1rem}
+.float--a{top:3%;left:-9%;animation-delay:-1.5s}
+.float--b{bottom:4%;right:-9%;animation-delay:-3.5s}
+
+.float__icon{
+  width:28px;height:28px;border-radius:9px;
+  background:var(--green-soft);color:var(--green);
+  display:grid;place-items:center;font-size:.8rem;font-weight:700;flex-shrink:0;
+}
+.float__badge{
+  width:34px;height:34px;border-radius:10px;
+  background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;
+  font-family:var(--serif);font-size:.7rem;font-weight:700;letter-spacing:.02em;
+  flex-shrink:0;
+}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+
+/* ============================================================
+   TRUST STRIP
+   ============================================================ */
+.trust-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+.trust-strip__inner{display:flex;align-items:center;gap:2rem;padding:1.6rem 0;flex-wrap:wrap}
+.trust-strip__label{
+  font-size:.685rem;font-weight:600;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--muted-light);flex-shrink:0;
+}
+.trust-strip__list{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 2.25rem;flex:1}
+.trust-strip__list li{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:.815rem;font-weight:500;color:var(--muted);letter-spacing:.005em;
+}
+.trust-strip__list svg{width:15px;height:15px;color:var(--gold);flex-shrink:0}
+
+/* ============================================================
+   INTRO
+   ============================================================ */
+.intro__grid{
+  display:grid;grid-template-columns:.95fr 1.05fr;
+  gap:clamp(2.5rem,6vw,6rem);align-items:start;
+}
+.intro__lead{position:sticky;top:110px}
+.intro__lead p{margin-top:1.35rem;max-width:27em}
+
+.intro__items{display:grid;gap:0}
+.intro-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1.5rem;
+  padding:1.85rem 0;border-bottom:1px solid var(--line);
+}
+.intro-item:first-child{padding-top:0}
+.intro-item:last-child{border-bottom:0;padding-bottom:0}
+.intro-item__num{
+  font-family:var(--serif);font-size:.8rem;font-weight:600;
+  color:var(--accent);letter-spacing:.08em;padding-top:.35rem;
+  font-variant-numeric:tabular-nums;
+}
+.intro-item h3{margin-bottom:.5rem}
+.intro-item p{color:var(--muted);font-size:.965rem;line-height:1.68}
+
+/* ============================================================
+   FAQ LAYOUT
+   ============================================================ */
+.faq-layout{
+  display:grid;
+  grid-template-columns:216px 1fr;
+  gap:clamp(2rem,5vw,4rem);
+  align-items:start;
+}
+
+/* Sticky category nav */
+.faq-nav-wrap{position:sticky;top:106px;align-self:start}
+.faq-nav__label{
+  font-size:.665rem;font-weight:600;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--muted-light);
+  margin-bottom:.9rem;padding-left:.85rem;
+}
+.faq-nav ul{display:grid;gap:.15rem}
+.faq-nav a{
+  display:flex;align-items:center;gap:.6rem;
+  padding:.55rem .85rem;
+  border-radius:10px;
+  font-size:.845rem;line-height:1.35;color:var(--muted);
+  transition:background-color .2s, color .2s;
+}
+.faq-nav a span{
+  font-family:var(--serif);font-size:.66rem;font-weight:600;
+  color:var(--muted-light);letter-spacing:.06em;
+  font-variant-numeric:tabular-nums;
+  flex-shrink:0;
+  transition:color .2s;
+}
+.faq-nav a em{
+  font-style:normal;
+  margin-left:auto;
+  font-family:var(--sans);
+  font-size:.7rem;font-weight:500;
+  color:var(--muted-light);
+  background:var(--paper-2);
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:.05rem .45rem;
+  letter-spacing:0;
+  flex-shrink:0;
+  transition:background-color .2s, color .2s, border-color .2s;
+}
+.faq-nav a:hover{background:rgba(13,27,42,.045);color:var(--ink)}
+.faq-nav a:hover em{background:var(--white);color:var(--muted)}
+.faq-nav a.is-active{
+  background:var(--white);color:var(--ink);font-weight:600;
+  box-shadow:var(--shadow-xs);
+}
+.faq-nav a.is-active span{color:var(--accent)}
+.faq-nav a.is-active em{
+  background:var(--accent-soft);
+  color:var(--accent);
+  border-color:#DCE2F5;
+}
+
+/* FAQ main column */
+.faq-main{display:grid;gap:clamp(2.5rem,4.5vw,3.5rem)}
+
+.faq-category{scroll-margin-top:110px}
+.faq-category__header{margin-bottom:1.35rem}
+.faq-category__eyebrow{
+  display:block;
+  font-size:.685rem;
+  font-weight:600;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted-light);
+  margin-bottom:.55rem;
+}
+.faq-category__header h2{
+  font-size:clamp(1.45rem,2.6vw,1.9rem);
+  letter-spacing:-.028em;
+  line-height:1.15;
+  margin-bottom:.6rem;
+}
+.faq-category__header p{
+  font-size:.9rem;
+  line-height:1.65;
+  color:var(--muted);
+  max-width:46em;
+}
+
+/* Accordion */
+.faq-list{
+  border-top:1px solid var(--line);
+}
+.faq-item{
+  border-bottom:1px solid var(--line);
+}
+.faq-item__heading{margin:0}
+
+.faq-q{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:1.25rem;
+  width:100%;
+  padding:1.35rem 0;
+  text-align:left;
+  cursor:pointer;
+  transition:color .2s;
+}
+.faq-q:hover .faq-q__text{color:var(--accent)}
+.faq-q:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:-2px;
+  border-radius:6px;
+}
+
+.faq-q__text{
+  font-family:var(--sans);
+  font-size:1rem;
+  font-weight:600;
+  line-height:1.45;
+  letter-spacing:-.012em;
+  color:var(--ink);
+  transition:color .2s;
+}
+
+.faq-q__icon{
+  width:30px;height:30px;
+  border-radius:50%;
+  border:1px solid var(--line-strong);
+  background:var(--white);
+  display:grid;place-items:center;
+  color:var(--muted);
+  flex-shrink:0;
+  margin-top:-.1rem;
+  transition:background-color .3s var(--ease), color .3s, border-color .3s,
+             transform .4s var(--ease);
+}
+.faq-q__icon svg{width:13px;height:13px}
+
+.faq-item.is-open .faq-q__icon{
+  background:var(--ink);
+  border-color:var(--ink);
+  color:#fff;
+  transform:rotate(180deg);
+}
+
+/* Answer — grid-row animation for smooth height */
+.faq-a{
+  display:grid;
+  grid-template-rows:0fr;
+  transition:grid-template-rows .38s var(--ease);
+}
+.faq-a__inner{
+  overflow:hidden;
+}
+.faq-a p{
+  font-size:.935rem;
+  line-height:1.72;
+  color:var(--muted);
+  padding:0 3rem 1.5rem 0;
+  max-width:52em;
+}
+.faq-a p:last-child{padding-bottom:1.6rem}
+.faq-a strong{color:var(--ink);font-weight:600}
+.faq-a em{
+  font-style:italic;
+  color:var(--ink-2);
+}
+
+.faq-item.is-open .faq-a{
+  grid-template-rows:1fr;
+}
+
+/* "Still curious" card */
+.ask-card{
+  display:grid;
+  grid-template-columns:auto 1fr auto;
+  align-items:center;
+  gap:1.5rem;
+  margin-top:clamp(2rem,4vw,2.75rem);
+  padding:1.6rem 1.75rem;
+  background:var(--white);
+  border:1px solid var(--line);
+  border-left:3px solid var(--accent);
+  border-radius:var(--radius);
+}
+.ask-card__icon{
+  width:42px;height:42px;
+  border-radius:12px;
+  display:grid;place-items:center;
+  background:var(--accent-soft);
+  color:var(--accent);
+  flex-shrink:0;
+}
+.ask-card__icon svg{width:19px;height:19px}
+.ask-card h3{
+  font-size:1.05rem;
+  margin-bottom:.35rem;
+  letter-spacing:-.014em;
+}
+.ask-card p{
+  font-size:.875rem;
+  line-height:1.6;
+  color:var(--muted);
+  max-width:50em;
+}
+.ask-card .btn{flex-shrink:0}
+
+/* ============================================================
+   CTA
+   ============================================================ */
+.cta{
+  position:relative;overflow:hidden;
+  background:var(--ink);color:#C6D0DC;
+  padding:clamp(4.5rem,9vw,8rem) 0;
+}
+.cta::before{
+  content:"";position:absolute;inset:-60% 20% auto -10%;height:900px;
+  background:radial-gradient(closest-side, rgba(91,107,232,.22), transparent 70%);
+  pointer-events:none;
+}
+.cta::after{
+  content:"";position:absolute;right:-10%;bottom:-50%;width:700px;height:700px;
+  background:radial-gradient(closest-side, rgba(169,136,78,.16), transparent 70%);
+  pointer-events:none;
+}
+.cta__inner{position:relative;z-index:1;max-width:720px;margin-inline:auto;text-align:center}
+.cta h2{color:#fff;font-size:clamp(2.1rem,4.4vw,3.4rem);margin-bottom:1.25rem}
+.cta__lede{color:#A7B4C4;font-size:1.0625rem;line-height:1.7;max-width:34em;margin-inline:auto}
+.cta__actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.85rem;margin-top:2.5rem}
+.cta__actions .btn--ghost{color:#E8EDF3;border-color:rgba(255,255,255,.28)}
+.cta__actions .btn--ghost:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.5);color:#fff}
+.cta__points{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:.65rem 1.9rem;
+  margin-top:2.5rem;padding-top:2rem;
+  border-top:1px solid rgba(255,255,255,.10);
+}
+.cta__points li{display:flex;align-items:center;gap:.5rem;font-size:.815rem;color:#8D9DB0}
+.cta__points svg{width:14px;height:14px;color:#5FBF8E;flex-shrink:0}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer{background:var(--ink);color:#8D9DB0;border-top:1px solid rgba(255,255,255,.09)}
+.footer__grid{
+  display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;
+  gap:clamp(2rem,4vw,3.5rem);
+  padding:clamp(3rem,5vw,4.5rem) 0 clamp(2.5rem,4vw,3.5rem);
+}
+.footer__brand .brand{margin-bottom:1.15rem}
+.footer__brand .brand__name{color:#fff}
+.footer__brand .brand__tag{color:#6E7B8B}
+.footer__brand p{color:#8D9DB0;font-size:.875rem;line-height:1.7;max-width:26em}
+
+.footer__heading{
+  font-family:var(--sans);font-size:.68rem;font-weight:600;
+  letter-spacing:.18em;text-transform:uppercase;color:#6E7B8B;margin-bottom:1.15rem;
+}
+.footer__links{display:grid;gap:.65rem}
+.footer__links a{font-size:.875rem;color:#A7B4C4;transition:color .2s}
+.footer__links a:hover{color:#fff}
+
+.footer__contact{display:grid;gap:.75rem}
+.footer__contact li{font-size:.875rem;line-height:1.55}
+.footer__contact a{color:#A7B4C4;transition:color .2s}
+.footer__contact a:hover{color:#fff}
+.footer__contact strong{display:block;color:#E8EDF3;font-weight:600;font-size:.83rem;margin-bottom:.15rem}
+
+.footer__bottom{
+  display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;
+  gap:1.25rem;padding:1.75rem 0 2.25rem;
+  border-top:1px solid rgba(255,255,255,.09);
+}
+.footer__legal{display:flex;flex-wrap:wrap;gap:.4rem 1.35rem}
+.footer__legal a{font-size:.79rem;color:#8D9DB0;transition:color .2s}
+.footer__legal a:hover{color:#fff}
+.footer__copy{font-size:.79rem;color:#6E7B8B}
+.footer__disclaimer{padding-bottom:2.5rem;font-size:.735rem;line-height:1.75;color:#5F6B7A;max-width:78em}
+.footer__disclaimer strong{color:#8D9DB0;font-weight:600}
+
+/* ============================================================
+   REVEAL
+   ============================================================ */
+.reveal{
+  opacity:0;transform:translateY(20px);
+  transition:opacity .8s var(--ease), transform .8s var(--ease);
+  transition-delay:var(--d,0ms);
+  will-change:opacity,transform;
+}
+.reveal.is-visible{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .float{animation:none}
+  .faq-a{transition:none}
+  *{animation-duration:.001ms !important;animation-iteration-count:1 !important}
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width:1100px){
+  .nav-toggle{display:grid}
+  .nav__menu{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.25rem;
+    padding:1rem 1.25rem 1.5rem;
+    background:rgba(251,249,245,.98);
+    backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+    border-bottom:1px solid var(--line);
+    box-shadow:0 24px 40px -24px rgba(13,27,42,.28);
+    opacity:0;visibility:hidden;transform:translateY(-10px);
+    transition:opacity .28s var(--ease), transform .28s var(--ease), visibility .28s;
+  }
+  .nav__menu.is-open{opacity:1;visibility:visible;transform:none}
+  .nav__link{padding:.85rem 1rem;font-size:.95rem;border-radius:12px}
+  .nav__actions .btn{display:none}
+}
+
+@media (max-width:1024px){
+  .page-hero__grid{grid-template-columns:1fr;gap:3.25rem}
+  .page-hero__copy{max-width:none}
+  .qa-wrap{min-height:auto;padding:0}
+  .float--a{left:0}
+  .float--b{right:0}
+
+  .intro__grid{grid-template-columns:1fr;gap:2.5rem}
+  .intro__lead{position:static}
+
+  /* FAQ sidebar becomes a horizontal chip bar */
+  .faq-layout{grid-template-columns:1fr;gap:1.75rem}
+  .faq-nav-wrap{position:static}
+  .faq-nav__label{display:none}
+  .faq-nav{
+    overflow-x:auto;
+    padding-bottom:.65rem;
+    scrollbar-width:thin;
+    -webkit-overflow-scrolling:touch;
+  }
+  .faq-nav ul{display:flex;gap:.45rem;width:max-content}
+  .faq-nav a{
+    white-space:nowrap;
+    border:1px solid var(--line);
+    border-radius:999px;
+    background:var(--white);
+    padding:.5rem .9rem;
+    font-size:.805rem;
+  }
+  .faq-nav a em{
+    margin-left:.35rem;
+    background:var(--paper-2);
+  }
+  .faq-nav a.is-active{
+    background:var(--ink);
+    color:#fff;
+    border-color:var(--ink);
+  }
+  .faq-nav a.is-active span{color:#8FA0E4}
+  .faq-nav a.is-active em{
+    background:rgba(255,255,255,.14);
+    color:#fff;
+    border-color:rgba(255,255,255,.18);
+  }
+
+  .ask-card{
+    grid-template-columns:auto 1fr;
+    gap:1.15rem;
+  }
+  .ask-card .btn{
+    grid-column:1 / -1;
+    justify-self:start;
+  }
+
+  .footer__grid{grid-template-columns:1fr 1fr}
+  .footer__brand{grid-column:1 / -1}
+}
+
+@media (max-width:680px){
+  .float{display:none}
+  .qa-wrap::before{inset:0}
+  .faq-a p{padding-right:2.25rem}
+  .trust-strip__inner{flex-direction:column;align-items:flex-start;gap:1rem}
+  .footer__grid{grid-template-columns:1fr}
+  .footer__bottom{flex-direction:column}
+  .notice__inner{padding-right:2.25rem}
+}
+
+@media (max-width:440px){
+  .qa-card{padding:1.2rem 1.25rem 1.3rem}
+  .qa-q{font-size:1.16rem}
+  .qa-chevron{right:1.15rem;bottom:1.15rem;width:24px;height:24px}
+  .qa-a{font-size:.88rem}
+  .faq-q__text{font-size:.955rem}
+  .faq-a p{padding-right:0;font-size:.9rem}
+  .ask-card{padding:1.35rem 1.3rem}
+  .ask-card .btn{width:100%}
+}
+
+@media (max-width:420px){
+  .page-hero__actions .btn{width:100%}
+  .cta__actions .btn{width:100%}
+}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============================================================
+     FICTIONAL-BUSINESS NOTICE
+     ============================================================ -->
+<div class="notice" id="notice">
+  <div class="notice__inner">
+    <span><strong>Harborstone Financial is a fictional business.</strong> This site is a design demonstration — no real services, advice, or regulated activity is represented.</span>
+    <button class="notice__close" id="noticeClose" aria-label="Dismiss notice">
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+        <path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+</div>
+
+<!-- ============================================================
+     HEADER — 8 pages
+     ============================================================ -->
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <nav class="nav" aria-label="Primary">
+
+      <a class="brand" href="index.html" aria-label="Harborstone Financial — home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 20 20" fill="none">
+            <path d="M3 13.2c1.6 0 2.4-1.5 4-1.5s2.4 1.5 4 1.5 2.4-1.5 4-1.5" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M10 3.2l4.2 5.1H5.8L10 3.2z" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Harborstone</span>
+          <span class="brand__tag">Financial</span>
+        </span>
+      </a>
+
+      <ul class="nav__menu" id="primary-nav">
+        <li><a class="nav__link" href="index.html">Home</a></li>
+        <li><a class="nav__link" href="about.html">About</a></li>
+        <li><a class="nav__link" href="services.html">Services</a></li>
+        <li><a class="nav__link" href="who-we-help.html">Who We Help</a></li>
+        <li><a class="nav__link" href="process.html">Our Process</a></li>
+        <li><a class="nav__link" href="insights.html">Insights</a></li>
+        <li><a class="nav__link is-active" href="faq.html" aria-current="page">FAQ</a></li>
+        <li><a class="nav__link" href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <a class="btn btn--primary btn--sm" href="contact.html">
+          Start a conversation
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primary-nav">
+          <span class="nav-toggle__bars" aria-hidden="true"><i></i><i></i></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+      </div>
+
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================================================
+       PAGE HERO
+       ============================================================ -->
+  <section class="page-hero">
+    <div class="container page-hero__grid">
+
+      <div class="page-hero__copy reveal">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span>FAQ</span>
+        </nav>
+
+
+        <h1>The questions people actually <em>ask us</em>.</h1>
+
+        <p class="page-hero__lede">
+          Not the questions firms wish people would ask — the ones they actually do. Twenty
+          answers across six categories, written in the same plain language we use with clients.
+          No sign-up, no gate.
+        </p>
+
+        <div class="page-hero__actions">
+          <a class="btn btn--primary" href="#faq">
+            Browse the answers
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="btn btn--ghost" href="contact.html">Ask us something else</a>
+        </div>
+
+        <ul class="page-hero__meta">
+          <li>20 answers</li>
+          <li>Six categories</li>
+          <li>No sign-up required</li>
+        </ul>
+      </div>
+
+      <!-- CSS-only stacked Q&A card -->
+      <div class="qa-wrap" aria-hidden="true">
+        <div class="qa-stack">
+
+          <div class="qa-card qa-card--q">
+            <div class="qa-card__head">
+              <span class="qa-mark">Q</span>
+            </div>
+            <p class="qa-q">How are you actually paid?</p>
+            <span class="qa-chevron">
+              <svg viewBox="0 0 16 16" fill="none">
+                <path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </div>
+
+          <div class="qa-connector"><span class="qa-connector__dot"></span></div>
+
+          <div class="qa-card qa-card--a">
+            <div class="qa-card__head">
+              <span class="qa-mark qa-mark--a">A</span>
+            </div>
+            <p class="qa-a">
+              <strong>Fee-only.</strong> No commissions, no product sales, no third-party
+              incentives — just a fee agreed in writing before any work begins.
+            </p>
+            <div class="qa-tags">
+              <span class="qa-tag qa-tag--accent">No commissions</span>
+              <span class="qa-tag">Agreed in advance</span>
+              <span class="qa-tag">Reviewed annually</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="float float--a">
+          <span class="float__icon">✓</span>
+          <div>
+            <b>Answers, not sales</b>
+            <span>Nothing here is a funnel</span>
+          </div>
+        </div>
+
+        <div class="float float--b">
+          <span class="float__badge">20</span>
+          <div>
+            <b>Questions answered</b>
+            <span>Across six categories</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TRUST STRIP
+       ============================================================ -->
+  <div class="trust-strip">
+    <div class="container trust-strip__inner">
+      <p class="trust-strip__label">Credentials &amp; memberships</p>
+      <ul class="trust-strip__list">
+        <li>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.5l2 1.4 2.4-.2.8 2.3 2 1.4-1 2.2.3 2.4-2.3.8-1.4 2-2.2-1-2.2 1-1.4-2-2.3-.8.3-2.4-1-2.2 2-1.4.8-2.3 2.4.2L8 1.5z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg>
+          CERTIFIED FINANCIAL PLANNER™
+        </li>
+        <li>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 12.5V6.8l6-3.8 6 3.8v5.7" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 12.5V9h5v3.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          NAPFA member firm
+        </li>
+        <li>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.8l5.2 2v4.1c0 3.1-2.2 5.4-5.2 6.3-3-.9-5.2-3.2-5.2-6.3V3.8L8 1.8z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/><path d="M5.8 8l1.6 1.6 3-3.2" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Fee-only fiduciary
+        </li>
+        <li>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.1"/><path d="M8 4.6v3.6l2.4 1.4" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Est. 2004
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       INTRO
+       ============================================================ -->
+  <section class="section section--white" id="why">
+    <div class="container intro__grid">
+
+      <div class="intro__lead reveal">
+        <h2>The questions people hesitate to ask.</h2>
+        <p class="lede">
+          Most financial firms bury their answers behind a contact form, or answer only the
+          questions that make them look good. We try to do the opposite.
+        </p>
+      </div>
+
+      <div class="intro__items">
+        <article class="intro-item reveal" style="--d:60ms">
+          <span class="intro-item__num">01</span>
+          <div>
+            <h3>Written from real conversations</h3>
+            <p>Every question on this page has been asked of us directly, usually more than once. The answers are the ones we give on a call, not the ones we'd write for a brochure.</p>
+          </div>
+        </article>
+
+        <article class="intro-item reveal" style="--d:120ms">
+          <span class="intro-item__num">02</span>
+          <div>
+            <h3>Answers, not sales copy</h3>
+            <p>None of these answers is designed to funnel you toward a call. If an honest answer sends you elsewhere, that's the right outcome — you'd rather know now.</p>
+          </div>
+        </article>
+
+        <article class="intro-item reveal" style="--d:180ms">
+          <span class="intro-item__num">03</span>
+          <div>
+            <h3>Ask us directly if it's not here</h3>
+            <p>We'd rather answer a question than have it sit unanswered. If something is missing, tell us — we'll add it, or reply to you directly.</p>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FAQ
+       ============================================================ -->
+  <section class="section" id="faq">
+    <div class="container">
+
+      <div class="section-head reveal">
+        <h2>Twenty questions, grouped by category.</h2>
+        <p class="lede">
+          Use the categories to jump to the section you need. Click any question to expand the
+          answer. Everything is on one page — no navigation required.
+        </p>
+      </div>
+
+      <div class="faq-layout">
+
+        <!-- Sticky category nav -->
+        <aside class="faq-nav-wrap">
+          <nav class="faq-nav" aria-label="FAQ categories">
+            <p class="faq-nav__label">On this page</p>
+            <ul>
+              <li><a href="#cat-working" class="is-active"><span>01</span>Working with us <em>4</em></a></li>
+              <li><a href="#cat-first"><span>02</span>First conversation <em>4</em></a></li>
+              <li><a href="#cat-fees"><span>03</span>Fees &amp; payment <em>3</em></a></li>
+              <li><a href="#cat-scope"><span>04</span>Services &amp; scope <em>4</em></a></li>
+              <li><a href="#cat-ongoing"><span>05</span>Ongoing relationship <em>3</em></a></li>
+              <li><a href="#cat-others"><span>06</span>Other professionals <em>2</em></a></li>
+            </ul>
+          </nav>
+        </aside>
+
+        <!-- FAQ content -->
+        <div class="faq-main">
+
+          <!-- 01 — Working with us -->
+          <section class="faq-category reveal" id="cat-working">
+            <header class="faq-category__header">
+              <span class="faq-category__eyebrow">Category 01</span>
+              <h2>Working with us</h2>
+              <p>Who the firm is built for, and what kind of relationship we're actually offering.</p>
+            </header>
+
+            <div class="faq-list">
+
+              <div class="faq-item is-open">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-1" aria-expanded="true" aria-controls="faq-a-1">
+                    <span class="faq-q__text">Who do you work with?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1">
+                  <div class="faq-a__inner">
+                    <p>We work with a deliberately limited number of individuals, couples, and business owners — typically people who want an ongoing planning relationship rather than a one-off product. Most clients are somewhere in the middle of a busy financial life: earning, saving, making decisions about property, family, business, or retirement.</p>
+                    <p>We are <strong>not</strong> a fit for everyone, and we say so clearly during the first conversation. Being honest about that early saves both of us time.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2">
+                    <span class="faq-q__text">Do I need to be wealthy to work with you?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2">
+                  <div class="faq-a__inner">
+                    <p>No. Our clients are not uniformly wealthy, and we don't have an asset minimum. What we do look for is a genuine willingness to be involved in the planning process and a preference for an ongoing relationship over a single transaction.</p>
+                    <p>If your situation has enough complexity to benefit from a plan, and you want to understand the decisions you're making, we're probably a good fit regardless of the size of your portfolio.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3">
+                    <span class="faq-q__text">How personalised is the planning process?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3">
+                  <div class="faq-a__inner">
+                    <p>Genuinely personalised. There are no model portfolios applied by default and no templated plans. Your plan reflects your income, obligations, risk tolerance, family situation, and what you actually want your life to look like.</p>
+                    <p>The <em>structure</em> of the work is similar for every client — discovery, planning, implementation, ongoing review. The <em>content</em> is not.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4">
+                    <span class="faq-q__text">Can you review an existing financial plan?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4">
+                  <div class="faq-a__inner">
+                    <p>Yes — reviewing an existing plan is one of the most common reasons people first contact us. We'll look at what's there, identify what still holds and what no longer does, and tell you honestly whether it needs adjustment or replacement.</p>
+                    <p>We have no interest in recommending a new plan just to look active. If the existing one is sound, we'll say so.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- 02 — First conversation -->
+          <section class="faq-category reveal" id="cat-first">
+            <header class="faq-category__header">
+              <span class="faq-category__eyebrow">Category 02</span>
+              <h2>The first conversation</h2>
+              <p>What actually happens when you get in touch, and what's expected of you.</p>
+            </header>
+
+            <div class="faq-list">
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-5" aria-expanded="false" aria-controls="faq-a-5">
+                    <span class="faq-q__text">What happens during the first consultation?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-5" role="region" aria-labelledby="faq-q-5">
+                  <div class="faq-a__inner">
+                    <p>A short call — usually around twenty minutes — to understand your situation, answer your questions, and see whether we're a good fit. You don't need to prepare anything.</p>
+                    <p>We won't pitch, and we won't ask you to sign anything. At the end of the call, we'll tell you honestly whether we think we can help — and if we can't, we'll try to point you toward someone better suited.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-6" aria-expanded="false" aria-controls="faq-a-6">
+                    <span class="faq-q__text">Is the first conversation really free?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-6" role="region" aria-labelledby="faq-q-6">
+                  <div class="faq-a__inner">
+                    <p>Yes. There is no cost and no obligation, and no follow-up sales sequence if you decide not to proceed. It's a genuine conversation, not a disguised sales call.</p>
+                    <p>If we do think we can help, we'll explain what an engagement would involve and what it would cost — in writing, before anything begins.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-7" aria-expanded="false" aria-controls="faq-a-7">
+                    <span class="faq-q__text">What should I bring to the first meeting?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-7" role="region" aria-labelledby="faq-q-7">
+                  <div class="faq-a__inner">
+                    <p>Nothing, for the first conversation. Just your questions.</p>
+                    <p>If you decide to proceed to discovery, it helps to have recent account statements, a rough sense of your income and expenses, and any existing plan or documents you'd like reviewed. <strong>None of this is a prerequisite</strong> — we'll work through it together if you don't have it to hand.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-8" aria-expanded="false" aria-controls="faq-a-8">
+                    <span class="faq-q__text">What if I'm not ready to commit yet?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-8" role="region" aria-labelledby="faq-q-8">
+                  <div class="faq-a__inner">
+                    <p>That's completely fine. Many clients take weeks or months between the first conversation and a second one. There's no expiry date on the conversation, and no pressure to move faster than you want to.</p>
+                    <p>If it helps, think of the first call as a way of deciding whether you even want a second one.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- 03 — Fees & payment -->
+          <section class="faq-category reveal" id="cat-fees">
+            <header class="faq-category__header">
+              <span class="faq-category__eyebrow">Category 03</span>
+              <h2>Fees &amp; payment</h2>
+              <p>How the firm is compensated, and why the structure matters more than the number.</p>
+            </header>
+
+            <div class="faq-list">
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-9" aria-expanded="false" aria-controls="faq-a-9">
+                    <span class="faq-q__text">How are your services paid for?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-9" role="region" aria-labelledby="faq-q-9">
+                  <div class="faq-a__inner">
+                    <p>We're <strong>fee-only</strong>. Our only revenue comes from the clients we advise — no commissions, no product sales, no third-party incentives of any kind. Fees are agreed in writing before any work begins and reviewed annually.</p>
+                    <p>Most clients are on an ongoing planning retainer, priced according to the scope and complexity of their situation.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-10" aria-expanded="false" aria-controls="faq-a-10">
+                    <span class="faq-q__text">Do you earn commissions or referral fees?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-10" role="region" aria-labelledby="faq-q-10">
+                  <div class="faq-a__inner">
+                    <p>No. We don't accept commissions, referral fees, or any form of third-party compensation — from anyone.</p>
+                    <p>This is a structural choice, not a marketing line. It removes an incentive that can quietly distort advice, and it means every recommendation we make has to stand on its own reasoning.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-11" aria-expanded="false" aria-controls="faq-a-11">
+                    <span class="faq-q__text">What does an ongoing relationship cost?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-11" role="region" aria-labelledby="faq-q-11">
+                  <div class="faq-a__inner">
+                    <p>It depends on the scope of what you need. A single question is different from a full household plan with a business and an estate to coordinate.</p>
+                    <p>Specific fees are discussed during the introductory conversation and confirmed in writing before any engagement begins. If the scope changes, the fee is re-agreed — never adjusted unilaterally.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- 04 — Services & scope -->
+          <section class="faq-category reveal" id="cat-scope">
+            <header class="faq-category__header">
+              <span class="faq-category__eyebrow">Category 04</span>
+              <h2>Services &amp; scope</h2>
+              <p>What a relationship involves, and what sits outside the firm's remit.</p>
+            </header>
+
+            <div class="faq-list">
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-12" aria-expanded="false" aria-controls="faq-a-12">
+                    <span class="faq-q__text">What does a financial planning relationship involve?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-12" role="region" aria-labelledby="faq-q-12">
+                  <div class="faq-a__inner">
+                    <p>It usually begins with discovery, moves into a written plan, and then continues through implementation and ongoing reviews.</p>
+                    <p>The plan is the core deliverable, but the <em>relationship</em> — the reviews, the adjustments, the conversations when something changes — is where most of the value is built. A plan that's never revisited is a document, not a strategy.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-13" aria-expanded="false" aria-controls="faq-a-13">
+                    <span class="faq-q__text">Can you help with retirement planning?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-13" role="region" aria-labelledby="faq-q-13">
+                  <div class="faq-a__inner">
+                    <p>Yes. Retirement planning is one of our core services. It covers estimating what retirement will realistically cost, planning how to turn savings into income, sequencing withdrawals, and adjusting the plan as markets and circumstances change.</p>
+                    <p>We use scenarios rather than single-point forecasts, and we never promise a specific outcome.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-14" aria-expanded="false" aria-controls="faq-a-14">
+                    <span class="faq-q__text">Do you help with investments?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-14" role="region" aria-labelledby="faq-q-14">
+                  <div class="faq-a__inner">
+                    <p>Yes — but as part of a broader plan. We help define an investment strategy matched to your goals, risk tolerance, and timeline.</p>
+                    <p>Investing is downstream of planning, not the starting point. We don't pick stocks, time markets, or promise returns. What we do is help you build a disciplined structure you can stick with when markets get uncomfortable.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-15" aria-expanded="false" aria-controls="faq-a-15">
+                    <span class="faq-q__text">Do you prepare taxes or draft wills?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-15" role="region" aria-labelledby="faq-q-15">
+                  <div class="faq-a__inner">
+                    <p>No. We coordinate with your CPA and attorney, and we plan with tax and estate considerations in mind, but we don't prepare tax returns or draft legal documents.</p>
+                    <p>Those are handled by the qualified professionals you work with. Our role is to make sure their work and ours point in the same direction rather than quietly contradicting each other.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- 05 — Ongoing relationship -->
+          <section class="faq-category reveal" id="cat-ongoing">
+            <header class="faq-category__header">
+              <span class="faq-category__eyebrow">Category 05</span>
+              <h2>Ongoing relationship</h2>
+              <p>What happens after the plan is delivered, and how the relationship flexes over time.</p>
+            </header>
+
+            <div class="faq-list">
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-16" aria-expanded="false" aria-controls="faq-a-16">
+                    <span class="faq-q__text">How often do we meet?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-16" role="region" aria-labelledby="faq-q-16">
+                  <div class="faq-a__inner">
+                    <p>At least once a year, and more often around transitions — a retirement, a business sale, a major inheritance, a significant market event.</p>
+                    <p>The schedule is agreed in advance, so you know what to expect and when. Nobody likes a surprise call from an advisor they can't place.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-17" aria-expanded="false" aria-controls="faq-a-17">
+                    <span class="faq-q__text">What happens if my circumstances change?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-17" role="region" aria-labelledby="faq-q-17">
+                  <div class="faq-a__inner">
+                    <p>Tell us. Reviews exist precisely to absorb change — a new job, a family change, a health event, a market shift. We'll adjust the plan as needed.</p>
+                    <p>The relationship is designed to flex rather than restart. If something significant happens between scheduled reviews, contact us and we'll make time.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-18" aria-expanded="false" aria-controls="faq-a-18">
+                    <span class="faq-q__text">Can I pause or end the relationship?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-18" role="region" aria-labelledby="faq-q-18">
+                  <div class="faq-a__inner">
+                    <p>Yes. There's no long-term lock-in and no exit penalty. If your situation changes or you decide the relationship isn't for you, we'll end it cleanly and hand over your documents.</p>
+                    <p>An advisory relationship that only continues because leaving is difficult isn't really advisory. We'd rather know.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- 06 — Other professionals -->
+          <section class="faq-category reveal" id="cat-others">
+            <header class="faq-category__header">
+              <span class="faq-category__eyebrow">Category 06</span>
+              <h2>Other professionals</h2>
+              <p>How we coordinate with your CPA, attorney, and other advisors.</p>
+            </header>
+
+            <div class="faq-list">
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-19" aria-expanded="false" aria-controls="faq-a-19">
+                    <span class="faq-q__text">Do you work with other financial professionals?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-19" role="region" aria-labelledby="faq-q-19">
+                  <div class="faq-a__inner">
+                    <p>Yes, regularly. We coordinate with CPAs, estate attorneys, and insurance professionals where appropriate, so that your tax, legal, and financial decisions point in the same direction rather than being made in isolation.</p>
+                    <p>We don't replace them, and we don't try to. Coordination is the whole point.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-item__heading">
+                  <button class="faq-q" id="faq-q-20" aria-expanded="false" aria-controls="faq-a-20">
+                    <span class="faq-q__text">Can you refer me to a CPA or attorney?</span>
+                    <span class="faq-q__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </h3>
+                <div class="faq-a" id="faq-a-20" role="region" aria-labelledby="faq-q-20">
+                  <div class="faq-a__inner">
+                    <p>Yes, if you don't already have one. We maintain a small network of professionals we trust, and we're happy to make introductions.</p>
+                    <p>We don't accept referral fees from anyone — not from CPAs, not from attorneys, not from product providers. Any introduction we make is based on the fit for you, not on what we get back.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- Still curious -->
+          <div class="ask-card reveal">
+            <span class="ask-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none">
+                <path d="M7.4 7.4a2.8 2.8 0 115 1.7c-.8.9-1.6 1.3-1.6 2.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                <circle cx="10.8" cy="15.4" r=".9" fill="currentColor"/>
+                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.3"/>
+              </svg>
+            </span>
+            <div>
+              <h3>Still have a question?</h3>
+              <p>If your question isn't here, just ask us. We'll reply whether or not you ever become a client — and if the answer is useful to others, we'll add it to this page.</p>
+            </div>
+            <a class="btn btn--ghost" href="contact.html">
+              Ask us directly
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA
+       ============================================================ -->
+  <section class="cta" id="contact">
+    <div class="container">
+      <div class="cta__inner reveal">
+
+        <h2>Answers are good. A conversation is better.</h2>
+        <p class="cta__lede">
+          A short introductory call — no cost, no obligation, and no sales pitch. We'll listen to
+          your situation, answer your questions, and tell you honestly whether we're the right fit.
+        </p>
+
+        <div class="cta__actions">
+          <a class="btn btn--light" href="contact.html">
+            Schedule an introductory call
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="contact.html">Send us a note</a>
+        </div>
+
+        <ul class="cta__points">
+          <li>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            About 20 minutes
+          </li>
+          <li>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            No cost or obligation
+          </li>
+          <li>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.2l3.2 3.2L13 4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Speak directly with an advisor
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="site-footer">
+  <div class="container">
+
+    <div class="footer__grid">
+
+      <div class="footer__brand">
+        <a class="brand" href="index.html" aria-label="Harborstone Financial — home">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none">
+              <path d="M3 13.2c1.6 0 2.4-1.5 4-1.5s2.4 1.5 4 1.5 2.4-1.5 4-1.5" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M10 3.2l4.2 5.1H5.8L10 3.2z" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">Harborstone</span>
+            <span class="brand__tag">Financial</span>
+          </span>
+        </a>
+        <p>
+          An independent financial planning and wealth advisory firm helping people turn
+          complexity into a plan they understand and can keep.
+        </p>
+      </div>
+
+      <div>
+        <p class="footer__heading">Navigate</p>
+        <ul class="footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="who-we-help.html">Who We Help</a></li>
+          <li><a href="process.html">Our Process</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__heading">Resources</p>
+        <ul class="footer__links">
+          <li><a href="insights.html">Insights &amp; Resources</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="process.html">Planning checklist</a></li>
+          <li><a href="insights.html#resources">Glossary</a></li>
+          <li><a href="contact.html">Start a conversation</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__heading">Contact</p>
+        <ul class="footer__contact">
+          <li>
+            <strong>Email</strong>
+            <a href="mailto:hello@harborstone.example">hello@harborstone.example</a>
+          </li>
+          <li>
+            <strong>Phone</strong>
+            <a href="tel:+15550123456">+1 (555) 012-3456</a>
+          </li>
+          <li>
+            <strong>Office</strong>
+            120 Harbor Lane, Suite 400<br>
+            Portland, ME 04101
+          </li>
+          <li>
+            <strong>Hours</strong>
+            Monday–Friday, 9:00–17:00
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <ul class="footer__legal">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Use</a></li>
+        <li><a href="#">Financial Disclaimer</a></li>
+        <li><a href="#">Regulatory Disclosures</a></li>
+        <li><a href="#">Risk Disclosures</a></li>
+      </ul>
+      <p class="footer__copy">&copy; <span id="year">2025</span> Harborstone Financial (fictional). All rights reserved.</p>
+    </div>
+
+    <p class="footer__disclaimer">
+      <strong>Demonstration site notice.</strong> Harborstone Financial is a fictional business created for
+      design and development practice. Nothing on this website constitutes financial, investment, tax, or
+      legal advice, and no advisory services are offered or provided. All names, credentials, statistics,
+      and testimonials shown are illustrative only. Any resemblance to an actual firm is coincidental.
+      Placeholder areas for privacy, terms, disclaimers, and regulatory disclosures would require review
+      by qualified counsel before use in any real-world context.
+    </p>
+
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ----------------------------------------------------------
+     Notice bar — dismiss
+     ---------------------------------------------------------- */
+  var notice = document.getElementById('notice');
+  var noticeClose = document.getElementById('noticeClose');
+  if (notice && noticeClose) {
+    noticeClose.addEventListener('click', function () {
+      notice.classList.add('is-hidden');
+    });
+  }
+
+  /* ----------------------------------------------------------
+     Header — scrolled state
+     ---------------------------------------------------------- */
+  var header = document.getElementById('siteHeader');
+  var lastScroll = -1;
+
+  function onScroll() {
+    var y = window.scrollY || window.pageYOffset;
+    if (y === lastScroll) return;
+    lastScroll = y;
+    header.classList.toggle('is-scrolled', y > 12);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ----------------------------------------------------------
+     Mobile navigation
+     ---------------------------------------------------------- */
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('primary-nav');
+
+  function closeMenu() {
+    toggle.setAttribute('aria-expanded', 'false');
+    menu.classList.remove('is-open');
+  }
+
+  toggle.addEventListener('click', function () {
+    var open = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!open));
+    menu.classList.toggle('is-open', !open);
+  });
+
+  menu.addEventListener('click', function (e) {
+    if (e.target.closest('a')) closeMenu();
+  });
+
+  document.addEventListener('click', function (e) {
+    if (!menu.classList.contains('is-open')) return;
+    if (menu.contains(e.target) || toggle.contains(e.target)) return;
+    closeMenu();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeMenu();
+  });
+
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 1100) closeMenu();
+  });
+
+  /* ----------------------------------------------------------
+     Scroll reveal
+     ---------------------------------------------------------- */
+  var revealEls = document.querySelectorAll('.reveal');
+
+  if (prefersReduced || !('IntersectionObserver' in window)) {
+    revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+  } else {
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -60px 0px' });
+
+    revealEls.forEach(function (el) { revealObserver.observe(el); });
+  }
+
+  /* ----------------------------------------------------------
+     FAQ accordion
+     ---------------------------------------------------------- */
+  var faqButtons = document.querySelectorAll('.faq-q');
+
+  faqButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', String(isOpen));
+    });
+  });
+
+  /* ----------------------------------------------------------
+     FAQ category scrollspy
+     ---------------------------------------------------------- */
+  var catSections = document.querySelectorAll('.faq-category');
+  var navLinks = document.querySelectorAll('.faq-nav a');
+
+  if (catSections.length && navLinks.length && 'IntersectionObserver' in window) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var id = entry.target.id;
+        navLinks.forEach(function (link) {
+          var match = link.getAttribute('href') === '#' + id;
+          link.classList.toggle('is-active', match);
+          if (match) link.setAttribute('aria-current', 'true');
+          else link.removeAttribute('aria-current');
+        });
+      });
+    }, { rootMargin: '-20% 0px -65% 0px', threshold: 0 });
+
+    catSections.forEach(function (el) { spy.observe(el); });
+  }
+
+  /* ----------------------------------------------------------
+     Footer year
+     ---------------------------------------------------------- */
+  var yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+})();
+</script>
+</body>
+</html>
