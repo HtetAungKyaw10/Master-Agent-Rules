@@ -1,0 +1,1618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Cleaning Services in Austin — BrightNest Home Services</title>
+<meta name="description" content="Standard, deep, move-in/move-out, recurring and Airbnb cleaning in Austin, TX. See exactly what's included, what affects pricing, and get a free flat quote.">
+<meta name="theme-color" content="#315C45">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23315C45'/%3E%3Cpath d='M16 7l2.4 5.6L24 15l-5.6 2.4L16 23l-2.4-5.6L8 15l5.6-2.4z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   TOKENS
+   ============================================================ */
+:root{
+  --cream:#F7F8F3;
+  --cream-2:#FCFDF9;
+  --green:#315C45;
+  --green-700:#24452F;
+  --green-900:#1A3324;
+  --sage:#DDE9DF;
+  --sage-2:#EEF4EC;
+  --ink:#17201B;
+  --muted:#5A6660;
+  --line:#E3E9DF;
+  --amber:#E9A93F;
+  --max:1160px;
+  --r-lg:22px;
+  --r-md:16px;
+  --shadow-sm:0 1px 2px rgba(23,32,27,.05), 0 8px 20px -12px rgba(23,32,27,.22);
+  --shadow:0 2px 6px rgba(23,32,27,.05), 0 22px 48px -18px rgba(23,32,27,.28);
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+/* ============================================================
+   RESET / BASE
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:92px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;
+  font-family:"DM Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  font-size:16px;
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+svg{display:block}
+h1,h2,h3,h4{margin:0;line-height:1.14;letter-spacing:-.022em;font-weight:600}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:2.5px solid #6FA287;outline-offset:3px;border-radius:6px}
+
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:clamp(18px,4vw,32px)}
+.section{padding:clamp(3.2rem,6.5vw,5.5rem) 0}
+
+.skip{
+  position:absolute;left:-9999px;top:0;z-index:200;
+  background:#fff;color:var(--green);padding:.8rem 1.2rem;border-radius:0 0 12px 0;font-weight:600;
+}
+.skip:focus{left:0}
+
+/* ============================================================
+   TYPE HELPERS
+   ============================================================ */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.55rem;
+  font-size:.78rem;font-weight:600;letter-spacing:.11em;text-transform:uppercase;
+  color:var(--green);
+}
+.eyebrow::before{content:"";width:22px;height:2px;border-radius:2px;background:currentColor;opacity:.55}
+
+.section-head{max-width:640px;margin-bottom:clamp(1.8rem,3.5vw,2.8rem)}
+.section-head h2{font-size:clamp(1.75rem,3.6vw,2.5rem);margin-top:.85rem}
+.section-head .lead{margin-top:1rem;color:var(--muted);font-size:clamp(.98rem,1.4vw,1.06rem);max-width:58ch}
+.section-head--center{margin-inline:auto;text-align:center}
+.section-head--center .eyebrow::before{display:none}
+.section-head--center .lead{margin-inline:auto}
+
+.hl{background-image:linear-gradient(transparent 63%, #D6E6D7 63%);background-repeat:no-repeat}
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  min-height:50px;padding:.85rem 1.5rem;border-radius:999px;
+  font-size:.97rem;font-weight:600;letter-spacing:-.005em;
+  border:1.5px solid transparent;cursor:pointer;
+  transition:transform .22s var(--ease), background-color .22s var(--ease), box-shadow .22s var(--ease), border-color .22s var(--ease), color .22s var(--ease);
+}
+.btn-primary{background:var(--green);color:#fff;box-shadow:0 10px 22px -12px rgba(49,92,69,.85)}
+.btn-primary:hover{background:var(--green-700);transform:translateY(-2px);box-shadow:0 16px 28px -14px rgba(49,92,69,.9)}
+.btn-ghost{background:#fff;color:var(--green);border-color:#D8E3D8;box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{background:var(--sage-2);border-color:#BFD3C2;transform:translateY(-2px)}
+.btn-light{background:#fff;color:var(--green);box-shadow:0 12px 26px -16px rgba(0,0,0,.6)}
+.btn-light:hover{background:#EDF3EA;transform:translateY(-2px)}
+.btn-outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.38)}
+.btn-outline-light:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.7);transform:translateY(-2px)}
+.btn-block{width:100%}
+.btn-sm{min-height:44px;padding:.6rem 1.15rem;font-size:.9rem}
+.btn svg{flex:none}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(247,248,243,.86);
+  -webkit-backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid transparent;
+  transition:border-color .3s var(--ease), box-shadow .3s var(--ease);
+}
+.site-header.is-scrolled{border-bottom-color:var(--line);box-shadow:0 10px 30px -26px rgba(23,32,27,.9)}
+.header-inner{display:flex;align-items:center;gap:1.2rem;min-height:74px}
+
+.logo{display:flex;align-items:center;gap:.65rem;flex:none}
+.logo-mark{flex:none}
+.logo-text{display:flex;flex-direction:column;line-height:1}
+.logo-text strong{font-size:1.06rem;font-weight:700;letter-spacing:-.03em}
+.logo-text small{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:.28rem}
+
+.nav{display:flex;align-items:center;gap:clamp(.9rem,2vw,1.7rem);margin-inline:auto}
+.nav a{
+  font-size:.92rem;font-weight:500;color:#39443E;padding:.35rem 0;position:relative;
+  transition:color .2s var(--ease);
+}
+.nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;
+  background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform .26s var(--ease);
+}
+.nav a:hover{color:var(--green)}
+.nav a:hover::after{transform:scaleX(1)}
+.nav a[aria-current="page"]{color:var(--green);font-weight:600}
+.nav a[aria-current="page"]::after{transform:scaleX(1)}
+
+.header-actions{display:flex;align-items:center;gap:.7rem;flex:none}
+.header-phone{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.9rem;font-weight:600;color:var(--green);
+  padding:.5rem .7rem;border-radius:10px;transition:background-color .2s var(--ease);
+}
+.header-phone:hover{background:var(--sage-2)}
+
+.menu-toggle{
+  display:none;align-items:center;justify-content:center;
+  width:46px;height:46px;border-radius:12px;border:1.5px solid #D8E3D8;background:#fff;color:var(--green);cursor:pointer;
+}
+.menu-toggle .bars{position:relative;width:18px;height:12px}
+.menu-toggle .bars span{position:absolute;left:0;width:100%;height:2px;border-radius:2px;background:currentColor;transition:transform .28s var(--ease), opacity .2s var(--ease)}
+.menu-toggle .bars span:nth-child(1){top:0}
+.menu-toggle .bars span:nth-child(2){top:5px}
+.menu-toggle .bars span:nth-child(3){top:10px}
+.menu-toggle[aria-expanded="true"] .bars span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] .bars span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] .bars span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+@media (max-width:1020px){
+  .header-phone span{display:none}
+  .header-phone{padding:.5rem}
+}
+@media (max-width:900px){
+  .header-actions{margin-left:auto}
+  .menu-toggle{display:inline-flex}
+  .header-actions .btn-primary{display:none}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem clamp(18px,4vw,32px) 1.1rem;
+    box-shadow:0 22px 40px -30px rgba(23,32,27,.9);
+    display:none;
+  }
+  .nav.is-open{display:flex}
+  .nav a{padding:.95rem 0;border-bottom:1px solid #F0F3EC;font-size:1rem}
+  .nav a::after{display:none}
+  .nav a:last-child{border-bottom:0}
+  .nav .nav-cta{
+    margin-top:.9rem;background:var(--green);color:#fff;border-radius:999px;
+    text-align:center;padding:.9rem 1rem;border-bottom:0;font-weight:600;
+  }
+  .nav .nav-cta:hover{background:var(--green-700)}
+}
+
+/* ============================================================
+   PAGE HERO
+   ============================================================ */
+.page-hero{
+  position:relative;
+  padding:clamp(1.8rem,3.4vw,2.8rem) 0 clamp(2.4rem,4.5vw,4rem);
+  background:
+    radial-gradient(820px 480px at 84% 6%, #E8F1E6 0%, rgba(232,241,230,0) 68%),
+    radial-gradient(620px 420px at 2% 96%, #EFF4EA 0%, rgba(239,244,234,0) 70%),
+    var(--cream);
+  overflow:hidden;
+}
+.page-hero-grid{display:grid;gap:clamp(2rem,4.5vw,3.4rem);align-items:center;grid-template-columns:1fr}
+@media (min-width:940px){.page-hero-grid{grid-template-columns:1.06fr .94fr}}
+
+.breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;font-size:.82rem;color:var(--muted);margin-bottom:1.15rem}
+.breadcrumb a{transition:color .2s var(--ease)}
+.breadcrumb a:hover{color:var(--green)}
+.breadcrumb .sep{opacity:.45}
+.breadcrumb [aria-current]{color:var(--ink);font-weight:500}
+
+.page-hero h1{
+  font-size:clamp(2.1rem,4.6vw,3.35rem);
+  font-weight:600;letter-spacing:-.032em;line-height:1.07;
+  margin-top:1rem;
+}
+.page-hero .hero-sub{
+  margin-top:1.1rem;max-width:54ch;
+  color:var(--muted);font-size:clamp(.99rem,1.45vw,1.08rem);
+}
+.page-hero .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+
+.hero-proof{display:flex;align-items:center;gap:.85rem;margin-top:1.7rem;flex-wrap:wrap}
+.stars{display:inline-flex;gap:2px;color:var(--amber)}
+.hero-proof .rating{display:flex;flex-direction:column;line-height:1.3}
+.hero-proof .rating small{font-size:.8rem;color:var(--muted)}
+
+.page-hero__art{position:relative;max-width:540px;margin-inline:auto;width:100%}
+.page-hero__art::before{
+  content:"";position:absolute;inset:auto -12px -12px 24px;height:80%;
+  border-radius:34px;background:linear-gradient(160deg,#DCEADB,#CBE0CE);
+  transform:rotate(3deg);opacity:.7;z-index:0;
+}
+.media-card{
+  position:relative;z-index:1;border-radius:30px;overflow:hidden;
+  background:#E4EFE5;box-shadow:var(--shadow);border:6px solid #fff;
+}
+.media-card svg{width:100%;height:auto}
+
+/* ============================================================
+   JUMP NAV
+   ============================================================ */
+.jump-nav{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.jump-nav .wrap{
+  display:flex;gap:.5rem;overflow-x:auto;padding-block:.85rem;
+  scrollbar-width:none;-ms-overflow-style:none;
+}
+.jump-nav .wrap::-webkit-scrollbar{display:none}
+.jump-nav a{
+  flex:none;white-space:nowrap;
+  padding:.5rem 1rem;border-radius:999px;
+  background:var(--sage-2);color:#3B463F;
+  font-size:.84rem;font-weight:600;
+  border:1px solid transparent;
+  transition:background-color .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease);
+}
+.jump-nav a:hover{background:var(--sage);color:var(--green);border-color:#C9DBCB}
+.jump-nav .jump-label{
+  flex:none;display:flex;align-items:center;font-size:.78rem;font-weight:700;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-right:.3rem;
+}
+
+/* ============================================================
+   TRUST STRIP
+   ============================================================ */
+.trust-strip{background:#fff;border-bottom:1px solid var(--line)}
+.trust-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;padding-block:1.15rem}
+.trust-item{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:.87rem;font-weight:500;color:#3B463F;
+  padding-inline:.9rem;border-left:1px solid #EEF2EA;
+}
+.trust-item:first-child{border-left:0;padding-left:0}
+.trust-item .ico{color:var(--green);flex:none}
+@media (max-width:820px){
+  .trust-inner{grid-template-columns:repeat(2,1fr);gap:.85rem 0;padding-block:1rem}
+  .trust-item{border-left:0;padding-inline:0;font-size:.84rem}
+}
+@media (max-width:420px){.trust-item{font-size:.8rem}}
+
+/* ============================================================
+   SERVICE BLOCKS
+   ============================================================ */
+.service-block{
+  display:grid;gap:clamp(1.8rem,4vw,3.4rem);align-items:center;
+  grid-template-columns:1fr;
+  padding-block:clamp(2.2rem,4.5vw,3.6rem);
+  border-top:1px solid var(--line);
+}
+.service-block:first-of-type{border-top:0;padding-top:0}
+.service-block:last-of-type{padding-bottom:0}
+
+@media (min-width:920px){
+  .service-block{grid-template-columns:1fr 1fr}
+  .service-block:nth-child(even) .service-block__media{order:2}
+}
+@media (max-width:919px){
+  .service-block:nth-child(even) .service-block__media{order:0}
+}
+
+.service-block__media{position:relative}
+.service-block__body{min-width:0}
+
+.service-kicker{
+  display:inline-flex;align-items:center;gap:.6rem;
+  font-size:.76rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--green);
+}
+.service-kicker .num{
+  width:30px;height:30px;border-radius:9px;background:var(--sage);color:var(--green);
+  display:grid;place-items:center;font-size:.78rem;letter-spacing:0;font-weight:700;
+}
+.service-block h2{font-size:clamp(1.6rem,3.1vw,2.15rem);margin-top:.9rem}
+.service-block .lead{margin-top:.85rem;color:var(--muted);font-size:clamp(.96rem,1.35vw,1.02rem);max-width:52ch}
+
+.check-list{display:grid;gap:.6rem;margin-top:1.35rem}
+.check-list li{display:flex;gap:.65rem;align-items:flex-start;font-size:.93rem;color:#3B463F;line-height:1.5}
+.check-list li svg{flex:none;margin-top:.19rem;color:var(--green)}
+
+.best-for{
+  margin-top:1.4rem;padding:.85rem 1rem;
+  background:var(--sage-2);border-radius:12px;
+  font-size:.87rem;color:#3B463F;line-height:1.55;
+}
+.best-for strong{color:var(--green);font-weight:700}
+
+.service-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.1rem;margin-top:1.7rem}
+.service-meta{font-size:.82rem;color:var(--muted)}
+
+/* ============================================================
+   WHAT'S INCLUDED
+   ============================================================ */
+.included{background:var(--cream-2)}
+.room-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(228px,1fr));
+  gap:clamp(.8rem,1.6vw,1.1rem);margin-top:2rem;
+}
+.room-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:clamp(1.15rem,2vw,1.5rem);
+  transition:border-color .25s var(--ease), box-shadow .25s var(--ease), transform .25s var(--ease);
+}
+.room-card:hover{border-color:#C9DBCB;box-shadow:var(--shadow-sm);transform:translateY(-3px)}
+.room-card header{
+  display:flex;align-items:center;gap:.7rem;
+  padding-bottom:.9rem;margin-bottom:1rem;border-bottom:1px solid #EFF3EC;
+}
+.room-card header .ico{
+  width:38px;height:38px;border-radius:11px;background:var(--sage-2);color:var(--green);
+  display:grid;place-items:center;flex:none;
+}
+.room-card h3{font-size:.99rem;letter-spacing:-.015em}
+.room-card .check-list{margin-top:0;gap:.5rem}
+.room-card .check-list li{font-size:.87rem;color:#4A554E}
+
+.included-note{
+  margin-top:1.8rem;padding:1.1rem 1.3rem;
+  background:#fff;border:1px dashed #C9DBCB;border-radius:14px;
+  font-size:.9rem;color:var(--muted);
+  display:flex;gap:.8rem;align-items:flex-start;
+}
+.included-note strong{color:var(--ink);font-weight:600}
+.included-note svg{flex:none;color:var(--green);margin-top:.15rem}
+
+/* ============================================================
+   PRICING
+   ============================================================ */
+.pricing{background:var(--cream)}
+.factor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.8rem,1.6vw,1.1rem);margin-top:2rem}
+.factor{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r-md);
+  padding:clamp(1.1rem,2vw,1.4rem);
+  transition:border-color .25s var(--ease), box-shadow .25s var(--ease);
+}
+.factor:hover{border-color:#C9DBCB;box-shadow:var(--shadow-sm)}
+.factor .ico{
+  width:40px;height:40px;border-radius:11px;background:var(--sage-2);color:var(--green);
+  display:grid;place-items:center;margin-bottom:.9rem;
+}
+.factor h3{font-size:.98rem;letter-spacing:-.015em}
+.factor p{margin-top:.4rem;font-size:.87rem;color:var(--muted);line-height:1.55}
+
+.pricing-foot{
+  margin-top:2rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  gap:1rem 1.5rem;padding:1.25rem 1.4rem;
+  background:var(--sage-2);border-radius:16px;
+}
+.pricing-foot p{font-size:.9rem;color:#3B463F;max-width:56ch}
+.pricing-foot strong{color:var(--green)}
+
+@media (max-width:900px){.factor-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.factor-grid{grid-template-columns:1fr}}
+
+/* ============================================================
+   FAQ
+   ============================================================ */
+.faq{background:var(--cream-2)}
+.faq-list{max-width:840px;margin-inline:auto;display:grid;gap:.7rem}
+.faq-list details{
+  background:#fff;border:1px solid var(--line);border-radius:16px;
+  padding:1rem 1.2rem;
+  transition:border-color .25s var(--ease), box-shadow .25s var(--ease);
+}
+.faq-list details[open]{border-color:#C9DBCB;box-shadow:var(--shadow-sm)}
+.faq-list summary{
+  list-style:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-weight:600;font-size:.97rem;letter-spacing:-.01em;
+}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary .plus{
+  width:28px;height:28px;border-radius:9px;background:var(--sage-2);color:var(--green);
+  display:grid;place-items:center;flex:none;
+  transition:transform .28s var(--ease), background-color .28s var(--ease);
+}
+.faq-list details[open] summary .plus{transform:rotate(45deg);background:var(--sage)}
+.faq-list p{margin-top:.85rem;font-size:.93rem;color:var(--muted);line-height:1.66;max-width:70ch}
+
+/* ============================================================
+   FINAL CTA
+   ============================================================ */
+.final-cta{
+  background:
+    radial-gradient(760px 420px at 12% 8%, rgba(127,169,139,.25) 0%, rgba(127,169,139,0) 62%),
+    linear-gradient(150deg,#28492F 0%, #17301F 100%);
+  color:#EDF3EA;
+  padding:clamp(3rem,6vw,4.8rem) 0;
+}
+.final-grid{display:grid;gap:clamp(1.8rem,4vw,3.2rem);align-items:center;grid-template-columns:1fr}
+@media (min-width:900px){.final-grid{grid-template-columns:1.1fr .9fr}}
+.final-cta h2{font-size:clamp(1.8rem,3.8vw,2.7rem);color:#fff;letter-spacing:-.028em;margin-top:.85rem}
+.final-cta .lead{margin-top:1rem;color:#B9CCBD;max-width:48ch}
+.final-actions{display:flex;flex-direction:column;gap:.75rem}
+.final-actions .btn{width:100%}
+.final-note{font-size:.84rem;color:#8FA795;text-align:center}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer{background:#14251A;color:#A9BDB0;font-size:.9rem;padding-top:clamp(2.6rem,5vw,3.8rem)}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.1fr;gap:2rem}
+.footer-brand .logo-text strong{color:#fff}
+.footer-brand .logo-text small{color:#7E9585}
+.footer-brand p{margin-top:1rem;max-width:34ch;line-height:1.65;font-size:.87rem}
+.footer-col h4{color:#fff;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;margin-bottom:1rem}
+.footer-col li{margin-bottom:.6rem}
+.footer-col a{color:#A9BDB0;transition:color .2s var(--ease)}
+.footer-col a:hover{color:#fff}
+.footer-col .muted-line{font-size:.85rem;line-height:1.75}
+.footer-bottom{
+  margin-top:clamp(2rem,4vw,3rem);padding-block:1.3rem;
+  border-top:1px solid rgba(255,255,255,.09);
+  display:flex;flex-wrap:wrap;gap:.8rem 1.4rem;align-items:center;justify-content:space-between;
+  font-size:.82rem;color:#7E9585;
+}
+.footer-bottom .legal{display:flex;gap:1.2rem;flex-wrap:wrap}
+.footer-bottom a:hover{color:#fff}
+.footer-social{display:flex;gap:.5rem;margin-top:1.1rem}
+.footer-social a{
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  background:rgba(255,255,255,.06);color:#C6D8CB;
+  transition:background-color .2s var(--ease), color .2s var(--ease);
+}
+.footer-social a:hover{background:rgba(168,207,180,.2);color:#fff}
+@media (max-width:860px){
+  .footer-grid{grid-template-columns:1fr 1fr;gap:2rem 1.5rem}
+  .footer-brand{grid-column:1/-1}
+}
+@media (max-width:480px){.footer-grid{grid-template-columns:1fr}}
+
+/* ============================================================
+   REVEAL ANIMATION
+   ============================================================ */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease), transform .7s var(--ease)}
+.reveal.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .btn:hover,.room-card:hover,.factor:hover,.service-card:hover{transform:none}
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============================ HEADER ============================ -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html" aria-label="BrightNest Home Services — home">
+      <svg class="logo-mark" width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="9" fill="#315C45"/>
+        <path d="M16 6.5l2.6 6.1 6.1 2.6-6.1 2.6L16 23.9l-2.6-6.1L7.3 15.2l6.1-2.6z" fill="#fff"/>
+        <circle cx="24" cy="8.5" r="1.9" fill="#A8CFB4"/>
+      </svg>
+      <span class="logo-text">
+        <strong>BrightNest</strong>
+        <small>Home Services</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="services.html" aria-current="page">Services</a>
+      <a href="about.html">About</a>
+      <a href="service-areas.html">Service Areas</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html" class="nav-cta">Get a Quote</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+15125550142" aria-label="Call BrightNest at (512) 555-0142">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>
+        </svg>
+        <span>(512) 555-0142</span>
+      </a>
+      <a class="btn btn-primary btn-sm" href="contact.html">Get a Free Quote</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav" aria-label="Open navigation menu">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================ PAGE HERO ============================ -->
+  <section class="page-hero">
+    <div class="wrap page-hero-grid">
+      <div>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span aria-current="page">Services</span>
+        </nav>
+
+
+        <h1>Home cleaning services,<br><span class="hl">done properly</span></h1>
+
+        <p class="hero-sub">
+          Five ways to get your home cleaned — from a routine weekly reset to a full
+          move-out deep clean. Every service uses the same vetted team, the same
+          checklist, and a flat quote agreed before we start.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="contact.html">
+            Get a Free Quote
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="tel:+15125550142">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>
+            </svg>
+            Call Now
+          </a>
+        </div>
+
+        <div class="hero-proof">
+          <span class="stars" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></svg>
+          </span>
+          <div class="rating">
+            <small><strong>4.9</strong> from 327 local reviews · Insured &amp; background-checked</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero illustration: checklist + spray bottle -->
+      <div class="page-hero__art">
+        <div class="media-card">
+          <svg viewBox="0 0 560 480" role="img" aria-label="Illustration of a BrightNest cleaning checklist with a spray bottle and folded cloth">
+            <defs>
+              <linearGradient id="ph-bg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#F4FAF2"/><stop offset="100%" stop-color="#E1EEE2"/>
+              </linearGradient>
+              <linearGradient id="ph-bottle" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#9CC0A5"/><stop offset="100%" stop-color="#7FA98B"/>
+              </linearGradient>
+            </defs>
+
+            <rect width="560" height="480" fill="url(#ph-bg)"/>
+            <circle cx="470" cy="90" r="86" fill="#EAF3E8"/>
+            <circle cx="80" cy="420" r="70" fill="#EAF3E8"/>
+
+            <!-- checklist card -->
+            <g transform="rotate(-5 230 220)">
+              <rect x="70" y="66" width="318" height="322" rx="24" fill="#FFFFFF" stroke="#E1EADF" stroke-width="2"/>
+              <rect x="98" y="96" width="146" height="15" rx="7.5" fill="#DDE9DF"/>
+              <rect x="98" y="122" width="86" height="9" rx="4.5" fill="#EFF4EC"/>
+
+              <!-- rows -->
+              <g>
+                <!-- row 1 -->
+                <circle cx="112" cy="166" r="13" fill="#EEF4EC"/>
+                <path d="M106 166l4.5 4.5 8-9" fill="none" stroke="#315C45" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="136" y="158" width="186" height="11" rx="5.5" fill="#EDF2EA"/>
+                <rect x="136" y="175" width="112" height="8" rx="4" fill="#F3F6F0"/>
+
+                <!-- row 2 -->
+                <circle cx="112" cy="216" r="13" fill="#EEF4EC"/>
+                <path d="M106 216l4.5 4.5 8-9" fill="none" stroke="#315C45" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="136" y="208" width="164" height="11" rx="5.5" fill="#EDF2EA"/>
+                <rect x="136" y="225" width="132" height="8" rx="4" fill="#F3F6F0"/>
+
+                <!-- row 3 -->
+                <circle cx="112" cy="266" r="13" fill="#EEF4EC"/>
+                <path d="M106 266l4.5 4.5 8-9" fill="none" stroke="#315C45" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="136" y="258" width="198" height="11" rx="5.5" fill="#EDF2EA"/>
+                <rect x="136" y="275" width="96" height="8" rx="4" fill="#F3F6F0"/>
+
+                <!-- row 4 (unchecked) -->
+                <circle cx="112" cy="316" r="13" fill="#FFFFFF" stroke="#D9E5D8" stroke-width="2"/>
+                <rect x="136" y="308" width="152" height="11" rx="5.5" fill="#EDF2EA"/>
+                <rect x="136" y="325" width="118" height="8" rx="4" fill="#F3F6F0"/>
+
+                <!-- row 5 (unchecked) -->
+                <circle cx="112" cy="358" r="13" fill="#FFFFFF" stroke="#D9E5D8" stroke-width="2"/>
+                <rect x="136" y="350" width="176" height="11" rx="5.5" fill="#EDF2EA"/>
+              </g>
+            </g>
+
+            <!-- spray bottle -->
+            <g transform="rotate(6 448 320)">
+              <rect x="404" y="238" width="90" height="152" rx="24" fill="url(#ph-bottle)"/>
+              <rect x="419" y="278" width="60" height="64" rx="12" fill="#EEF4EC" opacity=".92"/>
+              <rect x="428" y="296" width="42" height="7" rx="3.5" fill="#C4D8C6"/>
+              <rect x="428" y="311" width="28" height="7" rx="3.5" fill="#C4D8C6"/>
+              <rect x="433" y="210" width="32" height="32" fill="#6E9A7C"/>
+              <rect x="416" y="184" width="66" height="28" rx="11" fill="#315C45"/>
+              <rect x="388" y="192" width="36" height="13" rx="6.5" fill="#315C45"/>
+              <rect x="428" y="208" width="14" height="10" fill="#315C45"/>
+              <!-- mist -->
+              <circle cx="368" cy="180" r="5" fill="#BFD6C4"/>
+              <circle cx="352" cy="196" r="3.5" fill="#BFD6C4"/>
+              <circle cx="376" cy="164" r="3.5" fill="#BFD6C4"/>
+            </g>
+
+            <!-- folded cloth -->
+            <g transform="rotate(-8 130 392)">
+              <rect x="62" y="368" width="140" height="58" rx="18" fill="#F3EADB" stroke="#E3D8C3" stroke-width="2"/>
+              <rect x="80" y="354" width="112" height="46" rx="16" fill="#FFFFFF" stroke="#E4EDE2" stroke-width="2"/>
+            </g>
+
+            <!-- sparkles -->
+            <path d="M0-9 2.7-2.7 9 0 2.7 2.7 0 9-2.7 2.7-9 0-2.7-2.7Z" fill="#FFFFFF" opacity=".9" transform="translate(330 52) scale(.8)"/>
+            <path d="M0-9 2.7-2.7 9 0 2.7 2.7 0 9-2.7 2.7-9 0-2.7-2.7Z" fill="#A8CFB4" opacity=".9" transform="translate(506 152) scale(.6)"/>
+            <path d="M0-9 2.7-2.7 9 0 2.7 2.7 0 9-2.7 2.7-9 0-2.7-2.7Z" fill="#FFFFFF" opacity=".8" transform="translate(48 150) scale(.55)"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ JUMP NAV ============================ -->
+  <nav class="jump-nav" aria-label="Services on this page">
+    <div class="wrap">
+      <span class="jump-label">Jump to</span>
+      <a href="#standard">Standard</a>
+      <a href="#deep">Deep clean</a>
+      <a href="#move">Move-in / out</a>
+      <a href="#recurring">Recurring</a>
+      <a href="#airbnb">Airbnb</a>
+      <a href="#included">What's included</a>
+      <a href="#pricing">Pricing</a>
+    </div>
+  </nav>
+
+  <!-- ============================ TRUST STRIP ============================ -->
+  <section class="trust-strip" aria-label="Why homeowners trust BrightNest">
+    <div class="wrap trust-inner">
+      <div class="trust-item">
+        <svg class="ico" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+        Insured &amp; bonded
+      </div>
+      <div class="trust-item">
+        <svg class="ico" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></svg>
+        Screened cleaners
+      </div>
+      <div class="trust-item">
+        <svg class="ico" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></svg>
+        4.9-star rated locally
+      </div>
+      <div class="trust-item">
+        <svg class="ico" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+        Satisfaction guaranteed
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ SERVICE BLOCKS ============================ -->
+  <section class="section">
+    <div class="wrap">
+
+      <!-- 01 · Standard -->
+      <article class="service-block reveal" id="standard">
+        <div class="service-block__media">
+          <div class="media-card">
+            <svg viewBox="0 0 640 480" role="img" aria-label="Illustration of a tidy, freshly cleaned living room with a sofa, coffee table and plant">
+              <defs>
+                <linearGradient id="s1wall" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#F6FBF4"/><stop offset="100%" stop-color="#DFEEE1"/>
+                </linearGradient>
+                <linearGradient id="s1glass" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#CFE3E6"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="480" fill="url(#s1wall)"/>
+              <rect y="356" width="640" height="124" fill="#F0EEE2"/>
+              <g stroke="#E5E2D3" stroke-width="1.5"><path d="M0 388h640M0 420h640M0 452h640"/></g>
+
+              <!-- window -->
+              <rect x="430" y="64" width="156" height="160" rx="14" fill="url(#s1glass)"/>
+              <path d="M508 64v160M430 144h156" stroke="#FFFFFF" stroke-width="7"/>
+              <rect x="430" y="64" width="156" height="160" rx="14" fill="none" stroke="#BDD3C4" stroke-width="7"/>
+
+              <!-- wall art -->
+              <rect x="96" y="70" width="86" height="104" rx="12" fill="#FFFFFF" stroke="#DCE7DD" stroke-width="2"/>
+              <circle cx="139" cy="108" r="18" fill="#DDE9DF"/>
+              <path d="M110 158l24-28 17 19 11-10 9 19z" fill="#BFD6C4"/>
+
+              <!-- rug -->
+              <ellipse cx="300" cy="414" rx="188" ry="34" fill="#E9E3D3"/>
+              <ellipse cx="300" cy="414" rx="152" ry="25" fill="#F1ECE0"/>
+
+              <!-- sofa -->
+              <rect x="196" y="252" width="212" height="86" rx="24" fill="#3E6B50"/>
+              <rect x="210" y="262" width="84" height="60" rx="15" fill="#5A8A6C"/>
+              <rect x="310" y="262" width="84" height="60" rx="15" fill="#5A8A6C"/>
+              <rect x="180" y="292" width="30" height="86" rx="15" fill="#35604A"/>
+              <rect x="394" y="292" width="30" height="86" rx="15" fill="#35604A"/>
+              <rect x="196" y="314" width="212" height="64" rx="17" fill="#4A7A5C"/>
+              <rect x="214" y="378" width="11" height="17" rx="4" fill="#2C4C38"/>
+              <rect x="380" y="378" width="11" height="17" rx="4" fill="#2C4C38"/>
+
+              <!-- pillows -->
+              <rect x="220" y="272" width="48" height="44" rx="13" fill="#C9A97D" transform="rotate(-6 244 294)"/>
+              <rect x="336" y="272" width="48" height="44" rx="13" fill="#DDE9DF" transform="rotate(6 360 294)"/>
+
+              <!-- coffee table -->
+              <rect x="250" y="378" width="132" height="12" rx="6" fill="#D8C7A8"/>
+              <rect x="268" y="390" width="10" height="18" rx="5" fill="#C6B492"/>
+              <rect x="354" y="390" width="10" height="18" rx="5" fill="#C6B492"/>
+              <path d="M300 366h26v14a7 7 0 0 1-7 7h-12a7 7 0 0 1-7-7z" fill="#FFFFFF" stroke="#D8E2D7" stroke-width="2"/>
+
+              <!-- plant -->
+              <ellipse cx="540" cy="300" rx="14" ry="30" fill="#6E9A7C"/>
+              <ellipse cx="516" cy="314" rx="12" ry="27" fill="#7FA98B" transform="rotate(-32 516 314)"/>
+              <ellipse cx="564" cy="314" rx="12" ry="27" fill="#7FA98B" transform="rotate(32 564 314)"/>
+              <path d="M512 348h56l-9 54h-38z" fill="#D6C5A9"/>
+              <path d="M512 348h56l-3 12h-50z" fill="#C4B092"/>
+
+              <!-- sparkles -->
+              <path d="M0-8 2.4-2.4 8 0 2.4 2.4 0 8-2.4 2.4-8 0-2.4-2.4Z" fill="#FFFFFF" opacity=".85" transform="translate(390 120) scale(.8)"/>
+              <path d="M0-8 2.4-2.4 8 0 2.4 2.4 0 8-2.4 2.4-8 0-2.4-2.4Z" fill="#A8CFB4" opacity=".9" transform="translate(560 220) scale(.6)"/>
+              <path d="M0-8 2.4-2.4 8 0 2.4 2.4 0 8-2.4 2.4-8 0-2.4-2.4Z" fill="#FFFFFF" opacity=".7" transform="translate(140 240) scale(.5)"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="service-block__body">
+          <span class="service-kicker"><span class="num">01</span> Everyday</span>
+          <h2>Standard Home Cleaning</h2>
+          <p class="lead">
+            For routine maintenance cleaning. The reliable reset that keeps your home
+            comfortable week to week — same checklist, same standards, every visit.
+          </p>
+
+          <ul class="check-list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Dusting of all reachable surfaces, shelves and frames
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Vacuuming and mopping of all floors, edges and corners
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Kitchen counters, sink, appliance exteriors and cabinet fronts
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Bathrooms: shower, tub, toilet, mirrors, sink and floors
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Beds made, linens straightened and cushions reset
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Trash emptied and bins wiped inside and out
+            </li>
+          </ul>
+
+          <p class="best-for"><strong>Best for</strong> — busy households, weekly or biweekly upkeep, and keeping on top of things before they build up.</p>
+
+          <div class="service-actions">
+            <a class="btn btn-primary" href="contact.html">Get a quote for this</a>
+            <span class="service-meta">2–4 hours · one-time or recurring</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 02 · Deep -->
+      <article class="service-block reveal" id="deep">
+        <div class="service-block__media">
+          <div class="media-card">
+            <svg viewBox="0 0 640 480" role="img" aria-label="Illustration of a scrub brush cleaning tiled surfaces with soap bubbles">
+              <defs>
+                <linearGradient id="s2bg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#F4FAF3"/><stop offset="100%" stop-color="#DDEBE0"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="480" fill="url(#s2bg)"/>
+
+              <!-- tile grid -->
+              <g stroke="#D2E2D4" stroke-width="3">
+                <path d="M0 80h640M0 160h640M0 240h640M0 320h640M0 400h640"/>
+                <path d="M80 0v480M160 0v480M240 0v480M320 0v480M400 0v480M480 0v480M560 0v480"/>
+              </g>
+              <rect x="80" y="80" width="80" height="80" fill="#E8F2E7"/>
+              <rect x="240" y="240" width="80" height="80" fill="#E8F2E7"/>
+              <rect x="400" y="80" width="80" height="80" fill="#E8F2E7"/>
+              <rect x="480" y="320" width="80" height="80" fill="#E8F2E7"/>
+
+              <!-- clean swipe -->
+              <path d="M120 440 L430 130 L580 280 L270 590 Z" fill="#FFFFFF" opacity=".35"/>
+
+              <!-- bubbles -->
+              <g fill="#FFFFFF" opacity=".85">
+                <circle cx="150" cy="150" r="26"/>
+                <circle cx="202" cy="112" r="16"/>
+                <circle cx="116" cy="222" r="12"/>
+                <circle cx="472" cy="178" r="20"/>
+                <circle cx="524" cy="140" r="11"/>
+                <circle cx="356" cy="368" r="22"/>
+                <circle cx="424" cy="408" r="13"/>
+              </g>
+              <g fill="none" stroke="#BFD6C4" stroke-width="3" opacity=".85">
+                <circle cx="150" cy="150" r="26"/>
+                <circle cx="202" cy="112" r="16"/>
+                <circle cx="472" cy="178" r="20"/>
+                <circle cx="356" cy="368" r="22"/>
+              </g>
+
+              <!-- brush -->
+              <g transform="rotate(-28 320 260)">
+                <rect x="286" y="118" width="68" height="152" rx="24" fill="#315C45"/>
+                <rect x="300" y="138" width="40" height="62" rx="16" fill="#4A7A5C"/>
+                <rect x="276" y="262" width="88" height="52" rx="16" fill="#D9C39B" stroke="#C6AE83" stroke-width="3"/>
+                <g stroke="#B79A6E" stroke-width="5" stroke-linecap="round">
+                  <path d="M290 318v22M306 318v26M322 318v22M338 318v26M354 318v22"/>
+                </g>
+              </g>
+
+              <!-- sparkles -->
+              <path d="M0-8 2.4-2.4 8 0 2.4 2.4 0 8-2.4 2.4-8 0-2.4-2.4Z" fill="#FFFFFF" opacity=".9" transform="translate(566 56) scale(.8)"/>
+              <path d="M0-8 2.4-2.4 8 0 2.4 2.4 0 8-2.4 2.4-8 0-2.4-2.4Z" fill="#A8CFB4" opacity=".9" transform="translate(58 424) scale(.7)"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="service-block__body">
+          <span class="service-kicker"><span class="num">02</span> Detailed</span>
+          <h2>Deep Cleaning</h2>
+          <p class="lead">
+            For homes that need more detailed attention. Everything in a standard clean,
+            plus the spots that quietly build up over months — grout, vents, baseboards
+            and the insides of appliances.
+          </p>
+
+          <ul class="check-list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Everything included in a Standard Home Cleaning
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Baseboards, door frames, vents and ceiling fans
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Inside the oven and microwave
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Grout and tile scrubbing in kitchens and bathrooms
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Cabinet and drawer interiors (emptied by you)
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Behind and under movable furniture
+            </li>
+          </ul>
+
+          <p class="best-for"><strong>Ideal for</strong> — seasonal cleaning, first-time customers, and homes that haven't been professionally cleaned recently.</p>
+
+          <div class="service-actions">
+            <a class="btn btn-primary" href="contact.html">Get a quote for this</a>
+            <span class="service-meta">4–7 hours · one-time</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 03 · Move -->
+      <article class="service-block reveal" id="move">
+        <div class="service-block__media">
+          <div class="media-card">
+            <svg viewBox="0 0 640 480" role="img" aria-label="Illustration of an empty room with moving boxes, a broom and an open doorway">
+              <defs>
+                <linearGradient id="s3bg" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#F7FBF5"/><stop offset="100%" stop-color="#E2EEE3"/>
+                </linearGradient>
+                <linearGradient id="s3door" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#E8F2EA"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="480" fill="url(#s3bg)"/>
+              <rect y="366" width="640" height="114" fill="#F0EEE2"/>
+              <g stroke="#E5E2D3" stroke-width="1.5"><path d="M0 398h640M0 430h640M0 462h640"/></g>
+
+              <!-- doorway -->
+              <rect x="404" y="96" width="176" height="270" rx="12" fill="url(#s3door)"/>
+              <rect x="404" y="96" width="176" height="270" rx="12" fill="none" stroke="#CBDCCB" stroke-width="8"/>
+              <circle cx="556" cy="236" r="7" fill="#C0A177"/>
+
+              <!-- boxes -->
+              <rect x="96" y="286" width="150" height="110" rx="10" fill="#E2CBA4" stroke="#CDB287" stroke-width="3"/>
+              <path d="M96 320h150" stroke="#CDB287" stroke-width="3"/>
+              <rect x="156" y="286" width="30" height="110" fill="#D8BE94"/>
+              <rect x="120" y="180" width="118" height="96" rx="9" fill="#EAD6B4" stroke="#CDB287" stroke-width="3"/>
+              <rect x="170" y="180" width="24" height="96" fill="#D8BE94"/>
+              <rect x="238" y="222" width="96" height="82" rx="8" fill="#E2CBA4" stroke="#CDB287" stroke-width="3"/>
+              <rect x="278" y="222" width="20" height="82" fill="#D8BE94"/>
+
+              <!-- broom -->
+              <g transform="rotate(10 340 380)">
+                <rect x="332" y="120" width="12" height="230" rx="6" fill="#C6AE83"/>
+                <path d="M310 348h56l14 60h-84z" fill="#E8C98F" stroke="#D3AE73" stroke-width="3"/>
+                <g stroke="#D3AE73" stroke-width="3">
+                  <path d="M320 408v18M334 408v18M348 408v18"/>
+                </g>
+              </g>
+
+              <!-- sparkles -->
+              <path d="M0-8 2.4-2.4 8 0 2.4 2.4 0 8-2.4 2.4-8 0-2.4-2.4Z" fill="#FFFFFF" opacity=".9" transform="translate(330 120) scale(.8)"/>
+              <path d="M0-8 2.4-2.4 8 0 2.4 2.4 0 8-2.4 2.4-8 0-2.4-2.4Z" fill="#A8CFB4" opacity=".9" transform="translate(80 140) scale(.7)"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="service-block__body">
+          <span class="service-kicker"><span class="num">03</span> Transition</span>
+          <h2>Move-In / Move-Out Cleaning</h2>
+          <p class="lead">
+            For people moving into or leaving a property. An empty-home clean that
+            covers every room, every cabinet and every fixture — so you either get your
+            deposit back or start fresh on day one.
+          </p>
+
+          <ul class="check-list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Kitchen: cabinets inside and out, appliances, counters, sink
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Bathrooms: showers, tubs, toilets, vanities and mirrors
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Floors vacuumed and mopped, including edges and corners
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Cabinet and drawer interiors in every room
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Fixtures, light switches, handles and door frames
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Empty-room dusting, cobweb removal and baseboards
+            </li>
+          </ul>
+
+          <p class="best-for"><strong>Best for</strong> — renters, homeowners, property managers and real estate agents who need a handover-ready property.</p>
+
+          <div class="service-actions">
+            <a class="btn btn-primary" href="contact.html">Get a quote for this</a>
+            <span class="service-meta">3–6 hours · one-time</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 04 · Recurring -->
+      <article class="service-block reveal" id="recurring">
+        <div class="service-block__media">
+          <div class="media-card">
+            <svg viewBox="0 0 640 480" role="img" aria-label="Illustration of a calendar with completed cleaning visits and a clock">
+              <defs>
+                <linearGradient id="s4bg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#F5FAF3"/><stop offset="100%" stop-color="#E0EDE1"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="480" fill="url(#s4bg)"/>
+              <circle cx="90" cy="90" r="70" fill="#EAF3E8"/>
+              <circle cx="560" cy="400" r="80" fill="#EAF3E8"/>
+
+              <!-- calendar -->
+              <g transform="rotate(-4 300 240)">
+                <rect x="150" y="88" width="300" height="304" rx="22" fill="#FFFFFF" stroke="#DCE7DD" stroke-width="3"/>
+                <path d="M150 110a22 22 0 0 1 22-22h256a22 22 0 0 1 22 22v46H150z" fill="#315C45"/>
+                <rect x="206" y="66" width="16" height="48" rx="8" fill="#A8CFB4"/>
+                <rect x="378" y="66" width="16" height="48" rx="8" fill="#A8CFB4"/>
+                <rect x="178" y="96" width="96" height="12" rx="6" fill="#4A7A5C"/>
+
+                <!-- day grid -->
+                <g fill="#F1F5EE">
+                  <rect x="182" y="190" width="52" height="52" rx="12"/>
+                  <rect x="254" y="190" width="52" height="52" rx="12"/>
+                  <rect x="326" y="190" width="52" height="52" rx="12"/>
+                  <rect x="398" y="190" width="52" height="52" rx="12"/>
+                  <rect x="182" y="254" width="52" height="52" rx="12"/>
+                  <rect x="254" y="254" width="52" height="52" rx="12"/>
+                  <rect x="326" y="254" width="52" height="52" rx="12"/>
+                  <rect x="398" y="254" width="52" height="52" rx="12"/>
+                  <rect x="182" y="318" width="52" height="52" rx="12"/>
+                  <rect x="254" y="318" width="52" height="52" rx="12"/>
+                  <rect x="326" y="318" width="52" height="52" rx="12"/>
+                  <rect x="398" y="318" width="52" height="52" rx="12"/>
+                </g>
+
+                <!-- completed visits -->
+                <g stroke="#315C45" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M196 216l7 7 12-14"/>
+                  <path d="M268 216l7 7 12-14"/>
+                  <path d="M340 216l7 7 12-14"/>
+                  <path d="M196 280l7 7 12-14"/>
+                  <path d="M412 280l7 7 12-14"/>
+                  <path d="M268 344l7 7 12-14"/>
+                </g>
+              </g>
+
+              <!-- clock -->
+              <circle cx="470" cy="352" r="76" fill="#FFFFFF" stroke="#DCE7DD" stroke-width="3"/>
+              <circle cx="470" cy="352" r="60" fill="#EEF4EC"/>
+              <path d="M470 352v-38M470 352l26 16" stroke="#315C45" stroke-width="6" stroke-linecap="round"/>
+              <circle cx="470" cy="352" r="7" fill="#315C45"/>
+
+              <!-- sparkles -->
+              <path d="M0-8 2.4-2.4 8 0 2.4 2.4 0 8-2.4 2.4-8 0-2.4-2.4Z" fill="#FFFFFF" opacity=".9" transform="translate(120 380) scale(.8)"/>
+              <path d="M0-8 2.4-2.4 8 0 2.4 2.4 0 8-2.4 2.4-8 0-2.4-2.4Z" fill="#A8CFB4" opacity=".9" transform="translate(540 120) scale(.7)"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="service-block__body">
+          <span class="service-kicker"><span class="num">04</span> On schedule</span>
+          <h2>Recurring Cleaning</h2>
+          <p class="lead">
+            The same clean, on a schedule that fits your life. Weekly, biweekly or
+            monthly — handled without you having to think about it, chase anyone, or
+            re-explain what you like.
+          </p>
+
+          <ul class="check-list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Weekly, biweekly or monthly visits — your choice
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              The same trained team and the same checklist each visit
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Flexible rescheduling with 48 hours' notice
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Consistent, locked-in pricing for recurring customers
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Priority booking slots for existing customers
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Skip or pause any visit without losing your slot
+            </li>
+          </ul>
+
+          <p class="best-for"><strong>Why people choose it</strong> — consistent results, less effort, and a home that never gets to the point where it needs a rescue.</p>
+
+          <div class="service-actions">
+            <a class="btn btn-primary" href="contact.html">Set up recurring cleaning</a>
+            <span class="service-meta">Weekly · biweekly · monthly</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 05 · Airbnb -->
+      <article class="service-block reveal" id="airbnb">
+        <div class="service-block__media">
+          <div class="media-card">
+            <svg viewBox="0 0 640 480" role="img" aria-label="Illustration of a guest-ready bedroom with made bed, folded towels and a key">
+              <defs>
+                <linearGradient id="s5bg" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#F7FBF5"/><stop offset="100%" stop-color="#E1EEE2"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="480" fill="url(#s5bg)"/>
+              <rect y="368" width="640" height="112" fill="#F0EEE2"/>
+              <g stroke="#E5E2D3" stroke-width="1.5"><path d="M0 400h640M0 432h640M0 464h640"/></g>
+
+              <!-- headboard -->
+              <rect x="96" y="150" width="330" height="130" rx="20" fill="#4A7A5C"/>
+              <rect x="112" y="164" width="298" height="104" rx="14" fill="#5A8A6C"/>
+
+              <!-- pillows -->
+              <rect x="128" y="214" width="120" height="58" rx="20" fill="#FFFFFF" stroke="#E4EDE2" stroke-width="2"/>
+              <rect x="262" y="214" width="120" height="58" rx="20" fill="#FFFFFF" stroke="#E4EDE2" stroke-width="2"/>
+
+              <!-- mattress + duvet -->
+              <rect x="86" y="272" width="356" height="86" rx="20" fill="#FFFFFF" stroke="#E4EDE2" stroke-width="3"/>
+              <rect x="86" y="300" width="356" height="58" rx="18" fill="#DDE9DF"/>
+              <path d="M86 322h356" stroke="#CBDCC9" stroke-width="2"/>
+              <rect x="86" y="344" width="356" height="24" rx="10" fill="#C9A97D"/>
+
+              <!-- legs -->
+              <rect x="100" y="358" width="14" height="26" rx="6" fill="#2C4C38"/>
+              <rect x="414" y="358" width="14" height="26" rx="6" fill="#2C4C38"/>
+
+              <!-- key tag -->
+              <g transform="rotate(-8 512 110)">
+                <rect x="450" y="80" width="118" height="62" rx="16" fill="#315C45"/>
+                <circle cx="478" cy="111" r="10" fill="#F7F8F3"/>
+                <rect x="496" y="105" width="56" height="11" rx="5.5" fill="#A8CFB4"/>
+              </g>
+
+              <!-- folded towels on the floor -->
+              <g transform="rotate(-4 120 410)">
+                <rect x="54" y="386" width="130" height="28" rx="11" fill="#FFFFFF" stroke="#E4EDE2" stroke-width="2"/>
+                <rect x="54" y="356" width="130" height="28" rx="11" fill="#DDE9DF"/>
+              </g>
+
+              <!-- sparkles -->
+              <path d="M0-8 2.4-2.4 8 0 2.4 2.4 0 8-2.4 2.4-8 0-2.4-2.4Z" fill="#FFFFFF" opacity=".9" transform="translate(470 210) scale(.7)"/>
+              <path d="M0-8 2.4-2.4 8 0 2.4 2.4 0 8-2.4 2.4-8 0-2.4-2.4Z" fill="#A8CFB4" opacity=".9" transform="translate(70 130) scale(.75)"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="service-block__body">
+          <span class="service-kicker"><span class="num">05</span> Hospitality</span>
+          <h2>Airbnb / Short-Term Rental Cleaning</h2>
+          <p class="lead">
+            For hosts who need the place guest-ready between check-outs. Fast, reliable
+            turnover cleaning built around your calendar — not the other way round.
+          </p>
+
+          <ul class="check-list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Full turnover cleaning between guests
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Linen changes and laundry handling
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Restocking essentials, toiletries and supplies
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Guest-ready staging and presentation checks
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Reporting damage or missing items after each stay
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Flexible scheduling around check-in and check-out times
+            </li>
+          </ul>
+
+          <p class="best-for"><strong>Best for</strong> — Airbnb hosts, short-term rental owners and property managers with same-day turnovers.</p>
+
+          <div class="service-actions">
+            <a class="btn btn-primary" href="contact.html">Talk about turnovers</a>
+            <span class="service-meta">Same-day turnovers · flexible slots</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============================ WHAT'S INCLUDED ============================ -->
+  <section class="section included" id="included">
+    <div class="wrap">
+      <div class="section-head section-head--center reveal">
+        <h2>Room by room, here's the checklist</h2>
+        <p class="lead">
+          No vague promises. This is the work that gets done in a standard or recurring
+          clean — and a deep clean goes further, not differently.
+        </p>
+      </div>
+
+      <div class="room-grid">
+        <div class="room-card reveal">
+          <header>
+            <span class="ico" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 10h18"/><path d="M8 4v6M16 4v6"/></svg>
+            </span>
+            <h3>Kitchen</h3>
+          </header>
+          <ul class="check-list">
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Countertops and backsplash</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Appliance exteriors</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Sink and faucet</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Cabinet exteriors</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Floors swept and mopped</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Trash emptied</li>
+          </ul>
+        </div>
+
+        <div class="room-card reveal">
+          <header>
+            <span class="ico" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M7 12V6a3 3 0 0 1 6 0"/><path d="M17 12V7"/></svg>
+            </span>
+            <h3>Bathrooms</h3>
+          </header>
+          <ul class="check-list">
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Shower and tub</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Toilet inside and out</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Mirrors and glass</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Sink and vanity</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Floors washed</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Towels straightened, trash emptied</li>
+          </ul>
+        </div>
+
+        <div class="room-card reveal">
+          <header>
+            <span class="ico" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="7" rx="3"/><path d="M5 16v3M19 16v3M6 9V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/></svg>
+            </span>
+            <h3>Living Areas</h3>
+          </header>
+          <ul class="check-list">
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Dusting of all surfaces</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Vacuuming including under cushions</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Mopping hard floors</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Surface and glass cleaning</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Cushions and throws reset</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Visible trash removed</li>
+          </ul>
+        </div>
+
+        <div class="room-card reveal">
+          <header>
+            <span class="ico" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5"/><path d="M3 18h18"/><path d="M6 11V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/></svg>
+            </span>
+            <h3>Bedrooms</h3>
+          </header>
+          <ul class="check-list">
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Beds made and linens straightened</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Dusting of nightstands and shelves</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Mirrors and glass wiped</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Vacuuming including under the bed</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Floors cleaned</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Trash emptied</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="included-note reveal">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-5M12 8h.01"/></svg>
+        <p><strong>A deep clean adds:</strong> baseboards, vents, ceiling fans, grout scrubbing, inside the oven and microwave, cabinet interiors, and behind and under movable furniture.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ PRICING ============================ -->
+  <section class="section pricing" id="pricing">
+    <div class="wrap">
+      <div class="section-head section-head--center reveal">
+        <h2>What actually affects your quote</h2>
+        <p class="lead">
+          We don't publish a single flat rate, because two homes of the same size can
+          take very different amounts of work. Here's exactly what goes into the number
+          we send you.
+        </p>
+      </div>
+
+      <div class="factor-grid">
+        <div class="factor reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg>
+          </span>
+          <h3>Home size</h3>
+          <p>Square footage is the biggest driver — more floor, more surfaces, more time.</p>
+        </div>
+
+        <div class="factor reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18"/><path d="M6 12V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v5"/><path d="M4 12v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></svg>
+          </span>
+          <h3>Bedrooms &amp; bathrooms</h3>
+          <p>Bathrooms take the most time per square foot, so the count matters as much as the size.</p>
+        </div>
+
+        <div class="factor reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9z"/><path d="M18.5 15.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/></svg>
+          </span>
+          <h3>Cleaning type</h3>
+          <p>A standard clean, a deep clean and a move-out clean are three different amounts of work.</p>
+        </div>
+
+        <div class="factor reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>
+          </span>
+          <h3>Frequency</h3>
+          <p>Recurring visits cost less per clean than one-off bookings, because the home stays maintained.</p>
+        </div>
+
+        <div class="factor reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4M12 16h.01"/></svg>
+          </span>
+          <h3>Condition of the home</h3>
+          <p>A home that hasn't been cleaned in months takes longer than one that's maintained weekly.</p>
+        </div>
+
+        <div class="factor reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+          </span>
+          <h3>Additional services</h3>
+          <p>Inside the fridge, oven, windows or laundry — add-ons are quoted separately and upfront.</p>
+        </div>
+      </div>
+
+      <div class="pricing-foot reveal">
+        <p><strong>Every quote is flat and confirmed before we book.</strong> No hourly estimates, no surprise fees on the day, no upselling at your front door.</p>
+        <a class="btn btn-primary" href="contact.html">Get a Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ FAQ ============================ -->
+  <section class="section faq">
+    <div class="wrap">
+      <div class="section-head section-head--center reveal">
+        <h2>Before you book</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="reveal">
+          <summary>
+            Do I need to be home during the cleaning?
+            <span class="plus" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </summary>
+          <p>Most customers aren't. You can leave a key or door code, and we'll text you when the team arrives and when they've finished. If you'd rather be home, that's completely fine too.</p>
+        </details>
+
+        <details class="reveal">
+          <summary>
+            Do you bring your own supplies and equipment?
+            <span class="plus" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </summary>
+          <p>Yes. Your team arrives with everything needed — cloths, solutions, vacuum and mop. If you have a specific product you'd like used on a particular surface, just leave it out and let us know.</p>
+        </details>
+
+        <details class="reveal">
+          <summary>
+            What's the difference between a standard and a deep clean?
+            <span class="plus" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </summary>
+          <p>A standard clean covers the visible, everyday surfaces. A deep clean includes everything in a standard clean plus baseboards, vents, grout, inside appliances and behind movable furniture. Most first-time customers start with a deep clean, then move to recurring standard cleans.</p>
+        </details>
+
+        <details class="reveal">
+          <summary>
+            What if I need to reschedule?
+            <span class="plus" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </summary>
+          <p>Just let us know at least 48 hours before your visit and we'll move it at no charge. Inside 48 hours we may need to charge a partial fee, since the slot has already been reserved for you.</p>
+        </details>
+
+        <details class="reveal">
+          <summary>
+            What if something isn't right?
+            <span class="plus" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </summary>
+          <p>Tell us within 24 hours and we'll come back and re-clean the area at no cost. It's part of our satisfaction guarantee, and it applies to every service on this page.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ FINAL CTA ============================ -->
+  <section class="final-cta">
+    <div class="wrap final-grid">
+      <div class="reveal">
+        <h2>Not sure which service you need?</h2>
+        <p class="lead">
+          Tell us about your home and what's bothering you about it. We'll recommend the
+          right clean and send a flat quote within 2 business hours — no obligation.
+        </p>
+      </div>
+
+      <div class="reveal">
+        <div class="final-actions">
+          <a class="btn btn-light" href="contact.html">
+            Get a Free Quote
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-outline-light" href="tel:+15125550142">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>
+            </svg>
+            Call (512) 555-0142
+          </a>
+          <p class="final-note">Mon–Sat · 8:00am – 6:00pm</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html" aria-label="BrightNest Home Services — home">
+          <svg class="logo-mark" width="34" height="34" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="#315C45"/>
+            <path d="M16 6.5l2.6 6.1 6.1 2.6-6.1 2.6L16 23.9l-2.6-6.1L7.3 15.2l6.1-2.6z" fill="#fff"/>
+            <circle cx="24" cy="8.5" r="1.9" fill="#A8CFB4"/>
+          </svg>
+          <span class="logo-text">
+            <strong>BrightNest</strong>
+            <small>Home Services</small>
+          </span>
+        </a>
+        <p>Premium residential cleaning for busy homeowners and families across Austin and the surrounding communities. Insured, background-checked and locally owned.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="BrightNest on Instagram">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="BrightNest on Facebook">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V5.5h-3c-2.2 0-4 1.8-4 4V12H7.5v3.5H10V22h3.5v-6.5H16l.6-3.5H13.5V9.8c0-.5.4-.8.5-.8z"/></svg>
+          </a>
+          <a href="#" aria-label="BrightNest on Google">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#standard">Standard Home Cleaning</a></li>
+          <li><a href="#deep">Deep Cleaning</a></li>
+          <li><a href="#move">Move-In / Move-Out</a></li>
+          <li><a href="#recurring">Recurring Cleaning</a></li>
+          <li><a href="#airbnb">Airbnb / Short-Term Rental</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Service Areas</h4>
+        <ul>
+          <li><a href="service-areas.html">Downtown Austin</a></li>
+          <li><a href="service-areas.html">Westlake</a></li>
+          <li><a href="service-areas.html">Cedar Park</a></li>
+          <li><a href="service-areas.html">Round Rock</a></li>
+          <li><a href="service-areas.html">Pflugerville</a></li>
+          <li><a href="service-areas.html">Lakeway</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="muted-line">
+          <li><a href="tel:+15125550142">(512) 555-0142</a></li>
+          <li><a href="mailto:hello@brightnest.example">hello@brightnest.example</a></li>
+          <li>Mon–Sat · 8:00am – 6:00pm</li>
+          <li>Serving Austin &amp; nearby communities</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year">2025</span> BrightNest Home Services. All rights reserved.</span>
+      <div class="legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- Current year ---------- */
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  /* ---------- Sticky header shadow ---------- */
+  var header = document.getElementById("siteHeader");
+  var onScroll = function () {
+    header.classList.toggle("is-scrolled", window.scrollY > 8);
+  };
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+
+  /* ---------- Mobile navigation ---------- */
+  var toggle = document.getElementById("menuToggle");
+  var nav = document.getElementById("nav");
+
+  function closeNav() {
+    nav.classList.remove("is-open");
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.setAttribute("aria-label", "Open navigation menu");
+  }
+
+  toggle.addEventListener("click", function () {
+    var open = nav.classList.toggle("is-open");
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+  });
+
+  nav.addEventListener("click", function (e) {
+    if (e.target.closest("a")) closeNav();
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && nav.classList.contains("is-open")) {
+      closeNav();
+      toggle.focus();
+    }
+  });
+
+  window.addEventListener("resize", function () {
+    if (window.innerWidth > 900) closeNav();
+  });
+
+  /* ---------- Scroll reveal ---------- */
+  var revealEls = document.querySelectorAll(".reveal");
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if (reduceMotion || !("IntersectionObserver" in window)) {
+    revealEls.forEach(function (el) { el.classList.add("is-in"); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var el = entry.target;
+        var siblings = Array.prototype.slice.call(el.parentNode.children).filter(function (n) {
+          return n.classList && n.classList.contains("reveal");
+        });
+        var idx = Math.max(0, siblings.indexOf(el));
+        el.style.transitionDelay = Math.min(idx * 70, 280) + "ms";
+        el.classList.add("is-in");
+        io.unobserve(el);
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
+
+    revealEls.forEach(function (el) { io.observe(el); });
+  }
+
+  /* ---------- FAQ: keep one open at a time ---------- */
+  var faqItems = document.querySelectorAll(".faq-list details");
+  faqItems.forEach(function (item) {
+    item.addEventListener("toggle", function () {
+      if (!item.open) return;
+      faqItems.forEach(function (other) {
+        if (other !== item) other.open = false;
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

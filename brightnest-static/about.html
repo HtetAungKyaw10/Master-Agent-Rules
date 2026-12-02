@@ -1,0 +1,1242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About BrightNest — Locally Owned Home Cleaning in Austin, TX</title>
+<meta name="description" content="Meet the team behind BrightNest. Locally owned in Austin since 2016, insured, background-checked cleaners, and a consistent cleaning standard on every visit.">
+<meta name="theme-color" content="#315C45">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23315C45'/%3E%3Cpath d='M16 7l2.4 5.6L24 15l-5.6 2.4L16 23l-2.4-5.6L8 15l5.6-2.4z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   TOKENS
+   ============================================================ */
+:root{
+  --cream:#F7F8F3;
+  --cream-2:#FCFDF9;
+  --green:#315C45;
+  --green-700:#24452F;
+  --green-900:#1A3324;
+  --sage:#DDE9DF;
+  --sage-2:#EEF4EC;
+  --ink:#17201B;
+  --muted:#5A6660;
+  --line:#E3E9DF;
+  --amber:#E9A93F;
+  --max:1160px;
+  --r-lg:22px;
+  --r-md:16px;
+  --shadow-sm:0 1px 2px rgba(23,32,27,.05), 0 8px 20px -12px rgba(23,32,27,.22);
+  --shadow:0 2px 6px rgba(23,32,27,.05), 0 22px 48px -18px rgba(23,32,27,.28);
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+/* ============================================================
+   RESET / BASE
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:92px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;
+  font-family:"DM Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  font-size:16px;
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+svg{display:block}
+h1,h2,h3,h4{margin:0;line-height:1.14;letter-spacing:-.022em;font-weight:600}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+ul,ol{margin:0;padding:0;list-style:none}
+:focus-visible{outline:2.5px solid #6FA287;outline-offset:3px;border-radius:6px}
+
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:clamp(18px,4vw,32px)}
+.section{padding:clamp(3.2rem,6.5vw,5.5rem) 0}
+
+.skip{
+  position:absolute;left:-9999px;top:0;z-index:200;
+  background:#fff;color:var(--green);padding:.8rem 1.2rem;border-radius:0 0 12px 0;font-weight:600;
+}
+.skip:focus{left:0}
+
+/* ============================================================
+   TYPE HELPERS
+   ============================================================ */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.55rem;
+  font-size:.78rem;font-weight:600;letter-spacing:.11em;text-transform:uppercase;
+  color:var(--green);
+}
+.eyebrow::before{content:"";width:22px;height:2px;border-radius:2px;background:currentColor;opacity:.55}
+
+.section-head{max-width:640px;margin-bottom:clamp(1.8rem,3.5vw,2.8rem)}
+.section-head h2{font-size:clamp(1.75rem,3.6vw,2.5rem);margin-top:.85rem}
+.section-head .lead{margin-top:1rem;color:var(--muted);font-size:clamp(.98rem,1.4vw,1.06rem);max-width:58ch}
+.section-head--center{margin-inline:auto;text-align:center}
+.section-head--center .eyebrow::before{display:none}
+.section-head--center .lead{margin-inline:auto}
+
+.hl{background-image:linear-gradient(transparent 63%, #D6E6D7 63%);background-repeat:no-repeat}
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  min-height:50px;padding:.85rem 1.5rem;border-radius:999px;
+  font-size:.97rem;font-weight:600;letter-spacing:-.005em;
+  border:1.5px solid transparent;cursor:pointer;
+  transition:transform .22s var(--ease), background-color .22s var(--ease), box-shadow .22s var(--ease), border-color .22s var(--ease), color .22s var(--ease);
+}
+.btn-primary{background:var(--green);color:#fff;box-shadow:0 10px 22px -12px rgba(49,92,69,.85)}
+.btn-primary:hover{background:var(--green-700);transform:translateY(-2px);box-shadow:0 16px 28px -14px rgba(49,92,69,.9)}
+.btn-ghost{background:#fff;color:var(--green);border-color:#D8E3D8;box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{background:var(--sage-2);border-color:#BFD3C2;transform:translateY(-2px)}
+.btn-light{background:#fff;color:var(--green);box-shadow:0 12px 26px -16px rgba(0,0,0,.6)}
+.btn-light:hover{background:#EDF3EA;transform:translateY(-2px)}
+.btn-outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.38)}
+.btn-outline-light:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.7);transform:translateY(-2px)}
+.btn-block{width:100%}
+.btn-sm{min-height:44px;padding:.6rem 1.15rem;font-size:.9rem}
+.btn svg{flex:none}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(247,248,243,.86);
+  -webkit-backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid transparent;
+  transition:border-color .3s var(--ease), box-shadow .3s var(--ease);
+}
+.site-header.is-scrolled{border-bottom-color:var(--line);box-shadow:0 10px 30px -26px rgba(23,32,27,.9)}
+.header-inner{display:flex;align-items:center;gap:1.2rem;min-height:74px}
+
+.logo{display:flex;align-items:center;gap:.65rem;flex:none}
+.logo-mark{flex:none}
+.logo-text{display:flex;flex-direction:column;line-height:1}
+.logo-text strong{font-size:1.06rem;font-weight:700;letter-spacing:-.03em}
+.logo-text small{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:.28rem}
+
+.nav{display:flex;align-items:center;gap:clamp(.9rem,2vw,1.7rem);margin-inline:auto}
+.nav a{
+  font-size:.92rem;font-weight:500;color:#39443E;padding:.35rem 0;position:relative;
+  transition:color .2s var(--ease);
+}
+.nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;
+  background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform .26s var(--ease);
+}
+.nav a:hover{color:var(--green)}
+.nav a:hover::after{transform:scaleX(1)}
+.nav a[aria-current="page"]{color:var(--green);font-weight:600}
+.nav a[aria-current="page"]::after{transform:scaleX(1)}
+
+.header-actions{display:flex;align-items:center;gap:.7rem;flex:none}
+.header-phone{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.9rem;font-weight:600;color:var(--green);
+  padding:.5rem .7rem;border-radius:10px;transition:background-color .2s var(--ease);
+}
+.header-phone:hover{background:var(--sage-2)}
+
+.menu-toggle{
+  display:none;align-items:center;justify-content:center;
+  width:46px;height:46px;border-radius:12px;border:1.5px solid #D8E3D8;background:#fff;color:var(--green);cursor:pointer;
+}
+.menu-toggle .bars{position:relative;width:18px;height:12px}
+.menu-toggle .bars span{position:absolute;left:0;width:100%;height:2px;border-radius:2px;background:currentColor;transition:transform .28s var(--ease), opacity .2s var(--ease)}
+.menu-toggle .bars span:nth-child(1){top:0}
+.menu-toggle .bars span:nth-child(2){top:5px}
+.menu-toggle .bars span:nth-child(3){top:10px}
+.menu-toggle[aria-expanded="true"] .bars span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] .bars span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] .bars span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+@media (max-width:1020px){
+  .header-phone span{display:none}
+  .header-phone{padding:.5rem}
+}
+@media (max-width:900px){
+  .header-actions{margin-left:auto}
+  .menu-toggle{display:inline-flex}
+  .header-actions .btn-primary{display:none}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem clamp(18px,4vw,32px) 1.1rem;
+    box-shadow:0 22px 40px -30px rgba(23,32,27,.9);
+    display:none;
+  }
+  .nav.is-open{display:flex}
+  .nav a{padding:.95rem 0;border-bottom:1px solid #F0F3EC;font-size:1rem}
+  .nav a::after{display:none}
+  .nav a:last-child{border-bottom:0}
+  .nav .nav-cta{
+    margin-top:.9rem;background:var(--green);color:#fff;border-radius:999px;
+    text-align:center;padding:.9rem 1rem;border-bottom:0;font-weight:600;
+  }
+  .nav .nav-cta:hover{background:var(--green-700)}
+}
+
+/* ============================================================
+   PAGE HERO
+   ============================================================ */
+.page-hero{
+  position:relative;
+  padding:clamp(1.8rem,3.4vw,2.8rem) 0 clamp(2.4rem,4.5vw,4rem);
+  background:
+    radial-gradient(820px 480px at 84% 6%, #E8F1E6 0%, rgba(232,241,230,0) 68%),
+    radial-gradient(620px 420px at 2% 96%, #EFF4EA 0%, rgba(239,244,234,0) 70%),
+    var(--cream);
+  overflow:hidden;
+}
+.page-hero-grid{display:grid;gap:clamp(2rem,4.5vw,3.4rem);align-items:center;grid-template-columns:1fr}
+@media (min-width:940px){.page-hero-grid{grid-template-columns:1.06fr .94fr}}
+
+.breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;font-size:.82rem;color:var(--muted);margin-bottom:1.15rem}
+.breadcrumb a{transition:color .2s var(--ease)}
+.breadcrumb a:hover{color:var(--green)}
+.breadcrumb .sep{opacity:.45}
+.breadcrumb [aria-current]{color:var(--ink);font-weight:500}
+
+.page-hero h1{
+  font-size:clamp(2.1rem,4.6vw,3.35rem);
+  font-weight:600;letter-spacing:-.032em;line-height:1.07;
+  margin-top:1rem;
+}
+.page-hero .hero-sub{
+  margin-top:1.1rem;max-width:54ch;
+  color:var(--muted);font-size:clamp(.99rem,1.45vw,1.08rem);
+}
+.page-hero .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+
+.hero-proof{display:flex;align-items:center;gap:.85rem;margin-top:1.7rem;flex-wrap:wrap}
+.stars{display:inline-flex;gap:2px;color:var(--amber)}
+.hero-proof .rating{display:flex;flex-direction:column;line-height:1.3}
+.hero-proof .rating small{font-size:.8rem;color:var(--muted)}
+
+.page-hero__art{position:relative;max-width:540px;margin-inline:auto;width:100%}
+.page-hero__art::before{
+  content:"";position:absolute;inset:auto -12px -12px 24px;height:80%;
+  border-radius:34px;background:linear-gradient(160deg,#DCEADB,#CBE0CE);
+  transform:rotate(3deg);opacity:.7;z-index:0;
+}
+.media-card{
+  position:relative;z-index:1;border-radius:30px;overflow:hidden;
+  background:#E4EFE5;box-shadow:var(--shadow);border:6px solid #fff;
+}
+.media-card svg{width:100%;height:auto}
+
+.chip{
+  position:absolute;z-index:2;display:flex;align-items:center;gap:.6rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.62rem .85rem;font-size:.8rem;font-weight:500;line-height:1.25;
+  box-shadow:0 12px 26px -16px rgba(23,32,27,.55);
+  animation:float 7s ease-in-out infinite;
+}
+.chip strong{font-weight:700;color:var(--green)}
+.chip-a{top:6%;left:-3%}
+.chip-b{bottom:7%;right:-3%;animation-delay:-3.5s}
+.chip .ico{
+  width:26px;height:26px;border-radius:8px;background:var(--sage);color:var(--green);
+  display:grid;place-items:center;flex:none;
+}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media (max-width:520px){
+  .chip-a{left:-2%;font-size:.72rem;padding:.5rem .65rem}
+  .chip-b{right:-2%;font-size:.72rem;padding:.5rem .65rem}
+}
+
+/* ============================================================
+   STATS BAND
+   ============================================================ */
+.stats{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats-inner{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  padding-block:clamp(1.3rem,2.6vw,1.9rem);
+}
+.stat{text-align:center;padding-inline:.6rem;border-left:1px solid #EEF2EA}
+.stat:first-child{border-left:0}
+.stat .num{
+  display:block;font-size:clamp(1.55rem,3vw,2.05rem);font-weight:700;letter-spacing:-.03em;
+  color:var(--green);line-height:1.1;
+}
+.stat .lbl{
+  display:block;margin-top:.35rem;font-size:.79rem;color:var(--muted);
+  letter-spacing:.02em;line-height:1.4;
+}
+@media (max-width:760px){
+  .stats-inner{grid-template-columns:repeat(2,1fr);gap:1.4rem 0}
+  .stat:nth-child(3){border-left:0}
+}
+@media (max-width:380px){
+  .stat .lbl{font-size:.72rem}
+}
+
+/* ============================================================
+   STORY
+   ============================================================ */
+.story{background:var(--cream)}
+.story-grid{display:grid;gap:clamp(2rem,4.5vw,3.6rem);grid-template-columns:1fr;align-items:start}
+@media (min-width:920px){.story-grid{grid-template-columns:1.02fr .98fr}}
+
+.story-copy h2{font-size:clamp(1.75rem,3.5vw,2.4rem);margin-top:.85rem}
+.story-copy p{margin-top:1.05rem;color:var(--muted);font-size:clamp(.96rem,1.35vw,1.02rem);max-width:56ch}
+.story-copy p strong{color:var(--ink);font-weight:600}
+.story-quote{
+  margin-top:1.7rem;padding:1.1rem 1.3rem;
+  border-left:3px solid var(--green);background:var(--sage-2);
+  border-radius:0 14px 14px 0;
+  font-size:.95rem;color:#33403A;line-height:1.62;
+}
+.story-quote cite{display:block;margin-top:.6rem;font-style:normal;font-size:.82rem;color:var(--muted);font-weight:500}
+
+/* Timeline */
+.timeline-wrap{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(1.4rem,2.6vw,2rem)}
+.timeline-wrap h3{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.timeline{position:relative;display:grid;gap:1.5rem;padding-left:30px;margin-top:1.4rem}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;border-radius:2px;
+  background:linear-gradient(#C9DBCB,#E3E9DF);
+}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-28px;top:.3rem;
+  width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid var(--green);
+  box-shadow:0 0 0 4px #fff;
+}
+.timeline .tl-year{
+  display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;
+  color:var(--green);background:var(--sage-2);border-radius:6px;padding:.15rem .45rem;
+}
+.timeline h4{font-size:.98rem;margin-top:.45rem;letter-spacing:-.015em}
+.timeline p{font-size:.87rem;color:var(--muted);margin-top:.3rem;line-height:1.55}
+
+/* ============================================================
+   APPROACH
+   ============================================================ */
+.approach{background:var(--cream-2)}
+.approach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.4rem,3vw,2.4rem)}
+.approach-item .ico{
+  width:44px;height:44px;border-radius:12px;
+  background:var(--sage-2);border:1px solid #DCE7DD;
+  color:var(--green);display:grid;place-items:center;margin-bottom:1rem;
+}
+.approach-item h3{font-size:1.02rem;letter-spacing:-.015em}
+.approach-item p{margin-top:.45rem;font-size:.91rem;color:var(--muted);line-height:1.6}
+@media (max-width:900px){.approach-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.approach-grid{grid-template-columns:1fr;gap:1.5rem}}
+
+/* ============================================================
+   TEAM
+   ============================================================ */
+.team{background:var(--cream)}
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(1rem,2vw,1.4rem)}
+.team-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:clamp(1.2rem,2vw,1.5rem);text-align:center;
+  transition:transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s var(--ease);
+}
+.team-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#C9DBCB}
+.team-avatar{
+  width:92px;height:92px;margin:0 auto 1rem;border-radius:50%;overflow:hidden;
+  border:4px solid #fff;box-shadow:0 8px 20px -12px rgba(23,32,27,.5);
+}
+.team-avatar svg{width:100%;height:100%}
+.team-card h3{font-size:1rem;letter-spacing:-.015em}
+.team-card .role{
+  display:block;margin-top:.3rem;font-size:.78rem;font-weight:600;
+  letter-spacing:.04em;text-transform:uppercase;color:var(--green);
+}
+.team-card p{margin-top:.7rem;font-size:.86rem;color:var(--muted);line-height:1.55}
+@media (max-width:940px){.team-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.team-grid{grid-template-columns:1fr;max-width:340px;margin-inline:auto}}
+
+/* ============================================================
+   TRUST & SAFETY (dark)
+   ============================================================ */
+.trust-safety{
+  background:
+    radial-gradient(700px 420px at 88% 0%, rgba(110,154,124,.22) 0%, rgba(110,154,124,0) 62%),
+    linear-gradient(160deg,#24452F 0%, #1C3626 100%);
+  color:#EDF3EA;
+}
+.trust-safety .eyebrow{color:#A8CFB4}
+.trust-safety .eyebrow::before{background:#A8CFB4}
+.trust-safety .section-head h2{color:#fff}
+.trust-safety .lead{color:#B9CCBD}
+
+.ts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.4rem,3vw,2.4rem)}
+.ts-item .ico{
+  width:44px;height:44px;border-radius:12px;
+  background:rgba(168,207,180,.14);border:1px solid rgba(168,207,180,.24);
+  color:#A8CFB4;display:grid;place-items:center;margin-bottom:1rem;
+}
+.ts-item h3{font-size:1.02rem;color:#fff;letter-spacing:-.015em}
+.ts-item p{margin-top:.45rem;font-size:.91rem;color:#AFC3B4;line-height:1.62}
+.ts-foot{
+  margin-top:clamp(1.8rem,3.5vw,2.6rem);
+  padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center;justify-content:space-between;
+}
+.ts-foot p{font-size:.92rem;color:#B9CCBD;max-width:52ch}
+.ts-foot strong{color:#fff;font-weight:600}
+@media (max-width:900px){.ts-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.ts-grid{grid-template-columns:1fr;gap:1.5rem}}
+
+/* ============================================================
+   LOCAL CONNECTION
+   ============================================================ */
+.local{background:var(--cream-2)}
+.local-grid{display:grid;gap:clamp(2rem,4.5vw,3.4rem);align-items:center;grid-template-columns:1fr}
+@media (min-width:920px){.local-grid{grid-template-columns:1.05fr .95fr}}
+.local-copy h2{font-size:clamp(1.7rem,3.4vw,2.35rem);margin-top:.85rem}
+.local-copy p{margin-top:1rem;color:var(--muted);font-size:clamp(.96rem,1.35vw,1.02rem);max-width:54ch}
+
+.local-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:clamp(1.4rem,2.6vw,1.9rem);box-shadow:var(--shadow-sm);
+}
+.local-card__head{display:flex;align-items:center;gap:.85rem;padding-bottom:1.1rem;border-bottom:1px solid #EFF3EC}
+.local-card__head .pin{
+  width:46px;height:46px;border-radius:14px;background:var(--sage-2);color:var(--green);
+  display:grid;place-items:center;flex:none;
+}
+.local-card__head strong{display:block;font-size:1rem;letter-spacing:-.015em}
+.local-card__head span{display:block;font-size:.82rem;color:var(--muted)}
+.local-list{display:grid;gap:.95rem;margin-top:1.15rem}
+.local-list li{display:flex;gap:.75rem;align-items:flex-start;font-size:.9rem;color:#3B463F;line-height:1.55}
+.local-list .dot{
+  width:28px;height:28px;border-radius:9px;background:var(--sage-2);color:var(--green);
+  display:grid;place-items:center;flex:none;margin-top:.05rem;
+}
+.local-list strong{color:var(--ink);font-weight:600}
+
+/* ============================================================
+   FINAL CTA
+   ============================================================ */
+.final-cta{
+  background:
+    radial-gradient(760px 420px at 12% 8%, rgba(127,169,139,.25) 0%, rgba(127,169,139,0) 62%),
+    linear-gradient(150deg,#28492F 0%, #17301F 100%);
+  color:#EDF3EA;
+  padding:clamp(3rem,6vw,4.8rem) 0;
+}
+.final-grid{display:grid;gap:clamp(1.8rem,4vw,3.2rem);align-items:center;grid-template-columns:1fr}
+@media (min-width:900px){.final-grid{grid-template-columns:1.1fr .9fr}}
+.final-cta h2{font-size:clamp(1.8rem,3.8vw,2.7rem);color:#fff;letter-spacing:-.028em;margin-top:.85rem}
+.final-cta .lead{margin-top:1rem;color:#B9CCBD;max-width:48ch}
+.final-actions{display:flex;flex-direction:column;gap:.75rem}
+.final-actions .btn{width:100%}
+.final-note{font-size:.84rem;color:#8FA795;text-align:center}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer{background:#14251A;color:#A9BDB0;font-size:.9rem;padding-top:clamp(2.6rem,5vw,3.8rem)}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.1fr;gap:2rem}
+.footer-brand .logo-text strong{color:#fff}
+.footer-brand .logo-text small{color:#7E9585}
+.footer-brand p{margin-top:1rem;max-width:34ch;line-height:1.65;font-size:.87rem}
+.footer-col h4{color:#fff;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;margin-bottom:1rem}
+.footer-col li{margin-bottom:.6rem}
+.footer-col a{color:#A9BDB0;transition:color .2s var(--ease)}
+.footer-col a:hover{color:#fff}
+.footer-col .muted-line{font-size:.85rem;line-height:1.75}
+.footer-bottom{
+  margin-top:clamp(2rem,4vw,3rem);padding-block:1.3rem;
+  border-top:1px solid rgba(255,255,255,.09);
+  display:flex;flex-wrap:wrap;gap:.8rem 1.4rem;align-items:center;justify-content:space-between;
+  font-size:.82rem;color:#7E9585;
+}
+.footer-bottom .legal{display:flex;gap:1.2rem;flex-wrap:wrap}
+.footer-bottom a:hover{color:#fff}
+.footer-social{display:flex;gap:.5rem;margin-top:1.1rem}
+.footer-social a{
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  background:rgba(255,255,255,.06);color:#C6D8CB;
+  transition:background-color .2s var(--ease), color .2s var(--ease);
+}
+.footer-social a:hover{background:rgba(168,207,180,.2);color:#fff}
+@media (max-width:860px){
+  .footer-grid{grid-template-columns:1fr 1fr;gap:2rem 1.5rem}
+  .footer-brand{grid-column:1/-1}
+}
+@media (max-width:480px){.footer-grid{grid-template-columns:1fr}}
+
+/* ============================================================
+   REVEAL ANIMATION
+   ============================================================ */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease), transform .7s var(--ease)}
+.reveal.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .chip{animation:none}
+  .btn:hover,.team-card:hover{transform:none}
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============================ HEADER ============================ -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html" aria-label="BrightNest Home Services — home">
+      <svg class="logo-mark" width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="9" fill="#315C45"/>
+        <path d="M16 6.5l2.6 6.1 6.1 2.6-6.1 2.6L16 23.9l-2.6-6.1L7.3 15.2l6.1-2.6z" fill="#fff"/>
+        <circle cx="24" cy="8.5" r="1.9" fill="#A8CFB4"/>
+      </svg>
+      <span class="logo-text">
+        <strong>BrightNest</strong>
+        <small>Home Services</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="services.html">Services</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="service-areas.html">Service Areas</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html" class="nav-cta">Get a Quote</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+15125550142" aria-label="Call BrightNest at (512) 555-0142">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>
+        </svg>
+        <span>(512) 555-0142</span>
+      </a>
+      <a class="btn btn-primary btn-sm" href="contact.html">Get a Free Quote</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav" aria-label="Open navigation menu">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================ PAGE HERO ============================ -->
+  <section class="page-hero">
+    <div class="wrap page-hero-grid">
+      <div>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span aria-current="page">About</span>
+        </nav>
+
+
+        <h1>A local team you'll<br><span class="hl">actually recognise</span></h1>
+
+        <p class="hero-sub">
+          BrightNest is a locally owned cleaning company in Austin. We started in 2016
+          with one van and a simple belief: cleaning someone's home is a job that
+          depends on trust, not marketing. Nine years later, the same belief runs the
+          company.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="contact.html">
+            Get a Free Quote
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#team">Meet the team</a>
+        </div>
+
+        <div class="hero-proof">
+          <span class="stars" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></svg>
+          </span>
+          <div class="rating">
+            <small><strong>4.9</strong> from 327 local reviews · Insured &amp; background-checked</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero illustration: house + service van -->
+      <div class="page-hero__art">
+        <div class="media-card">
+          <svg viewBox="0 0 560 480" role="img" aria-label="Illustration of a BrightNest house with a service van parked outside">
+            <defs>
+              <linearGradient id="ab-sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#F6FBF4"/><stop offset="100%" stop-color="#E2EEE2"/>
+              </linearGradient>
+              <linearGradient id="ab-window" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#CFE6E8"/>
+              </linearGradient>
+              <clipPath id="ab-clip"><rect width="560" height="480" rx="24"/></clipPath>
+            </defs>
+            <g clip-path="url(#ab-clip)">
+              <rect width="560" height="480" fill="url(#ab-sky)"/>
+
+              <!-- sun -->
+              <circle cx="470" cy="86" r="34" fill="#F3E7C8"/>
+
+              <!-- ground -->
+              <rect y="368" width="560" height="112" fill="#EDEBDD"/>
+              <path d="M0 368h560" stroke="#E2DFCD" stroke-width="2"/>
+
+              <!-- chimney -->
+              <rect x="352" y="120" width="34" height="80" rx="6" fill="#C9A97D"/>
+              <rect x="348" y="112" width="42" height="14" rx="6" fill="#B7986B"/>
+
+              <!-- house body -->
+              <rect x="140" y="196" width="280" height="180" rx="12" fill="#FBF8F1" stroke="#E6DECC" stroke-width="3"/>
+
+              <!-- roof -->
+              <path d="M112 200L280 88l168 112z" fill="#315C45"/>
+              <path d="M112 200L280 88l168 112z" fill="none" stroke="#24452F" stroke-width="4" stroke-linejoin="round"/>
+              <rect x="112" y="196" width="336" height="14" rx="7" fill="#24452F"/>
+
+              <!-- door -->
+              <rect x="250" y="282" width="60" height="94" rx="10" fill="#4A7A5C"/>
+              <circle cx="298" cy="332" r="4.5" fill="#F3E7C8"/>
+              <rect x="242" y="372" width="76" height="10" rx="5" fill="#D9D2BE"/>
+
+              <!-- windows -->
+              <rect x="164" y="236" width="62" height="62" rx="10" fill="url(#ab-window)" stroke="#CBDCCB" stroke-width="3"/>
+              <path d="M195 236v62M164 267h62" stroke="#FFFFFF" stroke-width="5"/>
+              <rect x="334" y="236" width="62" height="62" rx="10" fill="url(#ab-window)" stroke="#CBDCCB" stroke-width="3"/>
+              <path d="M365 236v62M334 267h62" stroke="#FFFFFF" stroke-width="5"/>
+
+              <!-- window boxes -->
+              <rect x="158" y="296" width="74" height="14" rx="7" fill="#C9A97D"/>
+              <rect x="328" y="296" width="74" height="14" rx="7" fill="#C9A97D"/>
+              <ellipse cx="176" cy="294" rx="10" ry="7" fill="#7FA98B"/>
+              <ellipse cx="196" cy="292" rx="10" ry="8" fill="#8FB49B"/>
+              <ellipse cx="216" cy="294" rx="9" ry="7" fill="#7FA98B"/>
+              <ellipse cx="346" cy="294" rx="10" ry="7" fill="#8FB49B"/>
+              <ellipse cx="366" cy="292" rx="10" ry="8" fill="#7FA98B"/>
+              <ellipse cx="386" cy="294" rx="9" ry="7" fill="#8FB49B"/>
+
+              <!-- bushes -->
+              <ellipse cx="126" cy="372" rx="42" ry="24" fill="#7FA98B"/>
+              <ellipse cx="164" cy="380" rx="34" ry="18" fill="#8FB49B"/>
+              <ellipse cx="438" cy="374" rx="40" ry="22" fill="#7FA98B"/>
+
+              <!-- tree -->
+              <rect x="500" y="286" width="10" height="88" rx="5" fill="#B7986B"/>
+              <ellipse cx="505" cy="270" rx="44" ry="44" fill="#6E9A7C"/>
+              <ellipse cx="479" cy="286" rx="26" ry="26" fill="#7FA98B"/>
+              <ellipse cx="529" cy="290" rx="24" ry="24" fill="#8FB49B"/>
+
+              <!-- van -->
+              <rect x="34" y="308" width="176" height="62" rx="16" fill="#FFFFFF" stroke="#DCE7DD" stroke-width="3"/>
+              <path d="M34 330h176" stroke="#EDF3EA" stroke-width="3"/>
+              <rect x="34" y="336" width="176" height="12" fill="#315C45"/>
+              <rect x="44" y="318" width="46" height="22" rx="7" fill="#DCEFF0" stroke="#C9E0E2" stroke-width="2"/>
+              <rect x="98" y="318" width="46" height="22" rx="7" fill="#DCEFF0" stroke="#C9E0E2" stroke-width="2"/>
+              <circle cx="72" cy="372" r="17" fill="#2C3A31"/>
+              <circle cx="72" cy="372" r="7" fill="#C6D3C3"/>
+              <circle cx="176" cy="372" r="17" fill="#2C3A31"/>
+              <circle cx="176" cy="372" r="7" fill="#C6D3C3"/>
+
+              <!-- sparkles -->
+              <path d="M0-9 2.7-2.7 9 0 2.7 2.7 0 9-2.7 2.7-9 0-2.7-2.7Z" fill="#FFFFFF" opacity=".9" transform="translate(300 60) scale(.7)"/>
+              <path d="M0-9 2.7-2.7 9 0 2.7 2.7 0 9-2.7 2.7-9 0-2.7-2.7Z" fill="#A8CFB4" opacity=".9" transform="translate(96 140) scale(.6)"/>
+              <path d="M0-9 2.7-2.7 9 0 2.7 2.7 0 9-2.7 2.7-9 0-2.7-2.7Z" fill="#FFFFFF" opacity=".8" transform="translate(468 220) scale(.5)"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="chip chip-a">
+          <span class="ico" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/></svg>
+          </span>
+          <span>Locally owned since 2016</span>
+        </div>
+
+        <div class="chip chip-b">
+          <span class="ico" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+          </span>
+          <span><strong>12</strong> vetted team members</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ STATS BAND ============================ -->
+  <section class="stats" aria-label="BrightNest by the numbers">
+    <div class="wrap stats-inner">
+      <div class="stat">
+        <span class="num">9</span>
+        <span class="lbl">Years serving Austin</span>
+      </div>
+      <div class="stat">
+        <span class="num">2,400+</span>
+        <span class="lbl">Homes cleaned</span>
+      </div>
+      <div class="stat">
+        <span class="num">12</span>
+        <span class="lbl">Local team members</span>
+      </div>
+      <div class="stat">
+        <span class="num">4.9</span>
+        <span class="lbl">Average rating from 327 reviews</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ STORY ============================ -->
+  <section class="section story" id="story">
+    <div class="wrap story-grid">
+      <div class="story-copy reveal">
+        <h2>It started with a borrowed vacuum and one honest problem</h2>
+
+        <p>
+          In 2016, Marisol and Theo were both working long hours and hiring cleaners
+          for their own home in East Austin. The problem wasn't finding someone to
+          clean. It was finding someone who would show up when they said they would,
+          do the same thorough job twice in a row, and charge what they'd quoted.
+        </p>
+
+        <p>
+          They started BrightNest with a borrowed vacuum and two rules: <strong>the
+          quote you get is the quote you pay</strong>, and <strong>the checklist is the
+          same every visit</strong> — no matter who's holding the cloth. Nine years
+          later, those two rules still decide how the company runs.
+        </p>
+
+        <p>
+          What began as a two-person operation is now a team of twelve cleaners, two
+          team leads and a small office in East Austin. We still clean homes in the
+          neighborhoods where we live, and we still answer the phone ourselves.
+        </p>
+
+        <blockquote class="story-quote">
+          "We never wanted to be the biggest cleaning company in Austin. We wanted to be
+          the one people recommend to their neighbours without hesitating."
+          <cite>— Marisol Vega, Co-founder</cite>
+        </blockquote>
+      </div>
+
+      <div class="timeline-wrap reveal">
+        <h3>The short version</h3>
+        <ol class="timeline">
+          <li>
+            <span class="tl-year">2016</span>
+            <h4>Two people, one van</h4>
+            <p>Marisol and Theo start cleaning homes in East Austin with a fixed checklist and flat quotes.</p>
+          </li>
+          <li>
+            <span class="tl-year">2018</span>
+            <h4>The team grows to four</h4>
+            <p>First hires are made, and the background-check and training process is written down properly.</p>
+          </li>
+          <li>
+            <span class="tl-year">2021</span>
+            <h4>Move-outs and short-term rentals</h4>
+            <p>Customers start asking for moving and Airbnb turnovers, so we build dedicated services for both.</p>
+          </li>
+          <li>
+            <span class="tl-year">2023</span>
+            <h4>Second team lead</h4>
+            <p>A second team lead joins to keep the same standard across more neighbourhoods.</p>
+          </li>
+          <li>
+            <span class="tl-year">2025</span>
+            <h4>Still local, still small on purpose</h4>
+            <p>Twelve team members, 2,400+ homes cleaned, and the same two rules from the garage year.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ APPROACH ============================ -->
+  <section class="section approach">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>How we think about cleaning a home</h2>
+        <p class="lead">
+          A clean home isn't a one-off performance. It's a routine that holds up week
+          after week, done by people who treat the space like it belongs to someone.
+        </p>
+      </div>
+
+      <div class="approach-grid">
+        <div class="approach-item reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg>
+          </span>
+          <h3>Treat every home with care</h3>
+          <p>We move things back where they were, avoid harsh products on delicate surfaces, and never rush a room to save time.</p>
+        </div>
+
+        <div class="approach-item reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </span>
+          <h3>Follow the same checklist</h3>
+          <p>Every visit follows the same 52-point list, so results don't depend on who happens to be on your team that day.</p>
+        </div>
+
+        <div class="approach-item reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <h3>Communicate clearly</h3>
+          <p>A text when we're on the way, a heads-up if anything unusual comes up, and a straight answer if you ask a question.</p>
+        </div>
+
+        <div class="approach-item reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </span>
+          <h3>Respect your time</h3>
+          <p>Two-hour arrival windows, no all-day waiting, and rescheduling handled without a runaround.</p>
+        </div>
+
+        <div class="approach-item reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9z"/><path d="M18.5 15.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/></svg>
+          </span>
+          <h3>Leave it better than we found it</h3>
+          <p>Even on a routine clean, we fix the small things we notice — a smudged switch, a dusty vent, a mark on the skirting.</p>
+        </div>
+
+        <div class="approach-item reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></svg>
+          </span>
+          <h3>Keep the same faces</h3>
+          <p>Wherever possible, recurring customers get the same team — so nobody has to re-explain their home every visit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ TEAM ============================ -->
+  <section class="section team" id="team">
+    <div class="wrap">
+      <div class="section-head section-head--center reveal">
+        <h2>The people who'll actually be in your home</h2>
+        <p class="lead">Small team, on purpose. Everyone here has been background-checked, trained on our checklist, and met in person before their first visit.</p>
+      </div>
+
+      <div class="team-grid">
+        <article class="team-card reveal">
+          <div class="team-avatar">
+            <svg viewBox="0 0 120 120" role="img" aria-label="Portrait illustration of Marisol Vega">
+              <defs><clipPath id="av1"><circle cx="60" cy="60" r="60"/></clipPath></defs>
+              <g clip-path="url(#av1)">
+                <rect width="120" height="120" fill="#DDE9DF"/>
+                <path d="M28 80c-5-30 8-54 32-54s37 24 32 54v16H28z" fill="#3B2A22"/>
+                <path d="M16 120a44 44 0 0 1 88 0z" fill="#315C45"/>
+                <rect x="52" y="70" width="16" height="20" rx="8" fill="#C98F63"/>
+                <ellipse cx="60" cy="52" rx="23" ry="25" fill="#E0A87B"/>
+                <path d="M37 48c2-17 10-26 23-26s21 9 23 26c-6-7-14-10-23-10s-17 3-23 10z" fill="#3B2A22"/>
+                <circle cx="51" cy="52" r="2.4" fill="#2B2118"/>
+                <circle cx="69" cy="52" r="2.4" fill="#2B2118"/>
+                <path d="M55 62q5 4 10 0" stroke="#B97F55" stroke-width="2" fill="none" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </div>
+          <h3>Marisol Vega</h3>
+          <span class="role">Co-founder · Operations</span>
+          <p>Runs scheduling and quality checks. Has personally cleaned more than 600 Austin homes.</p>
+        </article>
+
+        <article class="team-card reveal">
+          <div class="team-avatar">
+            <svg viewBox="0 0 120 120" role="img" aria-label="Portrait illustration of Theo Brandt">
+              <defs><clipPath id="av2"><circle cx="60" cy="60" r="60"/></clipPath></defs>
+              <g clip-path="url(#av2)">
+                <rect width="120" height="120" fill="#E8F0E6"/>
+                <path d="M16 120a44 44 0 0 1 88 0z" fill="#4A7A5C"/>
+                <rect x="52" y="70" width="16" height="20" rx="8" fill="#D9A278"/>
+                <ellipse cx="60" cy="52" rx="23" ry="25" fill="#EFC39A"/>
+                <path d="M38 44c4-13 12-20 22-20s18 7 22 20c-8-5-14-7-22-7s-14 2-22 7z" fill="#6B4A2E"/>
+                <circle cx="51" cy="52" r="2.4" fill="#2B2118"/>
+                <circle cx="69" cy="52" r="2.4" fill="#2B2118"/>
+                <path d="M55 62q5 4 10 0" stroke="#C08A5F" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <g stroke="#3B4A40" stroke-width="2" fill="none" opacity=".85">
+                  <circle cx="51" cy="52" r="7"/>
+                  <circle cx="69" cy="52" r="7"/>
+                  <path d="M58 52h4"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+          <h3>Theo Brandt</h3>
+          <span class="role">Co-founder · Customer Experience</span>
+          <p>Handles quotes and follow-ups. The reason the quote you get is the quote you pay.</p>
+        </article>
+
+        <article class="team-card reveal">
+          <div class="team-avatar">
+            <svg viewBox="0 0 120 120" role="img" aria-label="Portrait illustration of Alina Okafor">
+              <defs><clipPath id="av3"><circle cx="60" cy="60" r="60"/></clipPath></defs>
+              <g clip-path="url(#av3)">
+                <rect width="120" height="120" fill="#DCEBE4"/>
+                <circle cx="60" cy="40" r="26" fill="#2E2119"/>
+                <circle cx="34" cy="58" r="16" fill="#2E2119"/>
+                <circle cx="86" cy="58" r="16" fill="#2E2119"/>
+                <path d="M16 120a44 44 0 0 1 88 0z" fill="#7FA98B"/>
+                <rect x="52" y="70" width="16" height="20" rx="8" fill="#8C5C3A"/>
+                <ellipse cx="60" cy="52" rx="23" ry="25" fill="#A87450"/>
+                <path d="M38 46c3-14 11-22 22-22s19 8 22 22c-7-6-14-9-22-9s-15 3-22 9z" fill="#2E2119"/>
+                <circle cx="51" cy="52" r="2.4" fill="#1C140F"/>
+                <circle cx="69" cy="52" r="2.4" fill="#1C140F"/>
+                <path d="M55 62q5 4 10 0" stroke="#7E4E31" stroke-width="2" fill="none" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </div>
+          <h3>Alina Okafor</h3>
+          <span class="role">Head of Cleaning Standards</span>
+          <p>Writes and updates the 52-point checklist, and trains every new team member on it.</p>
+        </article>
+
+        <article class="team-card reveal">
+          <div class="team-avatar">
+            <svg viewBox="0 0 120 120" role="img" aria-label="Portrait illustration of Luis Moreno">
+              <defs><clipPath id="av4"><circle cx="60" cy="60" r="60"/></clipPath></defs>
+              <g clip-path="url(#av4)">
+                <rect width="120" height="120" fill="#E9F1E7"/>
+                <path d="M16 120a44 44 0 0 1 88 0z" fill="#C0A177"/>
+                <rect x="52" y="70" width="16" height="20" rx="8" fill="#C08A5F"/>
+                <ellipse cx="60" cy="52" rx="23" ry="25" fill="#D9A278"/>
+                <path d="M38 46c3-14 11-22 22-22s19 8 22 22c-7-6-14-9-22-9s-15 3-22 9z" fill="#3A2A1E"/>
+                <path d="M42 62c4 10 11 15 18 15s14-5 18-15c-4 3-11 5-18 5s-14-2-18-5z" fill="#3A2A1E" opacity=".85"/>
+                <circle cx="51" cy="51" r="2.4" fill="#2B2118"/>
+                <circle cx="69" cy="51" r="2.4" fill="#2B2118"/>
+                <path d="M55 64q5 3 10 0" stroke="#A97049" stroke-width="2" fill="none" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </div>
+          <h3>Luis Moreno</h3>
+          <span class="role">Team Lead · West Austin</span>
+          <p>Leads the West Austin team. Ten years of cleaning experience, four of them with us.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ TRUST & SAFETY ============================ -->
+  <section class="section trust-safety" id="trust">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>What we do before anyone enters your home</h2>
+        <p class="lead">
+          You're letting strangers into your home. That's a real thing to ask of someone,
+          so we take the checks seriously and say exactly what they are.
+        </p>
+      </div>
+
+      <div class="ts-grid">
+        <div class="ts-item reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+          </span>
+          <h3>Insured &amp; bonded</h3>
+          <p>Full liability insurance on every visit. If something gets damaged, it's covered — and we'll tell you how before you book.</p>
+        </div>
+
+        <div class="ts-item reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          </span>
+          <h3>Background-checked</h3>
+          <p>Every team member passes a criminal background check and identity verification before their first day.</p>
+        </div>
+
+        <div class="ts-item reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </span>
+          <h3>Trained on our checklist</h3>
+          <p>New team members shadow an experienced lead for their first two weeks before cleaning a home alone.</p>
+        </div>
+
+        <div class="ts-item reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="3"/><path d="M7 11V8a5 5 0 0 1 10 0v3"/></svg>
+          </span>
+          <h3>Clear safety procedures</h3>
+          <p>We use colour-coded cloths per room, keep products locked in the van, and log any keys or codes in a secure system.</p>
+        </div>
+
+        <div class="ts-item reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg>
+          </span>
+          <h3>Satisfaction guarantee</h3>
+          <p>If something's missed, tell us within 24 hours and we'll come back and re-clean it at no cost.</p>
+        </div>
+
+        <div class="ts-item reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></svg>
+          </span>
+          <h3>A team you can meet</h3>
+          <p>You can request to meet your team before the first clean, and you'll usually see the same faces afterwards.</p>
+        </div>
+      </div>
+
+      <div class="ts-foot reveal">
+        <p><strong>Questions about any of this?</strong> Ask before you book — we'd rather answer a direct question than have you guess.</p>
+        <a class="btn btn-outline-light" href="contact.html">Ask us a question</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ LOCAL CONNECTION ============================ -->
+  <section class="section local">
+    <div class="wrap local-grid">
+      <div class="local-copy reveal">
+        <h2>We live here, so we clean like neighbours</h2>
+        <p>
+          BrightNest isn't a franchise and there's no head office in another state.
+          We're based in East Austin, most of our team lives within fifteen minutes of
+          the homes they clean, and the people answering your messages are the same
+          people running the schedule.
+        </p>
+        <p>
+          That means we care about the neighbourhoods we work in. It also means we
+          can't quietly disappear if something goes wrong — you know where to find us.
+        </p>
+      </div>
+
+      <div class="local-card reveal">
+        <div class="local-card__head">
+          <span class="pin" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <div>
+            <strong>Based in East Austin, TX</strong>
+            <span>Locally owned and locally staffed</span>
+          </div>
+        </div>
+
+        <ul class="local-list">
+          <li>
+            <span class="dot" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+            </span>
+            <span><strong>12 team members</strong> who live in the neighbourhoods we clean</span>
+          </li>
+          <li>
+            <span class="dot" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+            </span>
+            <span>Supplies bought from <strong>Austin-based suppliers</strong>, not bulk imports</span>
+          </li>
+          <li>
+            <span class="dot" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+            </span>
+            <span>Quarterly <strong>free cleans</strong> for a local family shelter</span>
+          </li>
+          <li>
+            <span class="dot" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+            </span>
+            <span>Partners with two local <strong>moving and property-management</strong> companies</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ FINAL CTA ============================ -->
+  <section class="final-cta">
+    <div class="wrap final-grid">
+      <div class="reveal">
+        <h2>Want to meet the team before you book?</h2>
+        <p class="lead">
+          Tell us about your home and we'll send a flat quote within 2 business hours.
+          If you'd rather talk to someone first, the phone number goes straight to
+          Marisol or Theo.
+        </p>
+      </div>
+
+      <div class="reveal">
+        <div class="final-actions">
+          <a class="btn btn-light" href="contact.html">
+            Get a Free Quote
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-outline-light" href="tel:+15125550142">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>
+            </svg>
+            Call (512) 555-0142
+          </a>
+          <p class="final-note">Mon–Sat · 8:00am – 6:00pm</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html" aria-label="BrightNest Home Services — home">
+          <svg class="logo-mark" width="34" height="34" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="#315C45"/>
+            <path d="M16 6.5l2.6 6.1 6.1 2.6-6.1 2.6L16 23.9l-2.6-6.1L7.3 15.2l6.1-2.6z" fill="#fff"/>
+            <circle cx="24" cy="8.5" r="1.9" fill="#A8CFB4"/>
+          </svg>
+          <span class="logo-text">
+            <strong>BrightNest</strong>
+            <small>Home Services</small>
+          </span>
+        </a>
+        <p>Premium residential cleaning for busy homeowners and families across Austin and the surrounding communities. Insured, background-checked and locally owned.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="BrightNest on Instagram">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="BrightNest on Facebook">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V5.5h-3c-2.2 0-4 1.8-4 4V12H7.5v3.5H10V22h3.5v-6.5H16l.6-3.5H13.5V9.8c0-.5.4-.8.5-.8z"/></svg>
+          </a>
+          <a href="#" aria-label="BrightNest on Google">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#standard">Standard Home Cleaning</a></li>
+          <li><a href="services.html#deep">Deep Cleaning</a></li>
+          <li><a href="services.html#move">Move-In / Move-Out</a></li>
+          <li><a href="services.html#recurring">Recurring Cleaning</a></li>
+          <li><a href="services.html#airbnb">Airbnb / Short-Term Rental</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Service Areas</h4>
+        <ul>
+          <li><a href="service-areas.html">Downtown Austin</a></li>
+          <li><a href="service-areas.html">Westlake</a></li>
+          <li><a href="service-areas.html">Cedar Park</a></li>
+          <li><a href="service-areas.html">Round Rock</a></li>
+          <li><a href="service-areas.html">Pflugerville</a></li>
+          <li><a href="service-areas.html">Lakeway</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="muted-line">
+          <li><a href="tel:+15125550142">(512) 555-0142</a></li>
+          <li><a href="mailto:hello@brightnest.example">hello@brightnest.example</a></li>
+          <li>Mon–Sat · 8:00am – 6:00pm</li>
+          <li>Serving Austin &amp; nearby communities</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year">2025</span> BrightNest Home Services. All rights reserved.</span>
+      <div class="legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- Current year ---------- */
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  /* ---------- Sticky header shadow ---------- */
+  var header = document.getElementById("siteHeader");
+  var onScroll = function () {
+    header.classList.toggle("is-scrolled", window.scrollY > 8);
+  };
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+
+  /* ---------- Mobile navigation ---------- */
+  var toggle = document.getElementById("menuToggle");
+  var nav = document.getElementById("nav");
+
+  function closeNav() {
+    nav.classList.remove("is-open");
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.setAttribute("aria-label", "Open navigation menu");
+  }
+
+  toggle.addEventListener("click", function () {
+    var open = nav.classList.toggle("is-open");
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+  });
+
+  nav.addEventListener("click", function (e) {
+    if (e.target.closest("a")) closeNav();
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && nav.classList.contains("is-open")) {
+      closeNav();
+      toggle.focus();
+    }
+  });
+
+  window.addEventListener("resize", function () {
+    if (window.innerWidth > 900) closeNav();
+  });
+
+  /* ---------- Scroll reveal ---------- */
+  var revealEls = document.querySelectorAll(".reveal");
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if (reduceMotion || !("IntersectionObserver" in window)) {
+    revealEls.forEach(function (el) { el.classList.add("is-in"); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var el = entry.target;
+        var siblings = Array.prototype.slice.call(el.parentNode.children).filter(function (n) {
+          return n.classList && n.classList.contains("reveal");
+        });
+        var idx = Math.max(0, siblings.indexOf(el));
+        el.style.transitionDelay = Math.min(idx * 70, 280) + "ms";
+        el.classList.add("is-in");
+        io.unobserve(el);
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
+
+    revealEls.forEach(function (el) { io.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Service Areas — Home Cleaning in Austin & Nearby | BrightNest</title>
+<meta name="description" content="BrightNest cleans homes throughout Austin, TX and six nearby communities: Downtown Austin, Westlake, Cedar Park, Round Rock, Pflugerville and Lakeway. Check your ZIP code.">
+<meta name="theme-color" content="#315C45">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23315C45'/%3E%3Cpath d='M16 7l2.4 5.6L24 15l-5.6 2.4L16 23l-2.4-5.6L8 15l5.6-2.4z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   TOKENS
+   ============================================================ */
+:root{
+  --cream:#F7F8F3;
+  --cream-2:#FCFDF9;
+  --green:#315C45;
+  --green-700:#24452F;
+  --green-900:#1A3324;
+  --sage:#DDE9DF;
+  --sage-2:#EEF4EC;
+  --ink:#17201B;
+  --muted:#5A6660;
+  --line:#E3E9DF;
+  --amber:#E9A93F;
+  --max:1160px;
+  --r-lg:22px;
+  --r-md:16px;
+  --shadow-sm:0 1px 2px rgba(23,32,27,.05), 0 8px 20px -12px rgba(23,32,27,.22);
+  --shadow:0 2px 6px rgba(23,32,27,.05), 0 22px 48px -18px rgba(23,32,27,.28);
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+/* ============================================================
+   RESET / BASE
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:92px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;
+  font-family:"DM Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  font-size:16px;
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+svg{display:block}
+h1,h2,h3,h4{margin:0;line-height:1.14;letter-spacing:-.022em;font-weight:600}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+ul,ol{margin:0;padding:0;list-style:none}
+:focus-visible{outline:2.5px solid #6FA287;outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:clamp(18px,4vw,32px)}
+.section{padding:clamp(3.2rem,6.5vw,5.5rem) 0}
+
+.skip{
+  position:absolute;left:-9999px;top:0;z-index:200;
+  background:#fff;color:var(--green);padding:.8rem 1.2rem;border-radius:0 0 12px 0;font-weight:600;
+}
+.skip:focus{left:0}
+
+/* ============================================================
+   TYPE HELPERS
+   ============================================================ */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.55rem;
+  font-size:.78rem;font-weight:600;letter-spacing:.11em;text-transform:uppercase;
+  color:var(--green);
+}
+.eyebrow::before{content:"";width:22px;height:2px;border-radius:2px;background:currentColor;opacity:.55}
+
+.section-head{max-width:640px;margin-bottom:clamp(1.8rem,3.5vw,2.8rem)}
+.section-head h2{font-size:clamp(1.75rem,3.6vw,2.5rem);margin-top:.85rem}
+.section-head .lead{margin-top:1rem;color:var(--muted);font-size:clamp(.98rem,1.4vw,1.06rem);max-width:58ch}
+.section-head--center{margin-inline:auto;text-align:center}
+.section-head--center .eyebrow::before{display:none}
+.section-head--center .lead{margin-inline:auto}
+
+.hl{background-image:linear-gradient(transparent 63%, #D6E6D7 63%);background-repeat:no-repeat}
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  min-height:50px;padding:.85rem 1.5rem;border-radius:999px;
+  font-size:.97rem;font-weight:600;letter-spacing:-.005em;
+  border:1.5px solid transparent;cursor:pointer;
+  transition:transform .22s var(--ease), background-color .22s var(--ease), box-shadow .22s var(--ease), border-color .22s var(--ease), color .22s var(--ease);
+}
+.btn-primary{background:var(--green);color:#fff;box-shadow:0 10px 22px -12px rgba(49,92,69,.85)}
+.btn-primary:hover{background:var(--green-700);transform:translateY(-2px);box-shadow:0 16px 28px -14px rgba(49,92,69,.9)}
+.btn-ghost{background:#fff;color:var(--green);border-color:#D8E3D8;box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{background:var(--sage-2);border-color:#BFD3C2;transform:translateY(-2px)}
+.btn-light{background:#fff;color:var(--green);box-shadow:0 12px 26px -16px rgba(0,0,0,.6)}
+.btn-light:hover{background:#EDF3EA;transform:translateY(-2px)}
+.btn-outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.38)}
+.btn-outline-light:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.7);transform:translateY(-2px)}
+.btn-block{width:100%}
+.btn-sm{min-height:44px;padding:.6rem 1.15rem;font-size:.9rem}
+.btn svg{flex:none}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(247,248,243,.86);
+  -webkit-backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid transparent;
+  transition:border-color .3s var(--ease), box-shadow .3s var(--ease);
+}
+.site-header.is-scrolled{border-bottom-color:var(--line);box-shadow:0 10px 30px -26px rgba(23,32,27,.9)}
+.header-inner{display:flex;align-items:center;gap:1.2rem;min-height:74px}
+
+.logo{display:flex;align-items:center;gap:.65rem;flex:none}
+.logo-mark{flex:none}
+.logo-text{display:flex;flex-direction:column;line-height:1}
+.logo-text strong{font-size:1.06rem;font-weight:700;letter-spacing:-.03em}
+.logo-text small{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:.28rem}
+
+.nav{display:flex;align-items:center;gap:clamp(.9rem,2vw,1.7rem);margin-inline:auto}
+.nav a{
+  font-size:.92rem;font-weight:500;color:#39443E;padding:.35rem 0;position:relative;
+  transition:color .2s var(--ease);
+}
+.nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;
+  background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform .26s var(--ease);
+}
+.nav a:hover{color:var(--green)}
+.nav a:hover::after{transform:scaleX(1)}
+.nav a[aria-current="page"]{color:var(--green);font-weight:600}
+.nav a[aria-current="page"]::after{transform:scaleX(1)}
+
+.header-actions{display:flex;align-items:center;gap:.7rem;flex:none}
+.header-phone{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.9rem;font-weight:600;color:var(--green);
+  padding:.5rem .7rem;border-radius:10px;transition:background-color .2s var(--ease);
+}
+.header-phone:hover{background:var(--sage-2)}
+
+.menu-toggle{
+  display:none;align-items:center;justify-content:center;
+  width:46px;height:46px;border-radius:12px;border:1.5px solid #D8E3D8;background:#fff;color:var(--green);cursor:pointer;
+}
+.menu-toggle .bars{position:relative;width:18px;height:12px}
+.menu-toggle .bars span{position:absolute;left:0;width:100%;height:2px;border-radius:2px;background:currentColor;transition:transform .28s var(--ease), opacity .2s var(--ease)}
+.menu-toggle .bars span:nth-child(1){top:0}
+.menu-toggle .bars span:nth-child(2){top:5px}
+.menu-toggle .bars span:nth-child(3){top:10px}
+.menu-toggle[aria-expanded="true"] .bars span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] .bars span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] .bars span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+@media (max-width:1020px){
+  .header-phone span{display:none}
+  .header-phone{padding:.5rem}
+}
+@media (max-width:900px){
+  .header-actions{margin-left:auto}
+  .menu-toggle{display:inline-flex}
+  .header-actions .btn-primary{display:none}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem clamp(18px,4vw,32px) 1.1rem;
+    box-shadow:0 22px 40px -30px rgba(23,32,27,.9);
+    display:none;
+  }
+  .nav.is-open{display:flex}
+  .nav a{padding:.95rem 0;border-bottom:1px solid #F0F3EC;font-size:1rem}
+  .nav a::after{display:none}
+  .nav a:last-child{border-bottom:0}
+  .nav .nav-cta{
+    margin-top:.9rem;background:var(--green);color:#fff;border-radius:999px;
+    text-align:center;padding:.9rem 1rem;border-bottom:0;font-weight:600;
+  }
+  .nav .nav-cta:hover{background:var(--green-700)}
+}
+
+/* ============================================================
+   PAGE HERO
+   ============================================================ */
+.page-hero{
+  position:relative;
+  padding:clamp(1.8rem,3.4vw,2.8rem) 0 clamp(2.4rem,4.5vw,4rem);
+  background:
+    radial-gradient(820px 480px at 84% 6%, #E8F1E6 0%, rgba(232,241,230,0) 68%),
+    radial-gradient(620px 420px at 2% 96%, #EFF4EA 0%, rgba(239,244,234,0) 70%),
+    var(--cream);
+  overflow:hidden;
+}
+.page-hero-grid{display:grid;gap:clamp(2rem,4.5vw,3.4rem);align-items:center;grid-template-columns:1fr}
+@media (min-width:940px){.page-hero-grid{grid-template-columns:1.06fr .94fr}}
+
+.breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;font-size:.82rem;color:var(--muted);margin-bottom:1.15rem}
+.breadcrumb a{transition:color .2s var(--ease)}
+.breadcrumb a:hover{color:var(--green)}
+.breadcrumb .sep{opacity:.45}
+.breadcrumb [aria-current]{color:var(--ink);font-weight:500}
+
+.page-hero h1{
+  font-size:clamp(2.1rem,4.6vw,3.35rem);
+  font-weight:600;letter-spacing:-.032em;line-height:1.07;
+  margin-top:1rem;
+}
+.page-hero .hero-sub{
+  margin-top:1.1rem;max-width:54ch;
+  color:var(--muted);font-size:clamp(.99rem,1.45vw,1.08rem);
+}
+.page-hero .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+
+.hero-proof{display:flex;align-items:center;gap:.85rem;margin-top:1.7rem;flex-wrap:wrap}
+.stars{display:inline-flex;gap:2px;color:var(--amber)}
+.hero-proof .rating{display:flex;flex-direction:column;line-height:1.3}
+.hero-proof .rating small{font-size:.8rem;color:var(--muted)}
+
+.page-hero__art{position:relative;max-width:540px;margin-inline:auto;width:100%}
+.page-hero__art::before{
+  content:"";position:absolute;inset:auto -12px -12px 24px;height:80%;
+  border-radius:34px;background:linear-gradient(160deg,#DCEADB,#CBE0CE);
+  transform:rotate(3deg);opacity:.7;z-index:0;
+}
+.media-card{
+  position:relative;z-index:1;border-radius:30px;overflow:hidden;
+  background:#E4EFE5;box-shadow:var(--shadow);border:6px solid #fff;
+}
+.media-card svg{width:100%;height:auto}
+
+.chip{
+  position:absolute;z-index:2;display:flex;align-items:center;gap:.6rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.62rem .85rem;font-size:.8rem;font-weight:500;line-height:1.25;
+  box-shadow:0 12px 26px -16px rgba(23,32,27,.55);
+  animation:float 7s ease-in-out infinite;
+}
+.chip strong{font-weight:700;color:var(--green)}
+.chip-a{top:6%;left:-3%}
+.chip-b{bottom:7%;right:-3%;animation-delay:-3.5s}
+.chip .ico{
+  width:26px;height:26px;border-radius:8px;background:var(--sage);color:var(--green);
+  display:grid;place-items:center;flex:none;
+}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media (max-width:520px){
+  .chip-a{left:-2%;font-size:.72rem;padding:.5rem .65rem}
+  .chip-b{right:-2%;font-size:.72rem;padding:.5rem .65rem}
+}
+
+/* ============================================================
+   ZIP CHECK BAND
+   ============================================================ */
+.zip-band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.zip-inner{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.5rem;padding-block:1.15rem}
+.zip-copy strong{display:block;font-size:.95rem;letter-spacing:-.01em}
+.zip-sub{display:block;font-size:.83rem;color:var(--muted);margin-top:.1rem}
+.zip-form{display:flex;gap:.5rem;margin-left:auto}
+.zip-form input{
+  min-height:44px;padding:.5rem .9rem;border-radius:11px;
+  border:1.5px solid #DFE7DC;background:#FAFBF7;
+  font:inherit;font-size:.92rem;color:var(--ink);width:122px;
+  transition:border-color .2s var(--ease), background-color .2s var(--ease), box-shadow .2s var(--ease);
+}
+.zip-form input::placeholder{color:#A2ADA6}
+.zip-form input:focus{outline:none;border-color:#7FAA8A;background:#fff;box-shadow:0 0 0 4px rgba(127,170,138,.16)}
+.zip-result{flex-basis:100%;font-size:.85rem;color:var(--green);font-weight:500;line-height:1.5}
+.zip-result:empty{display:none}
+.zip-result.is-warn{color:#A2623B}
+.zip-result a{font-weight:700;border-bottom:1.5px solid rgba(49,92,69,.35);padding-bottom:1px}
+.zip-result.is-warn a{border-bottom-color:rgba(162,98,59,.4)}
+@media (max-width:620px){
+  .zip-form{margin-left:0;width:100%}
+  .zip-form input{flex:1;width:auto}
+}
+
+/* ============================================================
+   TRUST STRIP
+   ============================================================ */
+.trust-strip{background:var(--cream-2);border-bottom:1px solid var(--line)}
+.trust-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;padding-block:1.1rem}
+.trust-item{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:.86rem;font-weight:500;color:#3B463F;
+  padding-inline:.9rem;border-left:1px solid #E6EDE3;
+}
+.trust-item:first-child{border-left:0;padding-left:0}
+.trust-item .ico{color:var(--green);flex:none}
+@media (max-width:820px){
+  .trust-inner{grid-template-columns:repeat(2,1fr);gap:.8rem 0;padding-block:.95rem}
+  .trust-item{border-left:0;padding-inline:0;font-size:.83rem}
+}
+@media (max-width:420px){.trust-item{font-size:.79rem}}
+
+/* ============================================================
+   MAIN CITY
+   ============================================================ */
+.main-city{background:var(--cream)}
+.main-grid{display:grid;gap:clamp(2rem,4.5vw,3.4rem);align-items:center;grid-template-columns:1fr}
+@media (min-width:920px){.main-grid{grid-template-columns:1.05fr .95fr}}
+
+.main-copy h2{font-size:clamp(1.7rem,3.4vw,2.35rem);margin-top:.85rem}
+.main-copy p{margin-top:1rem;color:var(--muted);font-size:clamp(.96rem,1.35vw,1.02rem);max-width:56ch}
+.main-copy p strong{color:var(--ink);font-weight:600}
+
+.main-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.7rem}
+.main-fact{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem .95rem}
+.main-fact strong{display:block;font-size:1.02rem;color:var(--green);letter-spacing:-.02em;line-height:1.2}
+.main-fact span{display:block;font-size:.75rem;color:var(--muted);margin-top:.25rem;line-height:1.4}
+@media (max-width:520px){.main-facts{grid-template-columns:1fr 1fr}}
+
+.who-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:clamp(1.3rem,2.4vw,1.8rem);box-shadow:var(--shadow-sm);
+}
+.who-card h3{font-size:1.02rem;letter-spacing:-.015em}
+.who-card .who-sub{font-size:.84rem;color:var(--muted);margin-top:.3rem}
+.who-list{display:grid;gap:.9rem;margin-top:1.25rem}
+.who-list li{display:flex;gap:.75rem;align-items:flex-start;font-size:.89rem;color:#3B463F;line-height:1.5}
+.who-list .dot{
+  width:30px;height:30px;border-radius:9px;background:var(--sage-2);color:var(--green);
+  display:grid;place-items:center;flex:none;margin-top:.05rem;
+}
+.who-list strong{color:var(--ink);font-weight:600}
+
+/* ============================================================
+   TRAVEL
+   ============================================================ */
+.travel{background:var(--cream-2)}
+.travel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.8rem,1.6vw,1.1rem)}
+.travel-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r-md);
+  padding:clamp(1.1rem,2vw,1.4rem);
+  transition:border-color .25s var(--ease), box-shadow .25s var(--ease);
+}
+.travel-card:hover{border-color:#C9DBCB;box-shadow:var(--shadow-sm)}
+.travel-card .ico{
+  width:40px;height:40px;border-radius:11px;background:var(--sage-2);color:var(--green);
+  display:grid;place-items:center;margin-bottom:.9rem;
+}
+.travel-card h3{font-size:.98rem;letter-spacing:-.015em}
+.travel-card p{margin-top:.4rem;font-size:.87rem;color:var(--muted);line-height:1.55}
+@media (max-width:820px){.travel-grid{grid-template-columns:1fr}}
+
+/* ============================================================
+   AREAS GRID
+   ============================================================ */
+.areas{background:var(--cream)}
+.areas-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2vw,1.4rem);margin-top:2rem}
+
+.area-card{
+  display:flex;flex-direction:column;
+  background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);
+  overflow:hidden;
+  transition:transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s var(--ease);
+}
+.area-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#C9DBCB}
+.area-card__media{aspect-ratio:16/10;background:#EAF3E8}
+.area-card__media svg{width:100%;height:100%}
+.area-card__body{padding:clamp(1.1rem,1.9vw,1.35rem);display:flex;flex-direction:column;flex:1}
+.area-card h3{font-size:1.04rem;letter-spacing:-.015em}
+.area-card p{margin-top:.45rem;font-size:.88rem;color:var(--muted);line-height:1.55;flex:1}
+.area-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.95rem}
+.area-tags li{
+  font-size:.71rem;font-weight:600;letter-spacing:.01em;
+  color:var(--green);background:var(--sage-2);
+  border-radius:999px;padding:.24rem .62rem;
+}
+.area-link{
+  margin-top:1.05rem;display:inline-flex;align-items:center;gap:.35rem;
+  font-size:.86rem;font-weight:600;color:var(--green);
+}
+.area-link svg{transition:transform .28s var(--ease)}
+.area-card:hover .area-link svg{transform:translateX(3px)}
+
+@media (max-width:1000px){.areas-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.areas-grid{grid-template-columns:1fr;max-width:420px;margin-inline:auto}}
+
+/* ============================================================
+   FAQ
+   ============================================================ */
+.faq{background:var(--cream-2)}
+.faq-list{max-width:840px;margin-inline:auto;display:grid;gap:.7rem}
+.faq-list details{
+  background:#fff;border:1px solid var(--line);border-radius:16px;
+  padding:1rem 1.2rem;
+  transition:border-color .25s var(--ease), box-shadow .25s var(--ease);
+}
+.faq-list details[open]{border-color:#C9DBCB;box-shadow:var(--shadow-sm)}
+.faq-list summary{
+  list-style:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-weight:600;font-size:.97rem;letter-spacing:-.01em;
+}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary .plus{
+  width:28px;height:28px;border-radius:9px;background:var(--sage-2);color:var(--green);
+  display:grid;place-items:center;flex:none;
+  transition:transform .28s var(--ease), background-color .28s var(--ease);
+}
+.faq-list details[open] summary .plus{transform:rotate(45deg);background:var(--sage)}
+.faq-list p{margin-top:.85rem;font-size:.93rem;color:var(--muted);line-height:1.66;max-width:70ch}
+.faq-list p a{font-weight:600;color:var(--green);border-bottom:1.5px solid rgba(49,92,69,.3)}
+
+/* ============================================================
+   FINAL CTA
+   ============================================================ */
+.final-cta{
+  background:
+    radial-gradient(760px 420px at 12% 8%, rgba(127,169,139,.25) 0%, rgba(127,169,139,0) 62%),
+    linear-gradient(150deg,#28492F 0%, #17301F 100%);
+  color:#EDF3EA;
+  padding:clamp(3rem,6vw,4.8rem) 0;
+}
+.final-grid{display:grid;gap:clamp(1.8rem,4vw,3.2rem);align-items:center;grid-template-columns:1fr}
+@media (min-width:900px){.final-grid{grid-template-columns:1.1fr .9fr}}
+.final-cta h2{font-size:clamp(1.8rem,3.8vw,2.7rem);color:#fff;letter-spacing:-.028em;margin-top:.85rem}
+.final-cta .lead{margin-top:1rem;color:#B9CCBD;max-width:48ch}
+.final-actions{display:flex;flex-direction:column;gap:.75rem}
+.final-actions .btn{width:100%}
+.final-note{font-size:.84rem;color:#8FA795;text-align:center}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer{background:#14251A;color:#A9BDB0;font-size:.9rem;padding-top:clamp(2.6rem,5vw,3.8rem)}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.1fr;gap:2rem}
+.footer-brand .logo-text strong{color:#fff}
+.footer-brand .logo-text small{color:#7E9585}
+.footer-brand p{margin-top:1rem;max-width:34ch;line-height:1.65;font-size:.87rem}
+.footer-col h4{color:#fff;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;margin-bottom:1rem}
+.footer-col li{margin-bottom:.6rem}
+.footer-col a{color:#A9BDB0;transition:color .2s var(--ease)}
+.footer-col a:hover{color:#fff}
+.footer-col .muted-line{font-size:.85rem;line-height:1.75}
+.footer-bottom{
+  margin-top:clamp(2rem,4vw,3rem);padding-block:1.3rem;
+  border-top:1px solid rgba(255,255,255,.09);
+  display:flex;flex-wrap:wrap;gap:.8rem 1.4rem;align-items:center;justify-content:space-between;
+  font-size:.82rem;color:#7E9585;
+}
+.footer-bottom .legal{display:flex;gap:1.2rem;flex-wrap:wrap}
+.footer-bottom a:hover{color:#fff}
+.footer-social{display:flex;gap:.5rem;margin-top:1.1rem}
+.footer-social a{
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  background:rgba(255,255,255,.06);color:#C6D8CB;
+  transition:background-color .2s var(--ease), color .2s var(--ease);
+}
+.footer-social a:hover{background:rgba(168,207,180,.2);color:#fff}
+@media (max-width:860px){
+  .footer-grid{grid-template-columns:1fr 1fr;gap:2rem 1.5rem}
+  .footer-brand{grid-column:1/-1}
+}
+@media (max-width:480px){.footer-grid{grid-template-columns:1fr}}
+
+/* ============================================================
+   REVEAL ANIMATION
+   ============================================================ */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease), transform .7s var(--ease)}
+.reveal.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .chip{animation:none}
+  .btn:hover,.area-card:hover,.travel-card:hover{transform:none}
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============================ HEADER ============================ -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html" aria-label="BrightNest Home Services — home">
+      <svg class="logo-mark" width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="9" fill="#315C45"/>
+        <path d="M16 6.5l2.6 6.1 6.1 2.6-6.1 2.6L16 23.9l-2.6-6.1L7.3 15.2l6.1-2.6z" fill="#fff"/>
+        <circle cx="24" cy="8.5" r="1.9" fill="#A8CFB4"/>
+      </svg>
+      <span class="logo-text">
+        <strong>BrightNest</strong>
+        <small>Home Services</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="service-areas.html" aria-current="page">Service Areas</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html" class="nav-cta">Get a Quote</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+15125550142" aria-label="Call BrightNest at (512) 555-0142">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>
+        </svg>
+        <span>(512) 555-0142</span>
+      </a>
+      <a class="btn btn-primary btn-sm" href="contact.html">Get a Free Quote</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav" aria-label="Open navigation menu">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================ PAGE HERO ============================ -->
+  <section class="page-hero">
+    <div class="wrap page-hero-grid">
+      <div>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span aria-current="page">Service Areas</span>
+        </nav>
+
+
+        <h1>Home cleaning across<br><span class="hl">Austin</span> and six nearby areas</h1>
+
+        <p class="hero-sub">
+          We clean homes throughout Austin and the surrounding neighbourhoods — from
+          downtown condos to lakeside houses. Check your ZIP code, or see the full list
+          of areas we cover below.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="contact.html">
+            Get a Free Quote
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#zip-check">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+            Check my ZIP
+          </a>
+        </div>
+
+        <div class="hero-proof">
+          <span class="stars" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></svg>
+          </span>
+          <div class="rating">
+            <small><strong>4.9</strong> from 327 local reviews · Insured &amp; background-checked</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero illustration: stylized service area map -->
+      <div class="page-hero__art">
+        <div class="media-card">
+          <svg viewBox="0 0 560 480" role="img" aria-label="Stylized map of Austin and six nearby service areas marked with pins">
+            <defs>
+              <clipPath id="mapClip"><rect width="560" height="480" rx="24"/></clipPath>
+              <linearGradient id="mapBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#F5FAF3"/>
+                <stop offset="100%" stop-color="#E2EEE2"/>
+              </linearGradient>
+              <linearGradient id="mapRiver" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#C3DFE4"/>
+                <stop offset="100%" stop-color="#A9CFD8"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="url(#mapClip)">
+              <rect width="560" height="480" fill="url(#mapBg)"/>
+
+              <!-- green space -->
+              <ellipse cx="70" cy="86" rx="78" ry="54" fill="#DEEBDF" opacity=".85"/>
+              <ellipse cx="500" cy="404" rx="96" ry="66" fill="#DEEBDF" opacity=".75"/>
+              <ellipse cx="486" cy="56" rx="58" ry="38" fill="#DEEBDF" opacity=".6"/>
+              <ellipse cx="240" cy="430" rx="72" ry="40" fill="#DEEBDF" opacity=".5"/>
+
+              <!-- river -->
+              <path d="M-20 366 C 70 336, 150 356, 236 336 S 420 292, 580 324"
+                    fill="none" stroke="url(#mapRiver)" stroke-width="30" stroke-linecap="round" opacity=".9"/>
+
+              <!-- minor roads -->
+              <g stroke="#EDF3EA" stroke-width="4" fill="none">
+                <path d="M0 120 C 140 140, 300 100, 560 140"/>
+                <path d="M0 250 C 160 230, 330 270, 560 230"/>
+                <path d="M120 0 C 140 160, 110 320, 140 480"/>
+                <path d="M330 0 C 310 150, 340 330, 320 480"/>
+              </g>
+
+              <!-- major roads -->
+              <g stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" opacity=".95">
+                <path d="M56 480 C 110 340, 150 200, 210 0"/>
+                <path d="M0 196 C 180 186, 380 176, 560 168"/>
+                <path d="M404 0 C 390 170, 376 330, 356 480"/>
+              </g>
+
+              <!-- blocks -->
+              <g fill="#EEF4EC" opacity=".9">
+                <rect x="240" y="196" width="34" height="26" rx="4" transform="rotate(-8 257 209)"/>
+                <rect x="300" y="210" width="28" height="22" rx="4" transform="rotate(6 314 221)"/>
+                <rect x="196" y="230" width="26" height="20" rx="4" transform="rotate(-4 209 240)"/>
+                <rect x="430" y="300" width="32" height="24" rx="4" transform="rotate(-10 446 312)"/>
+                <rect x="96" y="252" width="30" height="22" rx="4" transform="rotate(8 111 263)"/>
+              </g>
+
+              <!-- neighbourhood dots -->
+              <g fill="#BFD6C4">
+                <circle cx="248" cy="322" r="3"/>
+                <circle cx="342" cy="250" r="3"/>
+                <circle cx="220" cy="262" r="3"/>
+                <circle cx="330" cy="332" r="3"/>
+                <circle cx="272" cy="186" r="3"/>
+              </g>
+
+              <!-- radius ring -->
+              <circle cx="285" cy="276" r="132" fill="none" stroke="#A8CFB4" stroke-width="2" stroke-dasharray="6 9" opacity=".55"/>
+
+              <!-- pins -->
+              <!-- Cedar Park -->
+              <g transform="translate(185 152)">
+                <path d="M0 0C-4-4-6-7-6-10a6 6 0 1 1 12 0c0 3-2 6-6 10z" fill="#315C45"/>
+                <circle cx="0" cy="-10" r="2.3" fill="#fff"/>
+              </g>
+              <text x="200" y="140" font-family="DM Sans, system-ui, sans-serif" font-size="12" font-weight="600"
+                    fill="#315C45" paint-order="stroke" stroke="#F5FAF3" stroke-width="4" stroke-linejoin="round">Cedar Park</text>
+
+              <!-- Round Rock -->
+              <g transform="translate(400 136)">
+                <path d="M0 0C-4-4-6-7-6-10a6 6 0 1 1 12 0c0 3-2 6-6 10z" fill="#315C45"/>
+                <circle cx="0" cy="-10" r="2.3" fill="#fff"/>
+              </g>
+              <text x="414" y="124" font-family="DM Sans, system-ui, sans-serif" font-size="12" font-weight="600"
+                    fill="#315C45" paint-order="stroke" stroke="#F5FAF3" stroke-width="4" stroke-linejoin="round">Round Rock</text>
+
+              <!-- Pflugerville -->
+              <g transform="translate(458 252)">
+                <path d="M0 0C-4-4-6-7-6-10a6 6 0 1 1 12 0c0 3-2 6-6 10z" fill="#315C45"/>
+                <circle cx="0" cy="-10" r="2.3" fill="#fff"/>
+              </g>
+              <text x="444" y="240" text-anchor="end" font-family="DM Sans, system-ui, sans-serif" font-size="12" font-weight="600"
+                    fill="#315C45" paint-order="stroke" stroke="#F5FAF3" stroke-width="4" stroke-linejoin="round">Pflugerville</text>
+
+              <!-- Downtown Austin (primary) -->
+              <g transform="translate(285 276) scale(1.45)">
+                <path d="M0 0C-4-4-6-7-6-10a6 6 0 1 1 12 0c0 3-2 6-6 10z" fill="#315C45"/>
+                <circle cx="0" cy="-10" r="2.3" fill="#fff"/>
+              </g>
+              <text x="302" y="306" font-family="DM Sans, system-ui, sans-serif" font-size="12.5" font-weight="700"
+                    fill="#315C45" paint-order="stroke" stroke="#F5FAF3" stroke-width="4" stroke-linejoin="round">Downtown Austin</text>
+
+              <!-- Westlake -->
+              <g transform="translate(162 306)">
+                <path d="M0 0C-4-4-6-7-6-10a6 6 0 1 1 12 0c0 3-2 6-6 10z" fill="#315C45"/>
+                <circle cx="0" cy="-10" r="2.3" fill="#fff"/>
+              </g>
+              <text x="148" y="294" text-anchor="end" font-family="DM Sans, system-ui, sans-serif" font-size="12" font-weight="600"
+                    fill="#315C45" paint-order="stroke" stroke="#F5FAF3" stroke-width="4" stroke-linejoin="round">Westlake</text>
+
+              <!-- Lakeway -->
+              <g transform="translate(128 404)">
+                <path d="M0 0C-4-4-6-7-6-10a6 6 0 1 1 12 0c0 3-2 6-6 10z" fill="#315C45"/>
+                <circle cx="0" cy="-10" r="2.3" fill="#fff"/>
+              </g>
+              <text x="142" y="392" font-family="DM Sans, system-ui, sans-serif" font-size="12" font-weight="600"
+                    fill="#315C45" paint-order="stroke" stroke="#F5FAF3" stroke-width="4" stroke-linejoin="round">Lakeway</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="chip chip-a">
+          <span class="ico" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/></svg>
+          </span>
+          <span>Austin + 6 areas</span>
+        </div>
+
+        <div class="chip chip-b">
+          <span class="ico" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+          </span>
+          <span>Free travel within <strong>15 miles</strong></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ ZIP CHECK ============================ -->
+  <section class="zip-band" id="zip-check" aria-label="Check your ZIP code">
+    <div class="wrap zip-inner">
+      <div class="zip-copy">
+        <strong>Check your ZIP code</strong>
+        <span class="zip-sub">See if your address is inside our service area.</span>
+      </div>
+
+      <form class="zip-form" id="zipForm" novalidate>
+        <label class="sr-only" for="zip">ZIP code</label>
+        <input id="zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code"
+               maxlength="5" placeholder="78701" aria-describedby="zipResult">
+        <button class="btn btn-primary btn-sm" type="submit">Check area</button>
+      </form>
+
+      <p class="zip-result" id="zipResult" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- ============================ TRUST STRIP ============================ -->
+  <section class="trust-strip" aria-label="Why homeowners trust BrightNest">
+    <div class="wrap trust-inner">
+      <div class="trust-item">
+        <svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+        Insured &amp; bonded
+      </div>
+      <div class="trust-item">
+        <svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></svg>
+        Screened cleaners
+      </div>
+      <div class="trust-item">
+        <svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></svg>
+        4.9-star rated locally
+      </div>
+      <div class="trust-item">
+        <svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+        Satisfaction guaranteed
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ MAIN CITY ============================ -->
+  <section class="section main-city" id="austin">
+    <div class="wrap main-grid">
+      <div class="main-copy reveal">
+        <h2>Cleaning services in Austin</h2>
+
+        <p>
+          Austin is where BrightNest started, and it's still where most of our work
+          happens. That covers a lot of ground: <strong>downtown condos and high-rises</strong>,
+          <strong>bungalows in East Austin</strong>, newer builds around Mueller and
+          Highland, and larger family homes out toward the hills.
+        </p>
+
+        <p>
+          Because we're based in East Austin, we can usually offer same-week starts for
+          first-time customers and keep recurring visits on a predictable schedule. If
+          you're inside the city, you're almost certainly inside our area.
+        </p>
+
+        <div class="main-facts">
+          <div class="main-fact">
+            <strong>15 mi</strong>
+            <span>Free travel radius</span>
+          </div>
+          <div class="main-fact">
+            <strong>6</strong>
+            <span>Surrounding areas</span>
+          </div>
+          <div class="main-fact">
+            <strong>Same week</strong>
+            <span>Typical first visit</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="who-card reveal">
+        <h3>Who we clean for in Austin</h3>
+        <p class="who-sub">The same checklist, adjusted for the home and the household.</p>
+
+        <ul class="who-list">
+          <li>
+            <span class="dot" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg>
+            </span>
+            <span><strong>Homeowners &amp; families</strong> — recurring cleans for busy households.</span>
+          </li>
+          <li>
+            <span class="dot" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M10.8 12.2L20 3l1.5 1.5-2 2 1.5 1.5-2.5 2.5-1.5-1.5-1.5 1.5 1.5 1.5-2.2 2.2"/></svg>
+            </span>
+            <span><strong>Renters &amp; move-outs</strong> — deposit-ready cleans before the handover.</span>
+          </li>
+          <li>
+            <span class="dot" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5"/><path d="M3 18h18"/><path d="M6 11V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/></svg>
+            </span>
+            <span><strong>Airbnb &amp; short-term hosts</strong> — same-day turnovers between guests.</span>
+          </li>
+          <li>
+            <span class="dot" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>
+            </span>
+            <span><strong>Property managers</strong> — reliable turnover cleaning across multiple units.</span>
+          </li>
+          <li>
+            <span class="dot" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg>
+            </span>
+            <span><strong>New parents</strong> — deep cleans before and after a baby arrives.</span>
+          </li>
+          <li>
+            <span class="dot" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M2 9h20M8 18v3M16 18v3"/></svg>
+            </span>
+            <span><strong>Remote workers</strong> — weekly or biweekly upkeep, home office included.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ TRAVEL ============================ -->
+  <section class="section travel">
+    <div class="wrap">
+      <div class="section-head section-head--center reveal">
+        <h2>Straight answers about distance and fees</h2>
+        <p class="lead">
+          No guessing about whether your address counts. Here's exactly how the radius
+          works, measured from our base in East Austin.
+        </p>
+      </div>
+
+      <div class="travel-grid">
+        <div class="travel-card reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <h3>Within 15 miles — no travel fee</h3>
+          <p>Covers all of Austin, Downtown, Westlake and most of the surrounding neighbourhoods. The price on your quote is the price you pay.</p>
+        </div>
+
+        <div class="travel-card reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </span>
+          <h3>15–30 miles — small travel fee</h3>
+          <p>Applies to parts of Cedar Park, Round Rock, Pflugerville and Lakeway. The fee is added to your quote upfront — never on the day.</p>
+        </div>
+
+        <div class="travel-card reveal">
+          <span class="ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4M12 16h.01"/></svg>
+          </span>
+          <h3>Beyond 30 miles — just ask</h3>
+          <p>We'll tell you honestly whether it makes sense for your home. Sometimes it does, sometimes we'll point you to a closer company.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ AREAS GRID ============================ -->
+  <section class="section areas" id="areas">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Six communities we clean every week</h2>
+        <p class="lead">
+          Each area has its own mix of homes and its own busy spots. Here's what we
+          clean most often in each one — and how to book.
+        </p>
+      </div>
+
+      <div class="areas-grid">
+
+        <!-- Downtown Austin -->
+        <article class="area-card reveal">
+          <div class="area-card__media">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Illustration of the downtown Austin skyline">
+              <rect width="320" height="200" fill="#F2F8F0"/>
+              <circle cx="256" cy="48" r="24" fill="#F3E7C8"/>
+              <rect x="18" y="126" width="38" height="54" rx="4" fill="#8FB49B"/>
+              <rect x="64" y="96" width="32" height="84" rx="4" fill="#6E9A7C"/>
+              <rect x="104" y="74" width="38" height="106" rx="4" fill="#315C45"/>
+              <rect x="150" y="108" width="30" height="72" rx="4" fill="#7FA98B"/>
+              <rect x="188" y="62" width="34" height="118" rx="4" fill="#4A7A5C"/>
+              <rect x="230" y="112" width="28" height="68" rx="4" fill="#8FB49B"/>
+              <rect x="266" y="136" width="30" height="44" rx="4" fill="#6E9A7C"/>
+              <g fill="#FFFFFF" opacity=".5">
+                <rect x="112" y="86" width="6" height="6" rx="1.5"/>
+                <rect x="124" y="86" width="6" height="6" rx="1.5"/>
+                <rect x="112" y="100" width="6" height="6" rx="1.5"/>
+                <rect x="124" y="100" width="6" height="6" rx="1.5"/>
+                <rect x="196" y="76" width="5" height="5" rx="1.5"/>
+                <rect x="208" y="76" width="5" height="5" rx="1.5"/>
+                <rect x="196" y="90" width="5" height="5" rx="1.5"/>
+                <rect x="208" y="90" width="5" height="5" rx="1.5"/>
+                <rect x="72" y="108" width="5" height="5" rx="1.5"/>
+                <rect x="84" y="108" width="5" height="5" rx="1.5"/>
+              </g>
+              <rect y="180" width="320" height="20" fill="#E7E2D6"/>
+            </svg>
+          </div>
+          <div class="area-card__body">
+            <h3>Downtown Austin</h3>
+            <p>Condos, apartments and high-rises between the river and the Capitol. Most visits here are two-to-three hour standard cleans, often weekly.</p>
+            <ul class="area-tags">
+              <li>Standard</li><li>Recurring</li><li>Move-out</li>
+            </ul>
+            <a class="area-link" href="contact.html">
+              Get a quote in Downtown
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Westlake -->
+        <article class="area-card reveal">
+          <div class="area-card__media">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Illustration of green hills and trees in Westlake">
+              <rect width="320" height="200" fill="#F4FAF2"/>
+              <circle cx="58" cy="48" r="22" fill="#F3E7C8"/>
+              <path d="M0 150 C 56 104, 118 112, 172 144 S 268 168, 320 140 V200 H0 Z" fill="#C4DCC7"/>
+              <path d="M0 172 C 62 142, 140 158, 210 176 S 292 182, 320 172 V200 H0 Z" fill="#8FB49B"/>
+              <g fill="#4A7A5C">
+                <circle cx="84" cy="152" r="13"/>
+                <circle cx="112" cy="160" r="9"/>
+                <circle cx="214" cy="158" r="11"/>
+                <circle cx="244" cy="164" r="8"/>
+              </g>
+              <g stroke="#3E6B50" stroke-width="3" stroke-linecap="round">
+                <path d="M84 165v10M214 169v10"/>
+              </g>
+            </svg>
+          </div>
+          <div class="area-card__body">
+            <h3>Westlake</h3>
+            <p>Larger family homes and hillside properties west of the river. Popular for biweekly recurring cleans and seasonal deep cleans.</p>
+            <ul class="area-tags">
+              <li>Deep clean</li><li>Recurring</li><li>Move-in/out</li>
+            </ul>
+            <a class="area-link" href="contact.html">
+              Get a quote in Westlake
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Cedar Park -->
+        <article class="area-card reveal">
+          <div class="area-card__media">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Illustration of a suburban house with cedar trees in Cedar Park">
+              <rect width="320" height="200" fill="#F5FAF3"/>
+              <circle cx="264" cy="50" r="22" fill="#F3E7C8"/>
+              <rect y="164" width="320" height="36" fill="#E7EFE4"/>
+              <rect x="120" y="118" width="80" height="46" rx="4" fill="#FBF8F1" stroke="#E6DECC" stroke-width="2"/>
+              <path d="M112 120l48-34 48 34z" fill="#315C45"/>
+              <rect x="150" y="136" width="18" height="28" rx="3" fill="#4A7A5C"/>
+              <rect x="132" y="128" width="14" height="14" rx="2" fill="#CFE6E8"/>
+              <rect x="174" y="128" width="14" height="14" rx="2" fill="#CFE6E8"/>
+              <g fill="#6E9A7C">
+                <ellipse cx="64" cy="140" rx="14" ry="30"/>
+                <ellipse cx="92" cy="150" rx="11" ry="24"/>
+                <ellipse cx="250" cy="142" rx="13" ry="28"/>
+              </g>
+              <g stroke="#B7986B" stroke-width="5" stroke-linecap="round">
+                <path d="M64 170v6M92 174v4M250 170v6"/>
+              </g>
+            </svg>
+          </div>
+          <div class="area-card__body">
+            <h3>Cedar Park</h3>
+            <p>Suburban family homes with busy schedules. Weekday recurring cleans are the most common booking here.</p>
+            <ul class="area-tags">
+              <li>Standard</li><li>Recurring</li><li>Airbnb</li>
+            </ul>
+            <a class="area-link" href="contact.html">
+              Get a quote in Cedar Park
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Round Rock -->
+        <article class="area-card reveal">
+          <div class="area-card__media">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Illustration of the round rock formation in Round Rock">
+              <rect width="320" height="200" fill="#F6FAF2"/>
+              <circle cx="248" cy="52" r="24" fill="#F3E7C8"/>
+              <ellipse cx="160" cy="178" rx="150" ry="30" fill="#DCE9D9"/>
+              <path d="M96 178c-8-24 6-52 34-60 30-9 58 6 66 30 7 21-4 30-10 30z" fill="#C9B79A"/>
+              <path d="M96 178c-8-24 6-52 34-60 12-4 24-2 34 3-16 6-28 20-30 40-1 8 0 14 2 17z" fill="#B9A588"/>
+              <ellipse cx="212" cy="172" rx="20" ry="12" fill="#C9B79A"/>
+              <ellipse cx="244" cy="178" rx="13" ry="8" fill="#B9A588"/>
+              <g stroke="#8FB49B" stroke-width="3" stroke-linecap="round">
+                <path d="M60 176v-8M68 176v-6M52 176v-6M280 178v-8M288 178v-6"/>
+              </g>
+            </svg>
+          </div>
+          <div class="area-card__body">
+            <h3>Round Rock</h3>
+            <p>A mix of family homes and short-term rentals. Move-out cleans and Airbnb turnovers are our most requested services here.</p>
+            <ul class="area-tags">
+              <li>Move-out</li><li>Airbnb</li><li>Deep clean</li>
+            </ul>
+            <a class="area-link" href="contact.html">
+              Get a quote in Round Rock
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Pflugerville -->
+        <article class="area-card reveal">
+          <div class="area-card__media">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Illustration of open fields and a windmill in Pflugerville">
+              <rect width="320" height="200" fill="#F7FBF4"/>
+              <circle cx="70" cy="52" r="22" fill="#F3E7C8"/>
+              <rect y="150" width="320" height="50" fill="#E3EEDF"/>
+              <g stroke="#D2E4CE" stroke-width="3" fill="none">
+                <path d="M0 162h320M0 176h320M0 190h320"/>
+              </g>
+              <rect x="212" y="98" width="6" height="70" rx="3" fill="#B7986B"/>
+              <circle cx="215" cy="96" r="6" fill="#8C7A5E"/>
+              <g stroke="#6E9A7C" stroke-width="6" stroke-linecap="round">
+                <path d="M215 96L215 62"/>
+                <path d="M215 96L247 96"/>
+                <path d="M215 96L237 118"/>
+                <path d="M215 96L193 118"/>
+              </g>
+              <rect x="96" y="132" width="52" height="36" rx="3" fill="#FBF8F1" stroke="#E6DECC" stroke-width="2"/>
+              <path d="M92 134l30-22 30 22z" fill="#C9A97D"/>
+              <rect x="114" y="146" width="16" height="22" rx="2" fill="#B7986B"/>
+            </svg>
+          </div>
+          <div class="area-card__body">
+            <h3>Pflugerville</h3>
+            <p>Newer builds and growing families. First-time deep cleans are common here, followed by monthly or biweekly upkeep.</p>
+            <ul class="area-tags">
+              <li>Deep clean</li><li>Standard</li><li>Recurring</li>
+            </ul>
+            <a class="area-link" href="contact.html">
+              Get a quote in Pflugerville
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Lakeway -->
+        <article class="area-card reveal">
+          <div class="area-card__media">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Illustration of a lake with hills, a dock and the sun in Lakeway">
+              <rect width="320" height="200" fill="#F5FAF7"/>
+              <circle cx="246" cy="46" r="22" fill="#F3E7C8"/>
+              <path d="M0 118 C 54 84, 118 92, 168 114 S 262 130, 320 108 V140 H0 Z" fill="#C4DCC7"/>
+              <rect y="140" width="320" height="60" fill="#BFDCE2"/>
+              <g stroke="#A9CFD8" stroke-width="3" stroke-linecap="round">
+                <path d="M40 158h34M96 170h40M200 160h36M258 174h30M20 182h30"/>
+              </g>
+              <rect x="120" y="150" width="70" height="7" rx="3" fill="#C9A97D"/>
+              <rect x="130" y="157" width="6" height="22" fill="#B7986B"/>
+              <rect x="174" y="157" width="6" height="22" fill="#B7986B"/>
+              <g fill="#6E9A7C">
+                <circle cx="60" cy="120" r="10"/>
+                <circle cx="86" cy="126" r="7"/>
+                <circle cx="270" cy="118" r="9"/>
+              </g>
+            </svg>
+          </div>
+          <div class="area-card__body">
+            <h3>Lakeway</h3>
+            <p>Second homes and lakeside properties. We handle seasonal cleans and pre-visit refreshes for owners who aren't always in town.</p>
+            <ul class="area-tags">
+              <li>Deep clean</li><li>Move-in/out</li><li>Seasonal</li>
+            </ul>
+            <a class="area-link" href="contact.html">
+              Get a quote in Lakeway
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ FAQ ============================ -->
+  <section class="section faq">
+    <div class="wrap">
+      <div class="section-head section-head--center reveal">
+        <h2>Before you check your address</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="reveal">
+          <summary>
+            Do you serve my neighbourhood?
+            <span class="plus" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </summary>
+          <p>We cover Austin and the six areas listed above. If you're inside 15 miles of East Austin, you're almost certainly covered. The quickest way to check is the ZIP code box at the top of this page — or just <a href="contact.html">send us your address</a> and we'll confirm.</p>
+        </details>
+
+        <details class="reveal">
+          <summary>
+            Is there an additional travel fee?
+            <span class="plus" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </summary>
+          <p>There's no travel fee within 15 miles of our East Austin base. Between 15 and 30 miles there's a small fee, and it's always shown on your quote before you book — never added afterwards.</p>
+        </details>
+
+        <details class="reveal">
+          <summary>
+            How far outside the city do you travel?
+            <span class="plus" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </summary>
+          <p>Up to about 30 miles from East Austin — that includes Round Rock, Pflugerville, Cedar Park and Lakeway. Beyond 30 miles it depends on the job and the schedule, so ask before you book and we'll give you a straight answer.</p>
+        </details>
+
+        <details class="reveal">
+          <summary>
+            Can I schedule recurring cleaning in my area?
+            <span class="plus" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </summary>
+          <p>Yes — weekly, biweekly or monthly in every area listed on this page. Availability varies by day, and the earlier you book, the better the slot. Recurring customers keep the same team wherever possible.</p>
+        </details>
+
+        <details class="reveal">
+          <summary>
+            Do you clean apartments and condos, or only houses?
+            <span class="plus" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </summary>
+          <p>Both. Downtown condo cleans and suburban family homes use the same checklist, adjusted for the size and layout of the space. Building access — fobs, codes, parking — is something we sort out before the first visit.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ FINAL CTA ============================ -->
+  <section class="final-cta">
+    <div class="wrap final-grid">
+      <div class="reveal">
+        <h2>Not sure if we serve your area?</h2>
+        <p class="lead">
+          Send us your address and we'll tell you straight away — no sales pitch. If
+          you're inside our radius, you'll get a flat quote within 2 business hours.
+        </p>
+      </div>
+
+      <div class="reveal">
+        <div class="final-actions">
+          <a class="btn btn-light" href="contact.html">
+            Contact us
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-outline-light" href="tel:+15125550142">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>
+            </svg>
+            Call (512) 555-0142
+          </a>
+          <p class="final-note">Mon–Sat · 8:00am – 6:00pm</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html" aria-label="BrightNest Home Services — home">
+          <svg class="logo-mark" width="34" height="34" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="#315C45"/>
+            <path d="M16 6.5l2.6 6.1 6.1 2.6-6.1 2.6L16 23.9l-2.6-6.1L7.3 15.2l6.1-2.6z" fill="#fff"/>
+            <circle cx="24" cy="8.5" r="1.9" fill="#A8CFB4"/>
+          </svg>
+          <span class="logo-text">
+            <strong>BrightNest</strong>
+            <small>Home Services</small>
+          </span>
+        </a>
+        <p>Premium residential cleaning for busy homeowners and families across Austin and the surrounding communities. Insured, background-checked and locally owned.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="BrightNest on Instagram">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="BrightNest on Facebook">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V5.5h-3c-2.2 0-4 1.8-4 4V12H7.5v3.5H10V22h3.5v-6.5H16l.6-3.5H13.5V9.8c0-.5.4-.8.5-.8z"/></svg>
+          </a>
+          <a href="#" aria-label="BrightNest on Google">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#standard">Standard Home Cleaning</a></li>
+          <li><a href="services.html#deep">Deep Cleaning</a></li>
+          <li><a href="services.html#move">Move-In / Move-Out</a></li>
+          <li><a href="services.html#recurring">Recurring Cleaning</a></li>
+          <li><a href="services.html#airbnb">Airbnb / Short-Term Rental</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Service Areas</h4>
+        <ul>
+          <li><a href="#areas">Downtown Austin</a></li>
+          <li><a href="#areas">Westlake</a></li>
+          <li><a href="#areas">Cedar Park</a></li>
+          <li><a href="#areas">Round Rock</a></li>
+          <li><a href="#areas">Pflugerville</a></li>
+          <li><a href="#areas">Lakeway</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="muted-line">
+          <li><a href="tel:+15125550142">(512) 555-0142</a></li>
+          <li><a href="mailto:hello@brightnest.example">hello@brightnest.example</a></li>
+          <li>Mon–Sat · 8:00am – 6:00pm</li>
+          <li>Serving Austin &amp; nearby communities</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year">2025</span> BrightNest Home Services. All rights reserved.</span>
+      <div class="legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- Current year ---------- */
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  /* ---------- Sticky header shadow ---------- */
+  var header = document.getElementById("siteHeader");
+  var onScroll = function () {
+    header.classList.toggle("is-scrolled", window.scrollY > 8);
+  };
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+
+  /* ---------- Mobile navigation ---------- */
+  var toggle = document.getElementById("menuToggle");
+  var nav = document.getElementById("nav");
+
+  function closeNav() {
+    nav.classList.remove("is-open");
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.setAttribute("aria-label", "Open navigation menu");
+  }
+
+  toggle.addEventListener("click", function () {
+    var open = nav.classList.toggle("is-open");
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+  });
+
+  nav.addEventListener("click", function (e) {
+    if (e.target.closest("a")) closeNav();
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && nav.classList.contains("is-open")) {
+      closeNav();
+      toggle.focus();
+    }
+  });
+
+  window.addEventListener("resize", function () {
+    if (window.innerWidth > 900) closeNav();
+  });
+
+  /* ---------- Scroll reveal ---------- */
+  var revealEls = document.querySelectorAll(".reveal");
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if (reduceMotion || !("IntersectionObserver" in window)) {
+    revealEls.forEach(function (el) { el.classList.add("is-in"); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var el = entry.target;
+        var siblings = Array.prototype.slice.call(el.parentNode.children).filter(function (n) {
+          return n.classList && n.classList.contains("reveal");
+        });
+        var idx = Math.max(0, siblings.indexOf(el));
+        el.style.transitionDelay = Math.min(idx * 70, 280) + "ms";
+        el.classList.add("is-in");
+        io.unobserve(el);
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
+
+    revealEls.forEach(function (el) { io.observe(el); });
+  }
+
+  /* ---------- FAQ: one open at a time ---------- */
+  var faqItems = document.querySelectorAll(".faq-list details");
+  faqItems.forEach(function (item) {
+    item.addEventListener("toggle", function () {
+      if (!item.open) return;
+      faqItems.forEach(function (other) {
+        if (other !== item) other.open = false;
+      });
+    });
+  });
+
+  /* ---------- ZIP checker ---------- */
+  var zipForm = document.getElementById("zipForm");
+  var zipInput = document.getElementById("zip");
+  var zipResult = document.getElementById("zipResult");
+
+  if (zipForm && zipInput && zipResult) {
+    zipForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      var val = zipInput.value.trim();
+      zipResult.classList.remove("is-warn");
+
+      if (!/^\d{5}$/.test(val)) {
+        zipResult.classList.add("is-warn");
+        zipResult.textContent = "Please enter a 5-digit ZIP code.";
+        zipInput.focus();
+        return;
+      }
+
+      var prefix = val.slice(0, 3);
+      var served = prefix === "787" || prefix === "786";
+
+      if (served) {
+        zipResult.innerHTML =
+          "Good news — ZIP " + val + " is inside our service area. " +
+          "<a href=\"contact.html\">Get a free quote →</a>";
+      } else {
+        zipResult.classList.add("is-warn");
+        zipResult.innerHTML =
+          "ZIP " + val + " is outside our standard area — but we may still be able to help. " +
+          "<a href=\"contact.html\">Ask us →</a>";
+      }
+    });
+
+    zipInput.addEventListener("input", function () {
+      zipResult.textContent = "";
+      zipResult.classList.remove("is-warn");
+    });
+  }
+})();
+</script>
+</body>
+</html>

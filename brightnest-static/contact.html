@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get a Free Quote — Home Cleaning in Austin | BrightNest</title>
+<meta name="description" content="Tell us about your home and get a personalized, flat cleaning quote within 2 business hours. Insured, background-checked cleaners across Austin and nearby areas.">
+<meta name="theme-color" content="#315C45">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23315C45'/%3E%3Cpath d='M16 7l2.4 5.6L24 15l-5.6 2.4L16 23l-2.4-5.6L8 15l5.6-2.4z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   TOKENS
+   ============================================================ */
+:root{
+  --cream:#F7F8F3;
+  --cream-2:#FCFDF9;
+  --green:#315C45;
+  --green-700:#24452F;
+  --green-900:#1A3324;
+  --sage:#DDE9DF;
+  --sage-2:#EEF4EC;
+  --ink:#17201B;
+  --muted:#5A6660;
+  --line:#E3E9DF;
+  --amber:#E9A93F;
+  --max:1160px;
+  --r-lg:22px;
+  --r-md:16px;
+  --shadow-sm:0 1px 2px rgba(23,32,27,.05), 0 8px 20px -12px rgba(23,32,27,.22);
+  --shadow:0 2px 6px rgba(23,32,27,.05), 0 22px 48px -18px rgba(23,32,27,.28);
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+/* ============================================================
+   RESET / BASE
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:92px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;
+  font-family:"DM Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  font-size:16px;
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+svg{display:block}
+h1,h2,h3,h4{margin:0;line-height:1.14;letter-spacing:-.022em;font-weight:600}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+ul,ol{margin:0;padding:0;list-style:none}
+:focus-visible{outline:2.5px solid #6FA287;outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:clamp(18px,4vw,32px)}
+.section{padding:clamp(3.2rem,6.5vw,5.5rem) 0}
+
+.skip{
+  position:absolute;left:-9999px;top:0;z-index:200;
+  background:#fff;color:var(--green);padding:.8rem 1.2rem;border-radius:0 0 12px 0;font-weight:600;
+}
+.skip:focus{left:0}
+
+/* ============================================================
+   TYPE HELPERS
+   ============================================================ */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.55rem;
+  font-size:.78rem;font-weight:600;letter-spacing:.11em;text-transform:uppercase;
+  color:var(--green);
+}
+.eyebrow::before{content:"";width:22px;height:2px;border-radius:2px;background:currentColor;opacity:.55}
+
+.section-head{max-width:640px;margin-bottom:clamp(1.8rem,3.5vw,2.8rem)}
+.section-head h2{font-size:clamp(1.75rem,3.6vw,2.5rem);margin-top:.85rem}
+.section-head .lead{margin-top:1rem;color:var(--muted);font-size:clamp(.98rem,1.4vw,1.06rem);max-width:58ch}
+.section-head--center{margin-inline:auto;text-align:center}
+.section-head--center .eyebrow::before{display:none}
+.section-head--center .lead{margin-inline:auto}
+
+.hl{background-image:linear-gradient(transparent 63%, #D6E6D7 63%);background-repeat:no-repeat}
+
+.stars{display:inline-flex;gap:2px;color:var(--amber)}
+.stars svg{width:14px;height:14px;fill:currentColor}
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  min-height:50px;padding:.85rem 1.5rem;border-radius:999px;
+  font-size:.97rem;font-weight:600;letter-spacing:-.005em;
+  border:1.5px solid transparent;cursor:pointer;
+  transition:transform .22s var(--ease), background-color .22s var(--ease), box-shadow .22s var(--ease), border-color .22s var(--ease), color .22s var(--ease);
+}
+.btn-primary{background:var(--green);color:#fff;box-shadow:0 10px 22px -12px rgba(49,92,69,.85)}
+.btn-primary:hover{background:var(--green-700);transform:translateY(-2px);box-shadow:0 16px 28px -14px rgba(49,92,69,.9)}
+.btn-ghost{background:#fff;color:var(--green);border-color:#D8E3D8;box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{background:var(--sage-2);border-color:#BFD3C2;transform:translateY(-2px)}
+.btn-light{background:#fff;color:var(--green);box-shadow:0 12px 26px -16px rgba(0,0,0,.6)}
+.btn-light:hover{background:#EDF3EA;transform:translateY(-2px)}
+.btn-outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.38)}
+.btn-outline-light:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.7);transform:translateY(-2px)}
+.btn-block{width:100%}
+.btn-sm{min-height:44px;padding:.6rem 1.15rem;font-size:.9rem}
+.btn svg{flex:none}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(247,248,243,.86);
+  -webkit-backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid transparent;
+  transition:border-color .3s var(--ease), box-shadow .3s var(--ease);
+}
+.site-header.is-scrolled{border-bottom-color:var(--line);box-shadow:0 10px 30px -26px rgba(23,32,27,.9)}
+.header-inner{display:flex;align-items:center;gap:1.2rem;min-height:74px}
+
+.logo{display:flex;align-items:center;gap:.65rem;flex:none}
+.logo-mark{flex:none}
+.logo-text{display:flex;flex-direction:column;line-height:1}
+.logo-text strong{font-size:1.06rem;font-weight:700;letter-spacing:-.03em}
+.logo-text small{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:.28rem}
+
+.nav{display:flex;align-items:center;gap:clamp(.9rem,2vw,1.7rem);margin-inline:auto}
+.nav a{
+  font-size:.92rem;font-weight:500;color:#39443E;padding:.35rem 0;position:relative;
+  transition:color .2s var(--ease);
+}
+.nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;
+  background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform .26s var(--ease);
+}
+.nav a:hover{color:var(--green)}
+.nav a:hover::after{transform:scaleX(1)}
+.nav a[aria-current="page"]{color:var(--green);font-weight:600}
+.nav a[aria-current="page"]::after{transform:scaleX(1)}
+
+.header-actions{display:flex;align-items:center;gap:.7rem;flex:none}
+.header-phone{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.9rem;font-weight:600;color:var(--green);
+  padding:.5rem .7rem;border-radius:10px;transition:background-color .2s var(--ease);
+}
+.header-phone:hover{background:var(--sage-2)}
+
+.menu-toggle{
+  display:none;align-items:center;justify-content:center;
+  width:46px;height:46px;border-radius:12px;border:1.5px solid #D8E3D8;background:#fff;color:var(--green);cursor:pointer;
+}
+.menu-toggle .bars{position:relative;width:18px;height:12px}
+.menu-toggle .bars span{position:absolute;left:0;width:100%;height:2px;border-radius:2px;background:currentColor;transition:transform .28s var(--ease), opacity .2s var(--ease)}
+.menu-toggle .bars span:nth-child(1){top:0}
+.menu-toggle .bars span:nth-child(2){top:5px}
+.menu-toggle .bars span:nth-child(3){top:10px}
+.menu-toggle[aria-expanded="true"] .bars span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] .bars span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] .bars span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+@media (max-width:1020px){
+  .header-phone span{display:none}
+  .header-phone{padding:.5rem}
+}
+@media (max-width:900px){
+  .header-actions{margin-left:auto}
+  .menu-toggle{display:inline-flex}
+  .header-actions .btn-primary{display:none}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem clamp(18px,4vw,32px) 1.1rem;
+    box-shadow:0 22px 40px -30px rgba(23,32,27,.9);
+    display:none;
+  }
+  .nav.is-open{display:flex}
+  .nav a{padding:.95rem 0;border-bottom:1px solid #F0F3EC;font-size:1rem}
+  .nav a::after{display:none}
+  .nav a:last-child{border-bottom:0}
+  .nav .nav-cta{
+    margin-top:.9rem;background:var(--green);color:#fff;border-radius:999px;
+    text-align:center;padding:.9rem 1rem;border-bottom:0;font-weight:600;
+  }
+  .nav .nav-cta:hover{background:var(--green-700)}
+}
+
+/* ============================================================
+   PAGE HERO
+   ============================================================ */
+.page-hero{
+  position:relative;
+  padding:clamp(1.8rem,3.4vw,2.8rem) 0 clamp(2.4rem,4.5vw,4rem);
+  background:
+    radial-gradient(820px 480px at 84% 6%, #E8F1E6 0%, rgba(232,241,230,0) 68%),
+    radial-gradient(620px 420px at 2% 96%, #EFF4EA 0%, rgba(239,244,234,0) 70%),
+    var(--cream);
+  overflow:hidden;
+}
+.page-hero-grid{display:grid;gap:clamp(2rem,4.5vw,3.4rem);align-items:center;grid-template-columns:1fr}
+@media (min-width:940px){.page-hero-grid{grid-template-columns:1.06fr .94fr}}
+
+.breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;font-size:.82rem;color:var(--muted);margin-bottom:1.15rem}
+.breadcrumb a{transition:color .2s var(--ease)}
+.breadcrumb a:hover{color:var(--green)}
+.breadcrumb .sep{opacity:.45}
+.breadcrumb [aria-current]{color:var(--ink);font-weight:500}
+
+.page-hero h1{
+  font-size:clamp(2.1rem,4.6vw,3.35rem);
+  font-weight:600;letter-spacing:-.032em;line-height:1.07;
+  margin-top:1rem;
+}
+.page-hero .hero-sub{
+  margin-top:1.1rem;max-width:54ch;
+  color:var(--muted);font-size:clamp(.99rem,1.45vw,1.08rem);
+}
+.page-hero .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+
+.hero-proof{display:flex;align-items:center;gap:.85rem;margin-top:1.7rem;flex-wrap:wrap}
+.hero-proof .rating{display:flex;flex-direction:column;line-height:1.3}
+.hero-proof .rating small{font-size:.8rem;color:var(--muted)}
+
+.page-hero__art{position:relative;max-width:520px;margin-inline:auto;width:100%}
+.page-hero__art::before{
+  content:"";position:absolute;inset:auto -12px -12px 24px;height:80%;
+  border-radius:34px;background:linear-gradient(160deg,#DCEADB,#CBE0CE);
+  transform:rotate(3deg);opacity:.7;z-index:0;
+}
+.media-card{
+  position:relative;z-index:1;border-radius:30px;overflow:hidden;
+  background:#E4EFE5;box-shadow:var(--shadow);border:6px solid #fff;
+}
+.media-card svg{width:100%;height:auto}
+
+.chip{
+  position:absolute;z-index:2;display:flex;align-items:center;gap:.6rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.62rem .85rem;font-size:.8rem;font-weight:500;line-height:1.25;
+  box-shadow:0 12px 26px -16px rgba(23,32,27,.55);
+  animation:float 7s ease-in-out infinite;
+}
+.chip strong{font-weight:700;color:var(--green)}
+.chip-a{top:6%;left:-4%}
+.chip-b{bottom:7%;right:-4%;animation-delay:-3.5s}
+.chip .ico{
+  width:26px;height:26px;border-radius:8px;background:var(--sage);color:var(--green);
+  display:grid;place-items:center;flex:none;
+}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media (max-width:520px){
+  .chip-a{left:-2%;font-size:.72rem;padding:.5rem .65rem}
+  .chip-b{right:-2%;font-size:.72rem;padding:.5rem .65rem}
+}
+
+/* ============================================================
+   QUOTE SECTION
+   ============================================================ */
+.quote-section{background:var(--cream)}
+.contact-grid{
+  display:grid;gap:clamp(1.4rem,3vw,2.2rem);
+  grid-template-columns:1fr;align-items:start;
+}
+@media (min-width:980px){.contact-grid{grid-template-columns:1.16fr .84fr}}
+
+.form-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:clamp(1.3rem,2.6vw,2rem);
+  box-shadow:var(--shadow-sm);
+}
+.form-card h2{font-size:clamp(1.3rem,2.4vw,1.6rem);letter-spacing:-.02em}
+.form-card .form-sub{font-size:.88rem;color:var(--muted);margin-top:.4rem}
+
+/* Wizard progress */
+.wiz-head{margin-top:1.4rem}
+.wiz-steps{display:flex;gap:.5rem}
+.wiz-step{
+  flex:1;display:flex;align-items:center;gap:.45rem;
+  font-size:.78rem;font-weight:600;color:#87938B;
+  transition:color .3s var(--ease);
+}
+.wiz-step .n{
+  width:24px;height:24px;border-radius:50%;flex:none;
+  background:#EEF2EA;color:#7C8A80;
+  display:grid;place-items:center;font-size:.72rem;font-weight:700;
+  transition:background-color .3s var(--ease), color .3s var(--ease);
+}
+.wiz-step.is-active{color:var(--green)}
+.wiz-step.is-active .n{background:var(--green);color:#fff}
+.wiz-step.is-done .n{background:var(--sage);color:var(--green)}
+.wiz-step.is-done{color:var(--green)}
+
+.wiz-bar{height:5px;border-radius:999px;background:#EEF2EA;overflow:hidden;margin:1rem 0 1.5rem}
+.wiz-bar span{
+  display:block;height:100%;width:50%;border-radius:999px;background:var(--green);
+  transition:width .4s var(--ease);
+}
+
+/* Fields */
+.form-step{display:grid;gap:.95rem}
+.form-step[hidden]{display:none}
+.field{display:grid;gap:.35rem}
+.field label{font-size:.8rem;font-weight:600;color:#3B463F}
+.field label .opt{font-weight:400;color:#98A39C}
+.field input,
+.field select,
+.field textarea{
+  width:100%;min-height:48px;padding:.7rem .9rem;
+  font:inherit;font-size:.95rem;color:var(--ink);
+  background:#FAFBF7;border:1.5px solid #DFE7DC;border-radius:11px;
+  transition:border-color .2s var(--ease), background-color .2s var(--ease), box-shadow .2s var(--ease);
+}
+.field input::placeholder,
+.field textarea::placeholder{color:#A2ADA6}
+.field input:focus,
+.field select:focus,
+.field textarea:focus{
+  outline:none;background:#fff;border-color:#7FAA8A;
+  box-shadow:0 0 0 4px rgba(127,170,138,.16);
+}
+.field input.is-error,
+.field select.is-error{border-color:#D98B7A;background:#FFF8F6}
+
+.field select{
+  appearance:none;-webkit-appearance:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%235A6660' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right .9rem center;
+  padding-right:2.5rem;cursor:pointer;
+}
+.field textarea{min-height:92px;resize:vertical;line-height:1.55}
+
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
+.field-row--3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:600px){
+  .field-row,.field-row--3{grid-template-columns:1fr}
+}
+
+.form-actions{display:flex;gap:.7rem;margin-top:1.5rem}
+.form-actions .btn{flex:1}
+.form-actions .btn-ghost{flex:0 0 auto;padding-inline:1.2rem}
+.form-actions .btn-ghost[hidden]{display:none}
+
+.form-note{
+  display:flex;align-items:flex-start;gap:.5rem;
+  font-size:.78rem;color:var(--muted);margin-top:1rem;line-height:1.5;
+}
+.form-note svg{flex:none;margin-top:.12rem;color:var(--green)}
+
+/* Success */
+.form-success{
+  display:none;align-items:flex-start;gap:.9rem;
+  background:var(--sage-2);border:1px solid #CDE0CF;border-radius:16px;
+  padding:1.3rem;margin-top:1.4rem;
+}
+.form-success.is-visible{display:flex}
+.form-success .ok{
+  width:42px;height:42px;border-radius:50%;flex:none;
+  background:var(--green);color:#fff;display:grid;place-items:center;
+}
+.form-success strong{display:block;font-size:1rem;color:#1F3A2A}
+.form-success p{font-size:.9rem;color:#39543F;margin-top:.35rem;line-height:1.55}
+
+/* ============================================================
+   SIDEBAR
+   ============================================================ */
+.sidebar{display:grid;gap:clamp(.9rem,1.8vw,1.15rem)}
+.side-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:clamp(1.15rem,2.2vw,1.5rem);
+}
+.side-card h3{font-size:.98rem;letter-spacing:-.015em}
+.side-card .side-sub{font-size:.83rem;color:var(--muted);margin-top:.3rem}
+
+/* Next steps */
+.next-list{display:grid;gap:.9rem;margin-top:1.1rem;counter-reset:ns}
+.next-list li{display:flex;gap:.75rem;align-items:flex-start;font-size:.88rem;color:#3B463F;line-height:1.5}
+.next-list .n{
+  width:26px;height:26px;border-radius:50%;flex:none;margin-top:.05rem;
+  background:var(--sage-2);color:var(--green);
+  display:grid;place-items:center;font-size:.75rem;font-weight:700;
+}
+.next-list strong{display:block;color:var(--ink);font-weight:600;font-size:.9rem}
+.next-list span{display:block;color:var(--muted);font-size:.83rem;margin-top:.1rem}
+
+/* Contact details */
+.info-list{display:grid;gap:.85rem;margin-top:1.1rem}
+.info-list a,
+.info-list .info-row{
+  display:flex;align-items:center;gap:.7rem;
+  font-size:.9rem;font-weight:500;color:#3B463F;
+  transition:color .2s var(--ease);
+}
+.info-list a:hover{color:var(--green)}
+.info-list .ico{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:var(--sage-2);color:var(--green);
+  display:grid;place-items:center;
+}
+.info-list small{display:block;font-size:.76rem;color:var(--muted);font-weight:400;margin-top:.05rem}
+
+/* Guarantee */
+.guarantee{
+  background:
+    radial-gradient(320px 200px at 90% 0%, rgba(168,207,180,.16) 0%, rgba(168,207,180,0) 70%),
+    linear-gradient(160deg,#28492F 0%, #1C3626 100%);
+  color:#E9F1EA;border-color:rgba(255,255,255,.1);
+}
+.guarantee h3{color:#fff}
+.guarantee p{font-size:.86rem;color:#B0C6B6;margin-top:.5rem;line-height:1.58}
+.guarantee .g-badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  margin-top:1rem;font-size:.78rem;font-weight:600;color:#A8CFB4;
+  background:rgba(168,207,180,.12);border:1px solid rgba(168,207,180,.22);
+  border-radius:999px;padding:.32rem .75rem;
+}
+
+/* ============================================================
+   SAME-DAY BAND
+   ============================================================ */
+.same-day{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.same-inner{
+  display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;
+  padding-block:clamp(1.1rem,2.2vw,1.5rem);
+}
+.same-inner .ico{
+  width:46px;height:46px;border-radius:13px;flex:none;
+  background:var(--sage-2);color:var(--green);display:grid;place-items:center;
+}
+.same-copy strong{display:block;font-size:.97rem;letter-spacing:-.01em}
+.same-copy span{display:block;font-size:.85rem;color:var(--muted);margin-top:.15rem;max-width:60ch}
+.same-inner .btn{margin-left:auto}
+@media (max-width:640px){.same-inner .btn{margin-left:0;width:100%}}
+
+/* ============================================================
+   HOURS / LOCATION
+   ============================================================ */
+.location{background:var(--cream-2)}
+.location-grid{display:grid;gap:clamp(1.6rem,3.4vw,2.8rem);align-items:center;grid-template-columns:1fr}
+@media (min-width:920px){.location-grid{grid-template-columns:1fr 1fr}}
+
+.location-copy h2{font-size:clamp(1.6rem,3.2vw,2.2rem);margin-top:.85rem}
+.location-copy p{margin-top:.95rem;color:var(--muted);font-size:clamp(.95rem,1.3vw,1rem);max-width:52ch}
+
+.hours-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:clamp(1.2rem,2.3vw,1.6rem);
+}
+.hours-card h3{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.hours-list{margin-top:1rem;display:grid;gap:.55rem}
+.hours-list li{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-size:.89rem;color:#3B463F;
+  padding-bottom:.55rem;border-bottom:1px solid #F2F5EF;
+}
+.hours-list li:last-child{border-bottom:0;padding-bottom:0}
+.hours-list .day{font-weight:500}
+.hours-list .time{color:var(--muted);font-variant-numeric:tabular-nums}
+.hours-list .time.closed{color:#A2623B;font-weight:500}
+.hours-note{
+  margin-top:1rem;padding-top:1rem;border-top:1px solid #EFF3EC;
+  font-size:.82rem;color:var(--muted);line-height:1.55;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer{background:#14251A;color:#A9BDB0;font-size:.9rem;padding-top:clamp(2.6rem,5vw,3.8rem)}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.1fr;gap:2rem}
+.footer-brand .logo-text strong{color:#fff}
+.footer-brand .logo-text small{color:#7E9585}
+.footer-brand p{margin-top:1rem;max-width:34ch;line-height:1.65;font-size:.87rem}
+.footer-col h4{color:#fff;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;margin-bottom:1rem}
+.footer-col li{margin-bottom:.6rem}
+.footer-col a{color:#A9BDB0;transition:color .2s var(--ease)}
+.footer-col a:hover{color:#fff}
+.footer-col .muted-line{font-size:.85rem;line-height:1.75}
+.footer-bottom{
+  margin-top:clamp(2rem,4vw,3rem);padding-block:1.3rem;
+  border-top:1px solid rgba(255,255,255,.09);
+  display:flex;flex-wrap:wrap;gap:.8rem 1.4rem;align-items:center;justify-content:space-between;
+  font-size:.82rem;color:#7E9585;
+}
+.footer-bottom .legal{display:flex;gap:1.2rem;flex-wrap:wrap}
+.footer-bottom a:hover{color:#fff}
+.footer-social{display:flex;gap:.5rem;margin-top:1.1rem}
+.footer-social a{
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  background:rgba(255,255,255,.06);color:#C6D8CB;
+  transition:background-color .2s var(--ease), color .2s var(--ease);
+}
+.footer-social a:hover{background:rgba(168,207,180,.2);color:#fff}
+@media (max-width:860px){
+  .footer-grid{grid-template-columns:1fr 1fr;gap:2rem 1.5rem}
+  .footer-brand{grid-column:1/-1}
+}
+@media (max-width:480px){.footer-grid{grid-template-columns:1fr}}
+
+/* ============================================================
+   REVEAL
+   ============================================================ */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease), transform .7s var(--ease)}
+.reveal.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .chip{animation:none}
+  .btn:hover{transform:none}
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<!-- ============================ HEADER ============================ -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html" aria-label="BrightNest Home Services — home">
+      <svg class="logo-mark" width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="9" fill="#315C45"/>
+        <path d="M16 6.5l2.6 6.1 6.1 2.6-6.1 2.6L16 23.9l-2.6-6.1L7.3 15.2l6.1-2.6z" fill="#fff"/>
+        <circle cx="24" cy="8.5" r="1.9" fill="#A8CFB4"/>
+      </svg>
+      <span class="logo-text">
+        <strong>BrightNest</strong>
+        <small>Home Services</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="service-areas.html">Service Areas</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html" class="nav-cta" aria-current="page">Get a Quote</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+15125550142" aria-label="Call BrightNest at (512) 555-0142">
+        <svg width="17" height="17" aria-hidden="true"><use href="#i-phone"/></svg>
+        <span>(512) 555-0142</span>
+      </a>
+      <a class="btn btn-primary btn-sm" href="#quote-form">Get a Free Quote</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav" aria-label="Open navigation menu">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================ HERO ============================ -->
+  <section class="page-hero">
+    <div class="wrap page-hero-grid">
+      <div>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span aria-current="page">Get a Quote</span>
+        </nav>
+
+
+        <h1>Tell us about<br><span class="hl">your home</span></h1>
+
+        <p class="hero-sub">
+          Get a personalized, flat quote for your cleaning service. It takes about two
+          minutes, and we reply within 2 business hours — no obligation and no pushy
+          follow-ups.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#quote-form">
+            Start my quote
+            <svg width="17" height="17" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="tel:+15125550142">
+            <svg width="17" height="17" aria-hidden="true"><use href="#i-phone"/></svg>
+            Call Now
+          </a>
+        </div>
+
+        <div class="hero-proof">
+          <span class="stars" aria-hidden="true">
+            <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
+          </span>
+          <div class="rating">
+            <small><strong>4.9</strong> from 327 local reviews · Insured &amp; background-checked</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero illustration: phone showing a quote request -->
+      <div class="page-hero__art">
+        <div class="media-card">
+          <svg viewBox="0 0 560 480" role="img" aria-label="Illustration of a phone displaying a quote request form with a confirmation badge">
+            <defs>
+              <linearGradient id="cq-bg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#F6FBF4"/><stop offset="100%" stop-color="#E2EEE2"/>
+              </linearGradient>
+              <clipPath id="cq-clip"><rect width="560" height="480" rx="24"/></clipPath>
+            </defs>
+            <g clip-path="url(#cq-clip)">
+              <rect width="560" height="480" fill="url(#cq-bg)"/>
+
+              <circle cx="92" cy="86" r="62" fill="#EAF3E8"/>
+              <circle cx="470" cy="404" r="76" fill="#EAF3E8"/>
+
+              <!-- phone -->
+              <g transform="rotate(-4 280 250)">
+                <rect x="168" y="56" width="224" height="372" rx="36" fill="#1F3A2A"/>
+                <rect x="178" y="66" width="204" height="352" rx="28" fill="#FBFDF9"/>
+                <rect x="252" y="76" width="56" height="9" rx="4.5" fill="#DCE7DD"/>
+
+                <!-- progress -->
+                <rect x="196" y="106" width="168" height="6" rx="3" fill="#EFF3EC"/>
+                <rect x="196" y="106" width="112" height="6" rx="3" fill="#315C45"/>
+
+                <!-- form rows -->
+                <rect x="196" y="134" width="70" height="9" rx="4.5" fill="#C9D9C9"/>
+                <rect x="196" y="150" width="168" height="34" rx="10" fill="#F1F5EE" stroke="#E4EDE2" stroke-width="2"/>
+
+                <rect x="196" y="200" width="90" height="9" rx="4.5" fill="#C9D9C9"/>
+                <rect x="196" y="216" width="168" height="34" rx="10" fill="#F1F5EE" stroke="#E4EDE2" stroke-width="2"/>
+
+                <rect x="196" y="266" width="60" height="9" rx="4.5" fill="#C9D9C9"/>
+                <rect x="196" y="282" width="78" height="34" rx="10" fill="#F1F5EE" stroke="#E4EDE2" stroke-width="2"/>
+                <rect x="286" y="282" width="78" height="34" rx="10" fill="#F1F5EE" stroke="#E4EDE2" stroke-width="2"/>
+
+                <!-- button -->
+                <rect x="196" y="344" width="168" height="42" rx="21" fill="#315C45"/>
+                <rect x="240" y="361" width="80" height="9" rx="4.5" fill="#A8CFB4"/>
+
+                <rect x="252" y="396" width="56" height="6" rx="3" fill="#E4EDE2"/>
+              </g>
+
+              <!-- confirmation badge -->
+              <g transform="translate(392 118)">
+                <rect x="-8" y="-8" width="112" height="104" rx="24" fill="#FFFFFF" stroke="#E1EADF" stroke-width="2"/>
+                <circle cx="48" cy="42" r="24" fill="#DDE9DF"/>
+                <path d="M36 42l8 8 16-17" fill="none" stroke="#315C45" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="18" y="72" width="60" height="8" rx="4" fill="#EDF2EA"/>
+              </g>
+
+              <!-- map pin -->
+              <g transform="translate(96 330)">
+                <rect x="-30" y="-30" width="112" height="96" rx="22" fill="#FFFFFF" stroke="#E1EADF" stroke-width="2"/>
+                <path d="M26 8c-4-4-6-7-6-10a6 6 0 1 1 12 0c0 3-2 6-6 10z" fill="#315C45"/>
+                <circle cx="26" cy="-2" r="2.3" fill="#fff"/>
+                <rect x="2" y="26" width="50" height="8" rx="4" fill="#EDF2EA"/>
+                <rect x="12" y="40" width="30" height="7" rx="3.5" fill="#F3F6F0"/>
+              </g>
+
+              <!-- sparkles -->
+              <path d="M0-8 2.4-2.4 8 0 2.4 2.4 0 8-2.4 2.4-8 0-2.4-2.4Z" fill="#FFFFFF" opacity=".9" transform="translate(452 62) scale(.7)"/>
+              <path d="M0-8 2.4-2.4 8 0 2.4 2.4 0 8-2.4 2.4-8 0-2.4-2.4Z" fill="#A8CFB4" opacity=".9" transform="translate(120 210) scale(.6)"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="chip chip-a">
+          <span class="ico" aria-hidden="true">
+            <svg width="14" height="14"><use href="#i-check"/></svg>
+          </span>
+          <span>Reply within 2 hours</span>
+        </div>
+
+        <div class="chip chip-b">
+          <span class="ico" aria-hidden="true">
+            <svg width="14" height="14" style="fill:currentColor"><use href="#i-star"/></svg>
+          </span>
+          <span><strong>4.9</strong> · 327 reviews</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ QUOTE FORM ============================ -->
+  <section class="section quote-section" id="quote-form">
+    <div class="wrap contact-grid">
+
+      <!-- FORM -->
+      <div class="form-card reveal">
+        <h2>Get your free quote</h2>
+        <p class="form-sub">Two short steps. We'll confirm availability and pricing before anything is booked.</p>
+
+        <div class="wiz-head">
+          <ol class="wiz-steps" aria-label="Form progress">
+            <li class="wiz-step is-active" id="stepLabel1">
+              <span class="n">1</span> Your details
+            </li>
+            <li class="wiz-step" id="stepLabel2">
+              <span class="n">2</span> Your home
+            </li>
+          </ol>
+          <div class="wiz-bar" aria-hidden="true"><span id="wizBar"></span></div>
+        </div>
+
+        <form id="quoteForm" novalidate>
+          <!-- STEP 1 -->
+          <div class="form-step" data-step="1">
+            <div class="field">
+              <label for="q-name">Full name</label>
+              <input id="q-name" name="name" type="text" autocomplete="name" placeholder="Jordan Ellis" required>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="q-phone">Phone</label>
+                <input id="q-phone" name="phone" type="tel" autocomplete="tel" placeholder="(512) 555-0142" required>
+              </div>
+              <div class="field">
+                <label for="q-email">Email</label>
+                <input id="q-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="q-zip">ZIP code</label>
+                <input id="q-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code"
+                       maxlength="5" placeholder="78701" required>
+              </div>
+              <div class="field">
+                <label for="q-service1">Service needed</label>
+                <select id="q-service1" name="service1" required>
+                  <option value="" selected disabled>Select a service</option>
+                  <option>Standard Home Cleaning</option>
+                  <option>Deep Cleaning</option>
+                  <option>Move-In / Move-Out Cleaning</option>
+                  <option>Recurring Cleaning</option>
+                  <option>Airbnb / Short-Term Rental Cleaning</option>
+                  <option>Not sure — please advise</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 2 -->
+          <div class="form-step" data-step="2" hidden>
+            <div class="field-row field-row--3">
+              <div class="field">
+                <label for="q-size">Home size</label>
+                <select id="q-size" name="size">
+                  <option value="" selected disabled>Select</option>
+                  <option>Under 1,000 sq ft</option>
+                  <option>1,000 – 1,500 sq ft</option>
+                  <option>1,500 – 2,500 sq ft</option>
+                  <option>2,500 – 3,500 sq ft</option>
+                  <option>Over 3,500 sq ft</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="q-beds">Bedrooms</label>
+                <select id="q-beds" name="beds">
+                  <option value="" selected disabled>Select</option>
+                  <option>Studio</option>
+                  <option>1</option><option>2</option><option>3</option>
+                  <option>4</option><option>5+</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="q-baths">Bathrooms</label>
+                <select id="q-baths" name="baths">
+                  <option value="" selected disabled>Select</option>
+                  <option>1</option><option>1.5</option><option>2</option>
+                  <option>2.5</option><option>3</option><option>4+</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="q-freq">Preferred frequency</label>
+                <select id="q-freq" name="frequency">
+                  <option value="" selected disabled>Select</option>
+                  <option>One-time clean</option>
+                  <option>Weekly</option>
+                  <option>Every two weeks</option>
+                  <option>Monthly</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="q-date">Preferred date <span class="opt">(optional)</span></label>
+                <input id="q-date" name="date" type="date">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="q-notes">Anything else we should know? <span class="opt">(optional)</span></label>
+              <textarea id="q-notes" name="notes" placeholder="Pets, parking, access instructions, areas you'd like extra attention on…"></textarea>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-ghost" type="button" id="backBtn" hidden>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+              Back
+            </button>
+            <button class="btn btn-primary" type="submit" id="nextBtn">
+              Continue
+              <svg width="17" height="17" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </button>
+          </div>
+
+          <p class="form-note">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="3"/><path d="M7 11V8a5 5 0 0 1 10 0v3"/></svg>
+            Your details stay private. We only use them to prepare your quote — no marketing lists, ever.
+          </p>
+        </form>
+
+        <!-- SUCCESS -->
+        <div class="form-success" id="quoteSuccess" role="status" aria-live="polite">
+          <span class="ok" aria-hidden="true">
+            <svg width="22" height="22"><use href="#i-check"/></svg>
+          </span>
+          <div>
+            <strong>Thanks — your request is in.</strong>
+            <p>We'll confirm availability and pricing by text or email within 2 business hours. If it's urgent, call <a href="tel:+15125550142" style="font-weight:700;border-bottom:1.5px solid rgba(49,92,69,.35)">(512) 555-0142</a>.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+
+        <div class="side-card reveal">
+          <h3>What happens next</h3>
+          <p class="side-sub">No phone tag, no surprises.</p>
+          <ol class="next-list">
+            <li>
+              <span class="n">1</span>
+              <span><strong>Submit your request</strong><span>Tell us about your home and what needs cleaning.</span></span>
+            </li>
+            <li>
+              <span class="n">2</span>
+              <span><strong>We review the details</strong><span>We confirm availability and pricing for your area.</span></span>
+            </li>
+            <li>
+              <span class="n">3</span>
+              <span><strong>Receive your quote</strong><span>A flat price with no hidden fees, within 2 business hours.</span></span>
+            </li>
+            <li>
+              <span class="n">4</span>
+              <span><strong>Schedule your cleaning</strong><span>Pick a time that works. We send a reminder the day before.</span></span>
+            </li>
+          </ol>
+        </div>
+
+        <div class="side-card reveal">
+          <h3>Contact us directly</h3>
+          <div class="info-list">
+            <a href="tel:+15125550142">
+              <span class="ico" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              </span>
+              <span>(512) 555-0142<small>Mon–Sat, 8am – 6pm</small></span>
+            </a>
+            <a href="mailto:hello@brightnest.example">
+              <span class="ico" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 7l10 6 10-6"/></svg>
+              </span>
+              <span>hello@brightnest.example<small>Replies within 2 business hours</small></span>
+            </a>
+            <div class="info-row">
+              <span class="ico" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <span>East Austin, TX<small>Serving Austin + 6 nearby areas</small></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="side-card guarantee reveal">
+          <h3>Satisfaction guarantee</h3>
+          <p>If something's missed, tell us within 24 hours and we'll come back and re-clean it at no cost — on any service, any home.</p>
+          <span class="g-badge">
+            <svg width="13" height="13"><use href="#i-check"/></svg>
+            Insured &amp; background-checked
+          </span>
+        </div>
+
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============================ SAME DAY ============================ -->
+  <section class="same-day">
+    <div class="wrap same-inner">
+      <span class="ico" aria-hidden="true">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      </span>
+      <div class="same-copy">
+        <strong>Need cleaning sooner?</strong>
+        <span>We sometimes have same-day or next-day slots available. Call us and we'll tell you honestly what's possible.</span>
+      </div>
+      <a class="btn btn-primary btn-sm" href="tel:+15125550142">
+        <svg width="16" height="16" aria-hidden="true"><use href="#i-phone"/></svg>
+        Call about same-day
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================ HOURS ============================ -->
+  <section class="section location">
+    <div class="wrap location-grid">
+      <div class="location-copy reveal">
+        <h2>When you can reach us</h2>
+        <p>
+          The phone goes to a real person — usually Marisol or Theo. If we're on a
+          call, leave a message and we'll ring you back the same day. Quotes submitted
+          outside business hours are answered first thing the next morning.
+        </p>
+      </div>
+
+      <div class="hours-card reveal">
+        <h3>Opening hours</h3>
+        <ul class="hours-list">
+          <li><span class="day">Monday</span><span class="time">8:00am – 6:00pm</span></li>
+          <li><span class="day">Tuesday</span><span class="time">8:00am – 6:00pm</span></li>
+          <li><span class="day">Wednesday</span><span class="time">8:00am – 6:00pm</span></li>
+          <li><span class="day">Thursday</span><span class="time">8:00am – 6:00pm</span></li>
+          <li><span class="day">Friday</span><span class="time">8:00am – 6:00pm</span></li>
+          <li><span class="day">Saturday</span><span class="time">8:00am – 6:00pm</span></li>
+          <li><span class="day">Sunday</span><span class="time closed">Closed</span></li>
+        </ul>
+        <p class="hours-note">Cleaning visits start from 8:00am. Arrival windows are two hours, and we text when your team sets off.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html" aria-label="BrightNest Home Services — home">
+          <svg class="logo-mark" width="34" height="34" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="#315C45"/>
+            <path d="M16 6.5l2.6 6.1 6.1 2.6-6.1 2.6L16 23.9l-2.6-6.1L7.3 15.2l6.1-2.6z" fill="#fff"/>
+            <circle cx="24" cy="8.5" r="1.9" fill="#A8CFB4"/>
+          </svg>
+          <span class="logo-text">
+            <strong>BrightNest</strong>
+            <small>Home Services</small>
+          </span>
+        </a>
+        <p>Premium residential cleaning for busy homeowners and families across Austin and the surrounding communities. Insured, background-checked and locally owned.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="BrightNest on Instagram">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="BrightNest on Facebook">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V5.5h-3c-2.2 0-4 1.8-4 4V12H7.5v3.5H10V22h3.5v-6.5H16l.6-3.5H13.5V9.8c0-.5.4-.8.5-.8z"/></svg>
+          </a>
+          <a href="#" aria-label="BrightNest on Google">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#standard">Standard Home Cleaning</a></li>
+          <li><a href="services.html#deep">Deep Cleaning</a></li>
+          <li><a href="services.html#move">Move-In / Move-Out</a></li>
+          <li><a href="services.html#recurring">Recurring Cleaning</a></li>
+          <li><a href="services.html#airbnb">Airbnb / Short-Term Rental</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Service Areas</h4>
+        <ul>
+          <li><a href="service-areas.html">Downtown Austin</a></li>
+          <li><a href="service-areas.html">Westlake</a></li>
+          <li><a href="service-areas.html">Cedar Park</a></li>
+          <li><a href="service-areas.html">Round Rock</a></li>
+          <li><a href="service-areas.html">Pflugerville</a></li>
+          <li><a href="service-areas.html">Lakeway</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="muted-line">
+          <li><a href="tel:+15125550142">(512) 555-0142</a></li>
+          <li><a href="mailto:hello@brightnest.example">hello@brightnest.example</a></li>
+          <li>Mon–Sat · 8:00am – 6:00pm</li>
+          <li>Serving Austin &amp; nearby communities</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year">2025</span> BrightNest Home Services. All rights reserved.</span>
+      <div class="legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- Current year ---------- */
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  /* ---------- Sticky header shadow ---------- */
+  var header = document.getElementById("siteHeader");
+  var onScroll = function () {
+    header.classList.toggle("is-scrolled", window.scrollY > 8);
+  };
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+
+  /* ---------- Mobile navigation ---------- */
+  var toggle = document.getElementById("menuToggle");
+  var nav = document.getElementById("nav");
+
+  function closeNav() {
+    nav.classList.remove("is-open");
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.setAttribute("aria-label", "Open navigation menu");
+  }
+
+  toggle.addEventListener("click", function () {
+    var open = nav.classList.toggle("is-open");
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+  });
+
+  nav.addEventListener("click", function (e) {
+    if (e.target.closest("a")) closeNav();
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && nav.classList.contains("is-open")) {
+      closeNav();
+      toggle.focus();
+    }
+  });
+
+  window.addEventListener("resize", function () {
+    if (window.innerWidth > 900) closeNav();
+  });
+
+  /* ---------- Scroll reveal ---------- */
+  var revealEls = document.querySelectorAll(".reveal");
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if (reduceMotion || !("IntersectionObserver" in window)) {
+    revealEls.forEach(function (el) { el.classList.add("is-in"); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var el = entry.target;
+        var siblings = Array.prototype.slice.call(el.parentNode.children).filter(function (n) {
+          return n.classList && n.classList.contains("reveal");
+        });
+        var idx = Math.max(0, siblings.indexOf(el));
+        el.style.transitionDelay = Math.min(idx * 70, 280) + "ms";
+        el.classList.add("is-in");
+        io.unobserve(el);
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
+
+    revealEls.forEach(function (el) { io.observe(el); });
+  }
+
+  /* ---------- Two-step quote form ---------- */
+  var form = document.getElementById("quoteForm");
+  var success = document.getElementById("quoteSuccess");
+  var backBtn = document.getElementById("backBtn");
+  var nextBtn = document.getElementById("nextBtn");
+  var wizBar = document.getElementById("wizBar");
+  var stepLabel1 = document.getElementById("stepLabel1");
+  var stepLabel2 = document.getElementById("stepLabel2");
+  var step1 = form ? form.querySelector('[data-step="1"]') : null;
+  var step2 = form ? form.querySelector('[data-step="2"]') : null;
+  var currentStep = 1;
+
+  function clearErrors(panel) {
+    panel.querySelectorAll(".is-error").forEach(function (el) {
+      el.classList.remove("is-error");
+    });
+  }
+
+  function validatePanel(panel) {
+    var fields = panel.querySelectorAll("[required]");
+    var firstBad = null;
+
+    fields.forEach(function (field) {
+      var value = field.value.trim();
+      var bad = !value;
+
+      if (!bad && field.type === "email") {
+        bad = !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+      }
+      if (!bad && field.id === "q-zip") {
+        bad = !/^\d{5}$/.test(value);
+      }
+      if (!bad && field.id === "q-phone") {
+        bad = value.replace(/\D/g, "").length < 10;
+      }
+
+      field.classList.toggle("is-error", bad);
+      if (bad && !firstBad) firstBad = field;
+    });
+
+    if (firstBad) {
+      firstBad.focus();
+      return false;
+    }
+    return true;
+  }
+
+  function showStep(n) {
+    currentStep = n;
+
+    if (n === 1) {
+      step1.hidden = false;
+      step2.hidden = true;
+      backBtn.hidden = true;
+      nextBtn.innerHTML = 'Continue <svg width="17" height="17" aria-hidden="true"><use href="#i-arrow"/></svg>';
+      wizBar.style.width = "50%";
+      stepLabel1.classList.add("is-active");
+      stepLabel1.classList.remove("is-done");
+      stepLabel2.classList.remove("is-active");
+    } else {
+      step1.hidden = true;
+      step2.hidden = false;
+      backBtn.hidden = false;
+      nextBtn.innerHTML = 'Get My Free Quote <svg width="17" height="17" aria-hidden="true"><use href="#i-arrow"/></svg>';
+      wizBar.style.width = "100%";
+      stepLabel1.classList.remove("is-active");
+      stepLabel1.classList.add("is-done");
+      stepLabel2.classList.add("is-active");
+    }
+  }
+
+  if (form && success) {
+    // Clear an error as soon as the user corrects the field
+    form.addEventListener("input", function (e) {
+      if (e.target.matches("input, select, textarea")) {
+        e.target.classList.remove("is-error");
+      }
+    });
+
+    backBtn.addEventListener("click", function () {
+      showStep(1);
+      var first = step1.querySelector("input, select");
+      if (first) first.focus();
+    });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      if (currentStep === 1) {
+        if (!validatePanel(step1)) return;
+        showStep(2);
+        var firstField = step2.querySelector("input, select, textarea");
+        if (firstField) firstField.focus({ preventScroll: true });
+        return;
+      }
+
+      // Step 2 — optional fields only, so nothing to block on
+      form.style.display = "none";
+      success.classList.add("is-visible");
+      success.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
+    });
+  }
+
+  /* ---------- Deep-link to a pre-selected service ---------- */
+  var params = new URLSearchParams(window.location.search);
+  var serviceParam = params.get("service");
+  if (serviceParam) {
+    var select = document.getElementById("q-service1");
+    if (select) {
+      var match = Array.prototype.find.call(select.options, function (opt) {
+        return opt.value.toLowerCase().indexOf(serviceParam.toLowerCase()) !== -1;
+      });
+      if (match) select.value = match.value;
+    }
+  }
+})();
+</script>
+</body>
+</html>
